@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T17:02:00+05:30",
+  "updatedAt": "2026-12-15T17:21:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -27,13 +27,14 @@
       "name": "Agent 2 · Backend",
       "folder": "backend/",
       "status": "in_progress",
-      "percent": 67,
-      "badge": "24/24 Unit Tests Pass",
+      "percent": 71,
+      "badge": "34/34 Tests · Routes Cost-Tuned",
       "highlights": [
         "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
         "Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services",
         "Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund",
-        "Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"
+        "Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass",
+        "Switched Compute Routes to TRAFFIC_UNAWARE for cost optimization (34/34 Vitest pass)"
       ],
       "pending": [
         "Configure Google Secret Manager & .env keys",
@@ -70,17 +71,18 @@
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
       "status": "in_progress",
-      "percent": 71,
-      "badge": "16/16 Tests · Live Supabase on iPhone",
+      "percent": 75,
+      "badge": "9/9 Unit Tests · QA Polish Applied",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
         "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
         "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass",
-        "Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"
+        "Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max",
+        "Fixed <44pt touch targets & OfflineView keyboard scroll (9/9 Xcode unit tests pass)"
       ],
       "pending": [
-        "Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish",
+        "Wire live Cloud Run API_BASE_URL & run XCUITest suite",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ],
       "codename": "OClockSwift",
@@ -93,13 +95,14 @@
       "name": "Agent 5 · Android App",
       "folder": "android/",
       "status": "in_progress",
-      "percent": 67,
-      "badge": "17/17 Unit Tests Pass",
+      "percent": 71,
+      "badge": "35/35 Unit Tests · Spoken-Yes Fixed",
       "highlights": [
         "Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)",
         "Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences",
         "Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService",
-        "Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"
+        "Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB",
+        "Fixed spoken 'yes' Google Maps launch bug via UiNavEvent.OpenMaps (35/35 Gradle tests pass)"
       ],
       "pending": [
         "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
@@ -108,7 +111,7 @@
       "codename": "OClockDroid",
       "role": "Android Drive-Mode Engineer",
       "avatar": "android",
-      "currentTask": "Ready for spoken-Yes fix & live URL"
+      "currentTask": "Spoken-Yes bug fixed · ready for live URL"
     },
     {
       "id": "agent-6",
@@ -185,7 +188,7 @@
         "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"
       ],
       "pending": [
-        "Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"
+        "Re-run XCUITests against live Cloud Run URL"
       ],
       "percent": 80,
       "status": "in_progress",
@@ -198,7 +201,7 @@
       "id": "agent-10",
       "name": "Agent 10 · Android Deep QA",
       "folder": "android/.../qa/ · tests/android-qa/",
-      "badge": "34/34 Tests · 13/13 Security Pass",
+      "badge": "35/35 Tests · Spoken-Yes Fixed",
       "highlights": [
         "Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI",
         "Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)",
@@ -206,8 +209,8 @@
         "Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"
       ],
       "pending": [
-        "Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL",
-        "Run instrumented tests on emulator/device & sign release AAB"
+        "Wire live Cloud Run URL & run instrumented tests on emulator/device",
+        "Sign release AAB with production keystore"
       ],
       "percent": 67,
       "status": "in_progress",
@@ -220,7 +223,7 @@
       "id": "agent-11",
       "name": "Agent 11 · Iro Human-Emotion AI",
       "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "34/34 Tests · Gemini Key Ready",
+      "badge": "80/80 Mock · Live AI Studio Needs Billing",
       "highlights": [
         "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
         "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
@@ -234,7 +237,8 @@
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "Gemini key provisioned · ready for live 80-scenario run"
+      "currentTask": "Caught HTTP 402 in live benchmark · enable AI Studio billing",
+      "waitingForUser": "Enable Gemini API billing / prepay credits for project peppiro at aistudio.google.com/projects (live benchmark returned HTTP 402)."
     },
     {
       "id": "agent-17",
@@ -266,17 +270,17 @@
       "id": "ms-asc",
       "name": "App Store Connect Setup",
       "status": "in_progress",
-      "percent": 50,
-      "badge": "Drafts Saved · Needs Assets",
+      "percent": 60,
+      "badge": "5 Shots COMPLETE · Needs Labels & Build",
       "highlights": [
         "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
         "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
         "Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR",
         "Created TestFlight internal testing group (Peppiro Pilot Internal)",
-        "Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"
+        "Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots",
+        "Uploaded all 5 verified 1320x2868 6.9-inch screenshots to App Store Connect (COMPLETE)"
       ],
       "pending": [
-        "Upload the 5 captured 6.9-inch screenshots to App Store Connect",
         "Complete App Privacy Nutrition Labels (7 data types in web UI)",
         "Complete Export / App Compliance & Paid Apps / Tax compliance setup",
         "Attach review screenshots for the 6 subscriptions & 2 top-ups",
@@ -286,7 +290,7 @@
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "Uploading 6.9\" shots & completing labels"
+      "currentTask": "5 App Store shots COMPLETE · needs Privacy labels"
     },
     {
       "id": "ms-iphone",
@@ -486,10 +490,10 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:02 PM IST",
-    "elapsedMinutes": 442,
-    "actualWorkingMinutes": 141,
-    "combinedAgentMinutes": 259,
+    "asOf": "05:21 PM IST",
+    "elapsedMinutes": 462,
+    "actualWorkingMinutes": 155,
+    "combinedAgentMinutes": 275,
     "onHoldMinutes": 244,
     "notWorkingMinutes": 99,
     "hours": [
@@ -608,84 +612,88 @@
         "label": "05–06 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 4,
+        "workingMin": 18,
         "holdMin": 0,
         "idleMin": 0,
-        "summary": "Current hour (live) · Adding hourly timeline & per-agent work hours split to dashboard",
+        "summary": "Current hour (live) · Hourly timeline added, 5 App Store shots uploaded COMPLETE, Routes/iOS/Android QA fixed & 35/35 + 34/34 + 9/9 tests pass; caught AI Studio 402",
         "activeAgents": [
-          "agent-1"
+          "agent-1",
+          "agent-2",
+          "agent-4",
+          "agent-5",
+          "agent-11"
         ]
       }
     ],
     "agentHours": [
       {
         "id": "agent-1",
-        "window": "09:39–17:02",
-        "workingMin": 121,
+        "window": "09:39–17:21",
+        "workingMin": 127,
         "holdMin": 0,
-        "idleMin": 321
+        "idleMin": 335
       },
       {
         "id": "agent-4",
-        "window": "10:06–11:35",
-        "workingMin": 19,
-        "holdMin": 396,
+        "window": "10:06–11:35 & 17:17–17:20",
+        "workingMin": 22,
+        "holdMin": 413,
         "idleMin": 27
       },
       {
         "id": "agent-9",
         "window": "11:10–11:41",
         "workingMin": 19,
-        "holdMin": 332,
+        "holdMin": 352,
         "idleMin": 91
       },
       {
         "id": "agent-10",
         "window": "11:10–11:38",
         "workingMin": 19,
-        "holdMin": 332,
+        "holdMin": 352,
         "idleMin": 91
       },
       {
         "id": "agent-7",
         "window": "11:10–11:24",
         "workingMin": 14,
-        "holdMin": 337,
+        "holdMin": 357,
         "idleMin": 91
       },
       {
         "id": "agent-5",
-        "window": "10:06–10:29",
-        "workingMin": 13,
-        "holdMin": 402,
+        "window": "10:06–10:29 & 17:17–17:20",
+        "workingMin": 16,
+        "holdMin": 419,
         "idleMin": 27
       },
       {
         "id": "agent-11",
-        "window": "11:10–11:19",
-        "workingMin": 9,
-        "holdMin": 342,
+        "window": "11:10–11:19 & 17:17–17:20",
+        "workingMin": 11,
+        "holdMin": 360,
         "idleMin": 91
       },
       {
         "id": "agent-2",
-        "window": "10:06–10:14",
-        "workingMin": 8,
-        "holdMin": 407,
+        "window": "10:06–10:14 & 17:17–17:20",
+        "workingMin": 10,
+        "holdMin": 425,
         "idleMin": 27
       },
       {
         "id": "agent-6",
         "window": "10:06–10:12",
         "workingMin": 6,
-        "holdMin": 409,
+        "holdMin": 429,
         "idleMin": 27
       },
       {
         "id": "agent-17",
         "window": "11:34–11:36 & 16:54–16:56",
         "workingMin": 5,
-        "holdMin": 322,
+        "holdMin": 342,
         "idleMin": 115
       },
       {
@@ -693,20 +701,20 @@
         "window": "10:06–10:10",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 438
+        "idleMin": 458
       },
       {
         "id": "agent-8",
         "window": "11:10–11:14",
         "workingMin": 4,
-        "holdMin": 347,
+        "holdMin": 367,
         "idleMin": 91
       },
       {
         "id": "agent-12",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 339,
+        "holdMin": 359,
         "idleMin": 99
       },
       {
@@ -714,13 +722,13 @@
         "window": "11:18–11:23",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 438
+        "idleMin": 458
       },
       {
         "id": "agent-15",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 339,
+        "holdMin": 359,
         "idleMin": 99
       },
       {
@@ -728,13 +736,13 @@
         "window": "11:18–11:21",
         "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 439
+        "idleMin": 459
       },
       {
         "id": "agent-16",
         "window": "11:18–11:22",
         "workingMin": 3,
-        "holdMin": 340,
+        "holdMin": 360,
         "idleMin": 99
       }
     ]
