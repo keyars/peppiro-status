@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T18:00:00+05:30",
+  "updatedAt": "2026-12-15T18:24:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -224,7 +224,7 @@
       "id": "agent-11",
       "name": "Agent 11 · Iro Human-Emotion AI",
       "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "80/80 Mock · Live AI Studio Needs Billing",
+      "badge": "80/80 Mock · Queued for Personal GCP",
       "highlights": [
         "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
         "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
@@ -238,14 +238,14 @@
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "Caught HTTP 402 in live benchmark · enable AI Studio billing",
-      "waitingForUser": "Enable Gemini API billing / prepay credits for project peppiro at aistudio.google.com/projects (live benchmark returned HTTP 402)."
+      "currentTask": "80/80 mock pass · awaiting personal GCP Gemini key",
+      "waitingForUser": "Queued behind new personal GCP project & Gemini key (do not fund old org project)."
     },
     {
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "APIs & Keys Live · Ready for Cloud Run",
+      "badge": "Dedicated Gmail Ready · Needs TOS & Billing",
       "highlights": [
         "Verified gcloud SDK 595.0.0 installed & completed browser login",
         "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
@@ -257,13 +257,13 @@
       "pending": [
         "Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"
       ],
-      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.",
+      "waitingForUser": "Accept Google Cloud TOS + create INR Billing Account on the dedicated Peppiro Gmail, then paste SUPABASE_SERVICE_ROLE_KEY into local .env.",
       "percent": 86,
       "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "Maps + Gemini keys live · awaiting Supabase secret key"
+      "currentTask": "Dedicated Peppiro Gmail logged in · awaiting TOS + billing"
     }
   ],
   "milestones": [
@@ -330,11 +330,11 @@
       "pending": [
         "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).",
+      "waitingForUser": "Accept Google Cloud TOS + create INR Billing Account on the dedicated Peppiro Gmail, and paste SUPABASE_SERVICE_ROLE_KEY into local .env.",
       "codename": "Cloud & APIs Deploy",
       "role": "Supabase + GCP Cloud Run",
       "avatar": "cloud",
-      "currentTask": "Maps + Gemini keys live · awaiting Supabase secret key"
+      "currentTask": "Supabase live · awaiting personal GCP TOS & billing"
     },
     {
       "id": "ms-admin",
@@ -493,11 +493,11 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:00 PM IST",
-    "elapsedMinutes": 501,
-    "actualWorkingMinutes": 167,
-    "combinedAgentMinutes": 293,
-    "onHoldMinutes": 274,
+    "asOf": "06:24 PM IST",
+    "elapsedMinutes": 523,
+    "actualWorkingMinutes": 170,
+    "combinedAgentMinutes": 295,
+    "onHoldMinutes": 293,
     "notWorkingMinutes": 99,
     "hours": [
       {
@@ -614,11 +614,10 @@
         "hour": 17,
         "label": "05–06 PM",
         "status": "working",
-        "isCurrent": true,
         "workingMin": 30,
         "holdMin": 30,
         "idleMin": 0,
-        "summary": "Live hour · Added Hourly Timeline, fixed Routes/iOS/Android QA, uploaded 20 iPhone/iPad/Duo screenshots (COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
+        "summary": "Completed hour · Added Hourly Timeline, fixed Routes/iOS/Android QA, uploaded 20 iPhone/iPad/Duo screenshots (COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
         "activeAgents": [
           "agent-1",
           "agent-2",
@@ -627,77 +626,90 @@
           "agent-9",
           "agent-11"
         ]
+      },
+      {
+        "hour": 18,
+        "label": "06–07 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 3,
+        "holdMin": 19,
+        "idleMin": 0,
+        "summary": "Current hour (live) · Upgraded hourly timeline to auto-advance with live IST clock; ready for peppiro.app GCP setup",
+        "activeAgents": [
+          "agent-1"
+        ]
       }
     ],
     "agentHours": [
       {
         "id": "agent-1",
-        "window": "09:39–18:00",
-        "workingMin": 133,
+        "window": "09:39–18:22",
+        "workingMin": 135,
         "holdMin": 0,
-        "idleMin": 368
+        "idleMin": 388
       },
       {
         "id": "agent-4",
         "window": "10:06–11:35 & 17:17–17:20",
         "workingMin": 22,
-        "holdMin": 452,
+        "holdMin": 474,
         "idleMin": 27
       },
       {
         "id": "agent-9",
         "window": "11:10–11:41 & 17:25–17:55",
         "workingMin": 31,
-        "holdMin": 379,
+        "holdMin": 401,
         "idleMin": 91
       },
       {
         "id": "agent-10",
         "window": "11:10–11:38",
         "workingMin": 19,
-        "holdMin": 391,
+        "holdMin": 413,
         "idleMin": 91
       },
       {
         "id": "agent-7",
         "window": "11:10–11:24",
         "workingMin": 14,
-        "holdMin": 396,
+        "holdMin": 418,
         "idleMin": 91
       },
       {
         "id": "agent-5",
         "window": "10:06–10:29 & 17:17–17:20",
         "workingMin": 16,
-        "holdMin": 458,
+        "holdMin": 480,
         "idleMin": 27
       },
       {
         "id": "agent-11",
         "window": "11:10–11:19 & 17:17–17:20",
         "workingMin": 11,
-        "holdMin": 399,
+        "holdMin": 421,
         "idleMin": 91
       },
       {
         "id": "agent-2",
         "window": "10:06–10:14 & 17:17–17:20",
         "workingMin": 10,
-        "holdMin": 464,
+        "holdMin": 486,
         "idleMin": 27
       },
       {
         "id": "agent-6",
         "window": "10:06–10:12",
         "workingMin": 6,
-        "holdMin": 468,
+        "holdMin": 490,
         "idleMin": 27
       },
       {
         "id": "agent-17",
         "window": "11:34–11:36 & 16:54–16:56",
         "workingMin": 5,
-        "holdMin": 381,
+        "holdMin": 403,
         "idleMin": 115
       },
       {
@@ -705,20 +717,20 @@
         "window": "10:06–10:10",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 497
+        "idleMin": 519
       },
       {
         "id": "agent-8",
         "window": "11:10–11:14",
         "workingMin": 4,
-        "holdMin": 406,
+        "holdMin": 428,
         "idleMin": 91
       },
       {
         "id": "agent-12",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 398,
+        "holdMin": 420,
         "idleMin": 99
       },
       {
@@ -726,13 +738,13 @@
         "window": "11:18–11:23",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 497
+        "idleMin": 519
       },
       {
         "id": "agent-15",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 398,
+        "holdMin": 420,
         "idleMin": 99
       },
       {
@@ -740,15 +752,16 @@
         "window": "11:18–11:21",
         "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 498
+        "idleMin": 520
       },
       {
         "id": "agent-16",
         "window": "11:18–11:22",
         "workingMin": 3,
-        "holdMin": 399,
+        "holdMin": 421,
         "idleMin": 99
       }
-    ]
+    ],
+    "workDate": "2026-12-15"
   }
 }
