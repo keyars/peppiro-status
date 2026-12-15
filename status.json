@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T01:06:46+05:30",
+  "updatedAt": "2026-12-16T01:11:05+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 261522380,
-        "freshPlusOutput": 18141709,
-        "totalPct": 63.6,
-        "freshPct": 59.3,
+        "totalTokens": 261779705,
+        "freshPlusOutput": 18150046,
+        "totalPct": 63.1,
+        "freshPct": 59.2,
         "cacheHitPct": 93.5,
-        "turns": 928
+        "turns": 930
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -134,7 +134,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 80,
       "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
@@ -161,14 +161,14 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Final independent verification of OClockSwift's 5 iOS & CarPlay QA fixes (29/29 tests + CarPlay build) before TestFlight archive",
+      "currentTask": "Archiving & uploading Peppiro v1.0.0 (Build 1) Release build to App Store Connect / TestFlight (31/31 QA PASS)",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
         "totalTokens": 24945434,
         "freshPlusOutput": 1919881,
-        "totalPct": 6.1,
-        "freshPct": 6.3,
+        "totalPct": 6,
+        "freshPct": 6.2,
         "cacheHitPct": 93.1,
         "turns": 171
       },
@@ -382,18 +382,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Final independent verification of OClockSwift's 5 iOS & CarPlay QA fixes (29/29 tests + CarPlay build) before TestFlight archive",
+      "currentTask": "Archiving & uploading Peppiro v1.0.0 (Build 1) Release build to App Store Connect / TestFlight (31/31 QA PASS)",
       "tokenStats": {
-        "totalTokens": 24162045,
-        "freshPlusOutput": 1481537,
-        "totalPct": 5.9,
-        "freshPct": 4.8,
-        "cacheHitPct": 94.4,
-        "turns": 205
+        "totalTokens": 26754386,
+        "freshPlusOutput": 1535892,
+        "totalPct": 6.5,
+        "freshPct": 5,
+        "cacheHitPct": 94.8,
+        "turns": 217
       },
       "trustScore": 93,
       "trustEvidence": "Verified 16/16 Xcode tests vs live Cloud Run + 21 App Store assets + all 8/8 IAP & Subscription products READY_TO_SUBMIT (175 territories & COMPLETE review shots via ASC API). Honest gap: XCUITests run under -UITEST_MODE."
@@ -1145,11 +1145,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockPixel)",
+  "leadStatus": "🟢 1 Agent Running (OClockSwift)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "01:06 AM IST (Dec 16)",
+    "asOf": "01:11 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1583,14 +1583,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "01:06 AM IST",
-    "grandTotalTokens": 411886707,
-    "grandFreshPlusOutput": 30705552,
-    "grandInputTokens": 27710527,
-    "grandCacheReadTokens": 381181155,
-    "grandOutputTokens": 2995025,
-    "overallCacheHitPct": 93.2,
-    "totalTurns": 2164,
+    "asOf": "01:11 AM IST",
+    "grandTotalTokens": 414736373,
+    "grandFreshPlusOutput": 30768244,
+    "grandInputTokens": 27760391,
+    "grandCacheReadTokens": 383968129,
+    "grandOutputTokens": 3007853,
+    "overallCacheHitPct": 93.3,
+    "totalTurns": 2178,
     "totalSessions": 44,
     "byAgent": [
       {
@@ -1599,15 +1599,31 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 928,
-        "inputTokens": 16985220,
-        "cacheReadTokens": 243380671,
-        "outputTokens": 1156489,
-        "freshPlusOutput": 18141709,
-        "totalTokens": 261522380,
-        "totalPct": 63.6,
-        "freshPct": 59.3,
+        "turns": 930,
+        "inputTokens": 16991135,
+        "cacheReadTokens": 243629659,
+        "outputTokens": 1158911,
+        "freshPlusOutput": 18150046,
+        "totalTokens": 261779705,
+        "totalPct": 63.1,
+        "freshPct": 59.2,
         "cacheHitPct": 93.5
+      },
+      {
+        "id": "agent-9",
+        "codename": "OClockPixel",
+        "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
+        "avatar": "ios_qa",
+        "sessions": 5,
+        "turns": 217,
+        "inputTokens": 1382587,
+        "cacheReadTokens": 25218494,
+        "outputTokens": 153305,
+        "freshPlusOutput": 1535892,
+        "totalTokens": 26754386,
+        "totalPct": 6.5,
+        "freshPct": 5,
+        "cacheHitPct": 94.8
       },
       {
         "id": "agent-4",
@@ -1621,25 +1637,9 @@
         "outputTokens": 213299,
         "freshPlusOutput": 1919881,
         "totalTokens": 24945434,
-        "totalPct": 6.1,
-        "freshPct": 6.3,
+        "totalPct": 6,
+        "freshPct": 6.2,
         "cacheHitPct": 93.1
-      },
-      {
-        "id": "agent-9",
-        "codename": "OClockPixel",
-        "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
-        "avatar": "ios_qa",
-        "sessions": 5,
-        "turns": 205,
-        "inputTokens": 1338638,
-        "cacheReadTokens": 22680508,
-        "outputTokens": 142899,
-        "freshPlusOutput": 1481537,
-        "totalTokens": 24162045,
-        "totalPct": 5.9,
-        "freshPct": 4.8,
-        "cacheHitPct": 94.4
       },
       {
         "id": "agent-23",
