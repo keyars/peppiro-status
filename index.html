@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peppiro v0.1 · Build &amp; Launch Progress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #2A2440;
+      --surface: #3A3258;
+      --raised: #4A4170;
+      --border: #6A5F94;
+      --mint: #8EF0C8;
+      --on-mint: #12352A;
+      --open-bg: #1E4D3E;
+      --lavender: #C9B8FF;
+      --peach: #FFC2A8;
+      --peach-bg: rgba(255, 194, 168, 0.16);
+      --white: #FFFFFF;
+      --soft: #EDE7FF;
+      --muted: #D6CCF2;
+      --danger: #FFB4C4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 12% 8%, rgba(201,184,255,0.14), transparent 35%),
+                  radial-gradient(circle at 88% 12%, rgba(142,240,200,0.10), transparent 35%),
+                  var(--bg);
+      color: var(--white);
+      font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+      padding: 28px 18px 64px;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .hero {
+      background: var(--surface);
+      border-radius: 36px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 24px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+    }
+    .hero-copy h1 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .hero-copy p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      align-items: center;
+    }
+    @media (max-width: 780px) {
+      .meta-row { justify-content: center; }
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--raised);
+      color: var(--soft);
+    }
+    .pill.mint { background: var(--open-bg); color: var(--mint); }
+    .pill.peach { background: var(--peach-bg); color: var(--peach); }
+    .pill.lavender { background: rgba(201,184,255,0.18); color: var(--lavender); }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    button {
+      font-family: 'Nunito', system-ui, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 999px;
+      min-height: 44px;
+      padding: 0 20px;
+      cursor: pointer;
+      transition: transform .12s ease, opacity .12s ease;
+    }
+    button:active { transform: scale(0.98); }
+    .btn-primary {
+      border: 0;
+      background: var(--mint);
+      color: var(--on-mint);
+    }
+    .btn-secondary {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--white);
+    }
+    .overall-card {
+      background: var(--surface);
+      border-radius: 30px;
+      padding: 22px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .overall-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .overall-top h2 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .big-pct {
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--mint);
+    }
+    .track {
+      height: 14px;
+      border-radius: 999px;
+      background: var(--raised);
+      overflow: hidden;
+    }
+    .fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--lavender), var(--mint));
+      transition: width .4s ease;
+    }
+    .fill.peach {
+      background: linear-gradient(90deg, var(--peach), var(--lavender));
+    }
+    .fill.pending {
+      background: var(--border);
+    }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .section-title {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      min-height: 40px;
+      padding: 0 16px;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--soft);
+    }
+    .filter-btn.active {
+      background: var(--lavender);
+      color: #201936;
+      border-color: transparent;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 30px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border: 1px solid rgba(201,184,255,0.12);
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .card-head h3 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .folder {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--lavender);
+      background: var(--raised);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .progress-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .progress-row .track {
+      flex: 1;
+      height: 10px;
+    }
+    .pct-label {
+      min-width: 44px;
+      text-align: right;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--soft);
+    }
+    ul.items {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--soft);
+    }
+    ul.items li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .ic-done { color: var(--mint); font-weight: 800; }
+    .ic-pend { color: var(--peach); font-weight: 800; }
+    .pend-text { color: var(--muted); }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--mint);
+      color: var(--on-mint);
+      font-weight: 800;
+      padding: 12px 20px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <svg width="92" height="92" viewBox="0 0 200 200" role="img" aria-label="Iro mascot">
+        <circle cx="100" cy="100" r="90" fill="#F5C9A0" stroke="#FFFFFF" stroke-width="6"/>
+        <path d="M22 86c4-46 40-74 80-74s74 26 78 72c-12-18-30-30-52-34-10 12-34 20-62 18-20 0-34 6-44 18z" fill="#6B4A8F"/>
+        <ellipse cx="70" cy="104" rx="10" ry="12" fill="#1F2933"/>
+        <ellipse cx="130" cy="104" rx="10" ry="12" fill="#1F2933"/>
+        <circle cx="73" cy="99" r="3.5" fill="#FFFFFF"/>
+        <circle cx="133" cy="99" r="3.5" fill="#FFFFFF"/>
+        <ellipse cx="52" cy="132" rx="12" ry="7" fill="#FF9EB5" opacity="0.75"/>
+        <ellipse cx="148" cy="132" rx="12" ry="7" fill="#FF9EB5" opacity="0.75"/>
+        <path d="M80 138c10 12 30 12 40 0" fill="none" stroke="#7A3B2E" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <div class="hero-copy">
+        <h1 id="proj-title">Peppiro v0.1</h1>
+        <p id="proj-sub">Voice-first driving buddy · One-day multi-agent build tracker</p>
+        <div class="meta-row" id="summary-pills"></div>
+      </div>
+      <div class="actions">
+        <button class="btn-primary" id="share-btn" type="button">Share link</button>
+        <button class="btn-secondary" id="refresh-btn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="overall-card">
+      <div class="overall-top">
+        <h2>Overall Build &amp; Launch Readiness</h2>
+        <span class="big-pct" id="overall-pct">0%</span>
+      </div>
+      <div class="track"><div class="fill" id="overall-fill" style="width: 0%"></div></div>
+      <div class="meta-row" id="updated-row"></div>
+    </section>
+
+    <div class="toolbar">
+      <h2 class="section-title">Engineering Agents (1–6)</h2>
+      <div class="filters" role="tablist" aria-label="Filter status">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="done" type="button">Done</button>
+        <button class="filter-btn" data-filter="in_progress" type="button">In Progress</button>
+        <button class="filter-btn" data-filter="pending" type="button">Up Next</button>
+      </div>
+    </div>
+    <div class="grid" id="agents-grid"></div>
+
+    <div class="toolbar">
+      <h2 class="section-title">Release &amp; Launch Tracks</h2>
+    </div>
+    <div class="grid" id="milestones-grid"></div>
+
+    <footer>
+      Peppiro · Playful Pastel Build Dashboard · Public-safe summary (zero credentials or user data)
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">Link copied to clipboard!</div>
+
+  <script>
+    const FALLBACK_DATA = {
+  "project": "Peppiro v0.1",
+  "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
+  "updatedAt": "2026-12-15T10:46:00+05:30",
+  "agents": [
+    {
+      "id": "agent-1",
+      "name": "Agent 1 · Architect",
+      "folder": "PROJECT_BRIEF.md · docs/ · shared/",
+      "status": "done",
+      "percent": 100,
+      "badge": "Approved & Locked",
+      "highlights": [
+        "Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens",
+        "Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)",
+        "Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)",
+        "Created cross-agent change request log (docs/requests.md)"
+      ],
+      "pending": []
+    },
+    {
+      "id": "agent-2",
+      "name": "Agent 2 · Backend",
+      "folder": "backend/",
+      "status": "done",
+      "percent": 90,
+      "badge": "24/24 Tests Pass",
+      "highlights": [
+        "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
+        "Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services",
+        "Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund",
+        "Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"
+      ],
+      "pending": [
+        "Deploy to Cloud Run (asia-south1) once gcloud CLI & Secret Manager keys are configured"
+      ]
+    },
+    {
+      "id": "agent-3",
+      "name": "Agent 3 · Database & Security",
+      "folder": "supabase/",
+      "status": "done",
+      "percent": 85,
+      "badge": "66 pgTAP Assertions",
+      "highlights": [
+        "Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index",
+        "Configured strict RLS policies & append-only immutability triggers",
+        "Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs",
+        "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)"
+      ],
+      "pending": [
+        "Run supabase test db & push to Mumbai project once Supabase CLI + Docker are installed"
+      ]
+    },
+    {
+      "id": "agent-4",
+      "name": "Agent 4 · iOS App & CarPlay",
+      "folder": "ios/",
+      "status": "in_progress",
+      "percent": 95,
+      "badge": "11/11 Sim Tests Pass",
+      "highlights": [
+        "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
+        "Drew animated 6-mood cartoon Iro synced to speech loudness",
+        "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
+        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 2 UI tests pass on Simulator"
+      ],
+      "pending": [
+        "Signing & installing build onto test iPhone 15 Pro Max now"
+      ]
+    },
+    {
+      "id": "agent-5",
+      "name": "Agent 5 · Android App",
+      "folder": "android/",
+      "status": "done",
+      "percent": 95,
+      "badge": "17/17 Tests Pass",
+      "highlights": [
+        "Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)",
+        "Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences",
+        "Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService",
+        "Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"
+      ],
+      "pending": [
+        "Sign release APK/AAB with production keystore & attach device for instrumented tests"
+      ]
+    },
+    {
+      "id": "agent-6",
+      "name": "Agent 6 · QA, Simulation & Store",
+      "folder": "tests/ · simulation/ · store/",
+      "status": "done",
+      "percent": 90,
+      "badge": "All Local Checks Pass",
+      "highlights": [
+        "Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script",
+        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)",
+        "Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics",
+        "Drafted App Store & Play listings, privacy labels & privacy/terms web pages"
+      ],
+      "pending": [
+        "Run live API/prompt/genuine/k6 suite against deployed Cloud Run URL"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ms-asc",
+      "name": "App Store Connect Setup",
+      "status": "done",
+      "percent": 85,
+      "badge": "Drafts Saved",
+      "highlights": [
+        "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
+        "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
+        "Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR",
+        "Created TestFlight internal testing group (Peppiro Pilot Internal)"
+      ],
+      "pending": [
+        "Fill 7 App Privacy labels in App Store Connect web UI, upload screenshots & TestFlight build"
+      ]
+    },
+    {
+      "id": "ms-iphone",
+      "name": "iPhone Physical Device Install",
+      "status": "in_progress",
+      "percent": 70,
+      "badge": "Installing Now",
+      "highlights": [
+        "Created & imported Apple Development signing certificate into Keychain",
+        "Created & installed development provisioning profile for test iPhone 15 Pro Max"
+      ],
+      "pending": [
+        "Agent 4 completing signed device build & devicectl installation"
+      ]
+    },
+    {
+      "id": "ms-admin",
+      "name": "Admin Web Minimum",
+      "status": "pending",
+      "percent": 0,
+      "badge": "Queued",
+      "highlights": [],
+      "pending": [
+        "Build Next.js admin dashboard for Netlify once backend Cloud Run URL is live"
+      ]
+    },
+    {
+      "id": "ms-cloud",
+      "name": "Supabase & Cloud Run Live Deploy",
+      "status": "pending",
+      "percent": 0,
+      "badge": "Needs Keys & CLIs",
+      "highlights": [],
+      "pending": [
+        "Fill .env / Secret Manager, install gcloud & Supabase CLI, push DB & deploy backend"
+      ]
+    },
+    {
+      "id": "ms-play",
+      "name": "Google Play Console Setup",
+      "status": "pending",
+      "percent": 0,
+      "badge": "Queued",
+      "highlights": [],
+      "pending": [
+        "Create Google Play app listing, upload signed AAB to internal track & fill Data Safety"
+      ]
+    },
+    {
+      "id": "ms-pilot",
+      "name": "Desk Simulation, Walk Test & 7 PM Car Pilot",
+      "status": "pending",
+      "percent": 0,
+      "badge": "7:00 PM IST Gate",
+      "highlights": [],
+      "pending": [
+        "Play 3 Chennai GPX routes, complete 15-min walk test, verify go/no-go checklist at 7 PM IST"
+      ]
+    }
+  ]
+};
+
+    let currentFilter = 'all';
+    let lastData = FALLBACK_DATA;
+
+    function statusPill(status) {
+      if (status === 'done') return '<span class="pill mint">Done</span>';
+      if (status === 'in_progress') return '<span class="pill peach">In Progress</span>';
+      return '<span class="pill lavender">Up Next</span>';
+    }
+
+    function barClass(status) {
+      if (status === 'done') return 'fill';
+      if (status === 'in_progress') return 'fill peach';
+      return 'fill pending';
+    }
+
+    function renderCards(items, containerId) {
+      const el = document.getElementById(containerId);
+      const filtered = currentFilter === 'all' ? items : items.filter(i => i.status === currentFilter);
+      if (!filtered.length) {
+        el.innerHTML = '<div class="card"><p style="margin:0;color:var(--muted)">No items match this filter.</p></div>';
+        return;
+      }
+      el.innerHTML = filtered.map(item => `
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>${item.name}</h3>
+              ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+              ${statusPill(item.status)}
+              ${item.badge ? `<span class="pill" style="font-size:12px">${item.badge}</span>` : ''}
+            </div>
+          </div>
+          <div class="progress-row">
+            <div class="track"><div class="${barClass(item.status)}" style="width:${item.percent}%"></div></div>
+            <span class="pct-label">${item.percent}%</span>
+          </div>
+          <ul class="items">
+            ${(item.highlights || []).map(h => `<li><span class="ic-done">✓</span><span>${h}</span></li>`).join('')}
+            ${(item.pending || []).map(p => `<li><span class="ic-pend">○</span><span class="pend-text">${p}</span></li>`).join('')}
+          </ul>
+        </article>
+      `).join('');
+    }
+
+    function render(data) {
+      lastData = data;
+      document.getElementById('proj-title').textContent = data.project;
+      document.getElementById('proj-sub').textContent = data.tagline;
+
+      const all = [...(data.agents || []), ...(data.milestones || [])];
+      const avg = all.length ? Math.round(all.reduce((s, x) => s + x.percent, 0) / all.length) : 0;
+      const doneCount = all.filter(x => x.status === 'done').length;
+      const progCount = all.filter(x => x.status === 'in_progress').length;
+      const pendCount = all.filter(x => x.status === 'pending').length;
+
+      document.getElementById('overall-pct').textContent = `${avg}%`;
+      document.getElementById('overall-fill').style.width = `${avg}%`;
+
+      document.getElementById('summary-pills').innerHTML = `
+        <span class="pill mint">✓ ${doneCount} Done</span>
+        <span class="pill peach">● ${progCount} Active</span>
+        <span class="pill lavender">○ ${pendCount} Queued</span>
+      `;
+
+      const dt = data.updatedAt ? new Date(data.updatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) : 'Just now';
+      document.getElementById('updated-row').innerHTML = `
+        <span class="pill">Last updated: ${dt}</span>
+        <span class="pill">Code &amp; tests: 6/6 agents built</span>
+      `;
+
+      renderCards(data.agents || [], 'agents-grid');
+      renderCards(data.milestones || [], 'milestones-grid');
+    }
+
+    async function loadStatus() {
+      try {
+        const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(res.statusText);
+        const json = await res.json();
+        render(json);
+      } catch (e) {
+        render(lastData);
+      }
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        renderCards(lastData.agents || [], 'agents-grid');
+        renderCards(lastData.milestones || [], 'milestones-grid');
+      });
+    });
+
+    document.getElementById('share-btn').addEventListener('click', async () => {
+      const url = window.location.href;
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: 'Peppiro v0.1 Build Progress', url });
+          return;
+        }
+        await navigator.clipboard.writeText(url);
+      } catch (_) {}
+      const t = document.getElementById('toast');
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2200);
+    });
+
+    document.getElementById('refresh-btn').addEventListener('click', loadStatus);
+    loadStatus();
+  </script>
+</body>
+</html>
