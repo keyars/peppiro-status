@@ -125,17 +125,17 @@
       align-items: center;
       gap: 6px;
       font-size: 13px;
-      font-weight: 700;
-      padding: 6px 12px;
+      font-weight: 800;
+      padding: 6px 14px;
       border-radius: 999px;
-      background: #FFF1E0;
-      color: #8F4700;
-      border: 1.5px solid #F7C794;
+      background: var(--peach);
+      color: #2A180D;
+      border: none;
     }
     .waiting-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
     }
     .waiting-item {
       background: rgba(42,36,64,0.72);
@@ -268,8 +268,15 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+    @media (max-width: 780px) {
+      .waiting-list,
+      .grid {
+        grid-template-columns: 1fr;
+      }
     }
     .card {
       background: var(--surface);
@@ -278,25 +285,27 @@
       display: flex;
       flex-direction: column;
       gap: 14px;
+      height: 100%;
       border: 1px solid rgba(201,184,255,0.12);
     }
     .card-head {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
+      align-items: center;
+      gap: 12px;
     }
     .identity {
       display: flex;
-      align-items: flex-start;
-      gap: 13px;
+      align-items: center;
+      gap: 12px;
       min-width: 0;
+      flex: 1;
     }
     .avatar-wrap {
       flex: none;
-      width: 58px;
-      height: 58px;
-      border-radius: 20px;
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
       background: #2A2440;
       display: flex;
       align-items: center;
@@ -304,40 +313,71 @@
       border: 2.5px solid var(--border);
       box-shadow: 0 6px 16px rgba(0,0,0,0.22);
     }
+    .avatar-wrap svg {
+      width: 34px;
+      height: 34px;
+    }
     .avatar-wrap.done { border-color: var(--mint); background: rgba(30,77,62,0.55); }
     .avatar-wrap.in_progress { border-color: var(--peach); }
     .avatar-wrap.waiting { border-color: var(--danger); box-shadow: 0 0 0 4px rgba(255,180,196,0.16); }
+    .card-title-block {
+      min-width: 0;
+      flex: 1;
+    }
     .card-head h3 {
       margin: 0;
       font-family: 'Baloo 2', system-ui, sans-serif;
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 800;
       line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .role-sub {
       font-size: 13px;
       font-weight: 600;
       color: var(--muted);
       margin-top: 2px;
+      line-height: 1.3;
+    }
+    .card-status {
+      flex: none;
+      display: flex;
+      align-items: center;
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
     }
     .task-chip {
       display: inline-block;
-      margin-top: 5px;
       font-size: 12px;
       font-weight: 700;
       color: var(--mint);
       background: rgba(142,240,200,0.10);
-      padding: 3px 10px;
+      padding: 4px 10px;
       border-radius: 999px;
+    }
+    .badge-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--raised);
+      color: var(--soft);
     }
     .folder {
       display: inline-block;
-      margin-top: 5px;
-      font-size: 11.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
       font-weight: 700;
       color: var(--lavender);
       background: var(--raised);
-      padding: 3px 9px;
+      padding: 4px 10px;
       border-radius: 999px;
     }
     .progress-row {
@@ -350,11 +390,13 @@
       height: 10px;
     }
     .pct-label {
-      min-width: 44px;
+      min-width: 86px;
       text-align: right;
       font-family: 'Baloo 2', system-ui, sans-serif;
       font-weight: 700;
       font-size: 16px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
       color: var(--soft);
     }
     ul.items {
@@ -363,6 +405,7 @@
       list-style: none;
       display: flex;
       flex-direction: column;
+      flex: 1;
       gap: 7px;
       font-size: 14px;
       line-height: 1.4;
@@ -472,456 +515,9 @@
   <div class="toast" id="toast">Link copied to clipboard!</div>
 
   <script>
-    const FALLBACK_DATA = {"project":"Peppiro v0.1","tagline":"Voice-first driving buddy · One-day multi-agent build tracker","updatedAt":"2026-12-15T11:54:00+05:30","agents":[{"id":"agent-1","name":"Agent 1 · Architect","folder":"PROJECT_BRIEF.md · docs/ · shared/","status":"done","percent":100,"badge":"Approved & Locked","highlights":["Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens","Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)","Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)","Created cross-agent change request log (docs/requests.md)"],"pending":[],"codename":"Archie","role":"Architect & Contract Lead","avatar":"architect","currentTask":"API contract & schema locked"},{"id":"agent-2","name":"Agent 2 · Backend","folder":"backend/","status":"in_progress","percent":67,"badge":"24/24 Unit Tests Pass","highlights":["Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations","Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services","Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund","Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"],"pending":["Configure Google Secret Manager & .env keys","Deploy Fastify backend to Cloud Run (asia-south1)"],"codename":"Bolt","role":"Backend API Engineer","avatar":"backend","currentTask":"Ready for Cloud Run deploy"},{"id":"agent-3","name":"Agent 3 · Database & Security","folder":"supabase/","status":"done","percent":100,"badge":"Live in Mumbai · Verified","highlights":["Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index","Configured strict RLS policies & append-only immutability triggers","Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs","Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)","Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed","Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"],"pending":[],"codename":"Vault","role":"Database & Security Guardian","avatar":"database","currentTask":"Mumbai Supabase live & verified"},{"id":"agent-4","name":"Agent 4 · iOS App & CarPlay","folder":"ios/","status":"in_progress","percent":71,"badge":"16/16 Tests · Live Supabase on iPhone","highlights":["Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens","Drew animated 6-mood cartoon Iro synced to speech loudness","Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off","Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass","Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"],"pending":["Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish","Archive & upload TestFlight Build 1 (0.1.0)"],"codename":"Swift","role":"iOS & CarPlay Engineer","avatar":"ios","currentTask":"Installed on iPhone · ready for final API URL"},{"id":"agent-5","name":"Agent 5 · Android App","folder":"android/","status":"in_progress","percent":67,"badge":"17/17 Unit Tests Pass","highlights":["Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)","Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences","Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService","Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"],"pending":["Wire live Supabase + Cloud Run URLs & run device instrumented tests","Sign release APK & AAB with production keystore"],"codename":"Droid","role":"Android Drive-Mode Engineer","avatar":"android","currentTask":"Ready for spoken-Yes fix & live URL"},{"id":"agent-6","name":"Agent 6 · QA, Simulation & Store","folder":"tests/ · simulation/ · store/","status":"in_progress","percent":67,"badge":"Local QA & Assets Pass","highlights":["Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script","Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)","Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics","Drafted App Store & Play listings, privacy labels & privacy/terms web pages"],"pending":["Run live API, 40-prompt & 50-genuine suite against Cloud Run","Install k6 & run 20-VU 5-minute load test"],"codename":"Scout","role":"QA, GPX Sim & Store Assets","avatar":"qa","currentTask":"Waiting for live backend to run 40-prompt & k6"},{"id":"agent-7","name":"Agent 7 · Web Admin Builder","folder":"admin/","badge":"17/17 Tests · Netlify Logged In","highlights":["Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture","Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions","Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"],"pending":["Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"],"percent":75,"status":"in_progress","waitingForUser":"Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.","codename":"Nova","role":"Web Admin Builder","avatar":"admin","currentTask":"Built & tested · switching target to Firebase Hosting"},{"id":"agent-8","name":"Agent 8 · Admin Security QA","folder":"tests/admin-qa/","badge":"7/7 API · 36 Files Audited","highlights":["Built admin-api-security.test.mjs & audit-admin-web.mjs","Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)","Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)","Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"],"pending":["Run admin-api-security.test.mjs against live Cloud Run URL"],"percent":80,"status":"in_progress","codename":"Aegis","role":"Admin Security Auditor","avatar":"security","currentTask":"36 files audited · ready for live endpoint test"},{"id":"agent-9","name":"Agent 9 · iOS Deep QA & Shots","folder":"ios/PeppiroUITests/ · tests/ios-qa/","badge":"16/16 Tests · 5 App Store Shots","highlights":["Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)","Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator","Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)","Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"],"pending":["Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"],"percent":80,"status":"in_progress","codename":"Pixel","role":"iOS QA & Screenshot Specialist","avatar":"ios_qa","currentTask":"16/16 tests pass · 5 App Store shots ready"},{"id":"agent-10","name":"Agent 10 · Android Deep QA","folder":"android/.../qa/ · tests/android-qa/","badge":"34/34 Tests · 13/13 Security Pass","highlights":["Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI","Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)","Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)","Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"],"pending":["Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL","Run instrumented tests on emulator/device & sign release AAB"],"percent":67,"status":"in_progress","codename":"Spark","role":"Android QA & Bug Hunter","avatar":"android_qa","currentTask":"34/34 tests pass · flagged spoken-Yes bug"},{"id":"agent-11","name":"Agent 11 · Iro Human-Emotion AI","folder":"backend/src/prompts/ · tests/conversation/","badge":"34/34 Tests · 80/80 Sim Pass","highlights":["Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)","Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards","Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"],"pending":["Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"],"percent":75,"status":"in_progress","waitingForUser":"Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.","codename":"Echo","role":"Iro Emotion & Voice AI Trainer","avatar":"ai_voice","currentTask":"80/80 mock pass · waiting for Gemini key"},{"id":"agent-17","name":"Agent 17 · Google Cloud & APIs","folder":"infra/gcp/","badge":"5/5 Script Tests · gcloud Logged In","highlights":["Verified gcloud SDK 595.0.0 installed & completed browser login","Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)","Passed 5/5 verify-scripts.test.mjs tests"],"pending":["Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh","Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"],"waitingForUser":"Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.","percent":60,"status":"in_progress","codename":"Stratos","role":"Google Cloud & Firebase DevOps","avatar":"cloud","currentTask":"GCP scripts ready · waiting for billing pick"}],"milestones":[{"id":"ms-asc","name":"App Store Connect Setup","status":"in_progress","percent":50,"badge":"Drafts Saved · Needs Assets","highlights":["Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities","Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes","Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR","Created TestFlight internal testing group (Peppiro Pilot Internal)","Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"],"pending":["Upload the 5 captured 6.9-inch screenshots to App Store Connect","Complete App Privacy Nutrition Labels (7 data types in web UI)","Complete Export / App Compliance & Paid Apps / Tax compliance setup","Attach review screenshots for the 6 subscriptions & 2 top-ups","Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"],"waitingForUser":"App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).","codename":"App Store Connect","role":"Apple Store & TestFlight","avatar":"store_apple","currentTask":"Uploading 6.9\" shots & completing labels"},{"id":"ms-iphone","name":"iPhone Physical Device Install","status":"in_progress","percent":75,"badge":"Live Supabase on Device","highlights":["Created & imported Apple Development signing certificate into Keychain","Created & installed development provisioning profile for test iPhone 15 Pro Max","Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"],"pending":["Reinstall final build once Cloud Run API_BASE_URL is deployed"],"codename":"iPhone Pilot Device","role":"Physical Hardware Install","avatar":"iphone","currentTask":"Live Supabase on device · awaiting Cloud Run URL"},{"id":"ms-cloud","name":"Supabase & Cloud Run Live Deploy","status":"in_progress","percent":75,"badge":"Supabase Live · Needs Backend Keys","highlights":["Connected official Supabase MCP to Pro organization","Provisioned Mumbai (ap-south-1) Supabase project & initialized .env","Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"],"pending":["Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"],"waitingForUser":"Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run.","codename":"Cloud & APIs Deploy","role":"Supabase + GCP Cloud Run","avatar":"cloud","currentTask":"Supabase live · awaiting GCP billing pick"},{"id":"ms-admin","name":"Admin Web Minimum","status":"in_progress","percent":67,"badge":"Built & Audited · Firebase Next","highlights":["Next.js admin app built & 17/17 Vitest/RTL tests pass","Compiled .next chunk security & zero-PII audit passed (36 files)"],"pending":["Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"],"waitingForUser":"Confirm switching hosting to Firebase Hosting (peppiro.web.app & peppiro-admin.web.app).","codename":"Admin Web Console","role":"Firebase Hosting (peppiro-admin.web.app)","avatar":"admin","currentTask":"Ready for Firebase Hosting setup"},{"id":"ms-play","name":"Google Play Console Setup","status":"pending","percent":0,"badge":"Queued","highlights":[],"pending":["Create Play Console app listing & upload icons/feature graphic","Complete Data Safety & AI-generated content forms","Upload signed AAB to Play Internal Testing track"],"waitingForUser":"Google Play Console: provide Play Console access or release keystore for signed Android AAB.","codename":"Google Play Console","role":"Android Internal Track","avatar":"store_play","currentTask":"Awaiting Play Console access / keystore"},{"id":"ms-pilot","name":"Desk Simulation, Walk Test & 7 PM Car Pilot","status":"pending","percent":0,"badge":"7:00 PM IST Gate","highlights":[],"pending":["Run 3 Chennai GPX routes in iOS Simulator / Android Emulator","Complete 15-minute real-phone walk test","Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"],"codename":"Desk Sim & 7 PM Pilot","role":"Chennai Route Validation","avatar":"car","currentTask":"Queued behind live Cloud Run deploy"}],"postDeployment":[{"id":"agent-12","name":"Agent 12 · Marketing Website","folder":"marketing/website/","badge":"9/9 Tests · Netlify Logged In","highlights":["Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator","Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config","Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"],"pending":["Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"],"percent":75,"status":"in_progress","waitingForUser":"Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.","codename":"Aura","role":"Marketing Website Builder","avatar":"website","currentTask":"Built & tested · switching target to Firebase Hosting"},{"id":"agent-13","name":"Agent 13 · Content & Social Studio","folder":"marketing/content/ · marketing/social/","badge":"100% Kit Ready","highlights":["Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)","Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags","Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts","Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"],"pending":[],"percent":100,"status":"done","codename":"Quill","role":"Content & Social Studio","avatar":"content","currentTask":"Articles, scripts & PNG card studio ready"},{"id":"agent-14","name":"Agent 14 · Sales & Fleet Outreach","folder":"sales/","badge":"100% Playbook Ready","highlights":["Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks","Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard","Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"],"pending":[],"percent":100,"status":"done","codename":"Apex","role":"Sales & Fleet Strategist","avatar":"sales","currentTask":"Fleet pitch deck, outreach & ROI calc ready"},{"id":"agent-15","name":"Agent 15 · Market & Trend Intel","folder":"intel/","badge":"7/7 Tests · Briefing Ready","highlights":["Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization","Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing","Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"],"pending":["Activate weekly post-deployment schedule once Cloud Run is live"],"percent":75,"status":"in_progress","codename":"Radar","role":"Market & Trend Analyst","avatar":"intel","currentTask":"Trend briefing & weekly watcher ready"},{"id":"agent-16","name":"Agent 16 · Crash & Store Auto-Reply","folder":"ops/","badge":"14/14 Tests · Mock Verified","highlights":["Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker","Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)","Passed 14/14 ops tests & mock crash/review CLI runs"],"pending":["Connect live store/admin env vars & activate hourly/daily schedule post-deploy"],"percent":75,"status":"in_progress","codename":"Pulse","role":"Crash Ops & Review Responder","avatar":"ops","currentTask":"SLO crash digest & store auto-reply ready"}],"leadStatus":"🚗 Keyar is driving — will reply after reaching office."}; 24/24 Vitest tests pass"
-      ],
-      "pending": [
-        "Configure Google Secret Manager & .env keys",
-        "Deploy Fastify backend to Cloud Run (asia-south1)"
-      ],
-      "codename": "Bolt",
-      "role": "Backend API Engineer",
-      "avatar": "backend",
-      "currentTask": "Ready for Cloud Run deploy"
-    },
-    {
-      "id": "agent-3",
-      "name": "Agent 3 · Database & Security",
-      "folder": "supabase/",
-      "status": "done",
-      "percent": 100,
-      "badge": "Live in Mumbai · Verified",
-      "highlights": [
-        "Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index",
-        "Configured strict RLS policies & append-only immutability triggers",
-        "Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs",
-        "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)",
-        "Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed",
-        "Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"
-      ],
-      "pending": [],
-      "codename": "Vault",
-      "role": "Database & Security Guardian",
-      "avatar": "database",
-      "currentTask": "Mumbai Supabase live & verified"
-    },
-    {
-      "id": "agent-4",
-      "name": "Agent 4 · iOS App & CarPlay",
-      "folder": "ios/",
-      "status": "in_progress",
-      "percent": 71,
-      "badge": "16/16 Tests · Live Supabase on iPhone",
-      "highlights": [
-        "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
-        "Drew animated 6-mood cartoon Iro synced to speech loudness",
-        "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
-        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass",
-        "Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"
-      ],
-      "pending": [
-        "Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish",
-        "Archive & upload TestFlight Build 1 (0.1.0)"
-      ],
-      "codename": "Swift",
-      "role": "iOS & CarPlay Engineer",
-      "avatar": "ios",
-      "currentTask": "Installed on iPhone · ready for final API URL"
-    },
-    {
-      "id": "agent-5",
-      "name": "Agent 5 · Android App",
-      "folder": "android/",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "17/17 Unit Tests Pass",
-      "highlights": [
-        "Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)",
-        "Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences",
-        "Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService",
-        "Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"
-      ],
-      "pending": [
-        "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
-        "Sign release APK & AAB with production keystore"
-      ],
-      "codename": "Droid",
-      "role": "Android Drive-Mode Engineer",
-      "avatar": "android",
-      "currentTask": "Ready for spoken-Yes fix & live URL"
-    },
-    {
-      "id": "agent-6",
-      "name": "Agent 6 · QA, Simulation & Store",
-      "folder": "tests/ · simulation/ · store/",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "Local QA & Assets Pass",
-      "highlights": [
-        "Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script",
-        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)",
-        "Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics",
-        "Drafted App Store & Play listings, privacy labels & privacy/terms web pages"
-      ],
-      "pending": [
-        "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
-        "Install k6 & run 20-VU 5-minute load test"
-      ],
-      "codename": "Scout",
-      "role": "QA, GPX Sim & Store Assets",
-      "avatar": "qa",
-      "currentTask": "Waiting for live backend to run 40-prompt & k6"
-    },
-    {
-      "id": "agent-7",
-      "name": "Agent 7 · Web Admin Builder",
-      "folder": "admin/",
-      "badge": "17/17 Tests · Netlify Logged In",
-      "highlights": [
-        "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture",
-        "Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions",
-        "Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"
-      ],
-      "pending": [
-        "Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"
-      ],
-      "percent": 75,
-      "status": "in_progress",
-      "waitingForUser": "Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.",
-      "codename": "Nova",
-      "role": "Web Admin Builder",
-      "avatar": "admin",
-      "currentTask": "Built & tested · switching target to Firebase Hosting"
-    },
-    {
-      "id": "agent-8",
-      "name": "Agent 8 · Admin Security QA",
-      "folder": "tests/admin-qa/",
-      "badge": "7/7 API · 36 Files Audited",
-      "highlights": [
-        "Built admin-api-security.test.mjs & audit-admin-web.mjs",
-        "Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)",
-        "Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)",
-        "Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"
-      ],
-      "pending": [
-        "Run admin-api-security.test.mjs against live Cloud Run URL"
-      ],
-      "percent": 80,
-      "status": "in_progress",
-      "codename": "Aegis",
-      "role": "Admin Security Auditor",
-      "avatar": "security",
-      "currentTask": "36 files audited · ready for live endpoint test"
-    },
-    {
-      "id": "agent-9",
-      "name": "Agent 9 · iOS Deep QA & Shots",
-      "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
-      "badge": "16/16 Tests · 5 App Store Shots",
-      "highlights": [
-        "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
-        "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
-        "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
-        "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"
-      ],
-      "pending": [
-        "Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"
-      ],
-      "percent": 80,
-      "status": "in_progress",
-      "codename": "Pixel",
-      "role": "iOS QA & Screenshot Specialist",
-      "avatar": "ios_qa",
-      "currentTask": "16/16 tests pass · 5 App Store shots ready"
-    },
-    {
-      "id": "agent-10",
-      "name": "Agent 10 · Android Deep QA",
-      "folder": "android/.../qa/ · tests/android-qa/",
-      "badge": "34/34 Tests · 13/13 Security Pass",
-      "highlights": [
-        "Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI",
-        "Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)",
-        "Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)",
-        "Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"
-      ],
-      "pending": [
-        "Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL",
-        "Run instrumented tests on emulator/device & sign release AAB"
-      ],
-      "percent": 67,
-      "status": "in_progress",
-      "codename": "Spark",
-      "role": "Android QA & Bug Hunter",
-      "avatar": "android_qa",
-      "currentTask": "34/34 tests pass · flagged spoken-Yes bug"
-    },
-    {
-      "id": "agent-11",
-      "name": "Agent 11 · Iro Human-Emotion AI",
-      "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "34/34 Tests · 80/80 Sim Pass",
-      "highlights": [
-        "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
-        "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
-        "Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"
-      ],
-      "pending": [
-        "Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"
-      ],
-      "percent": 75,
-      "status": "in_progress",
-      "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.",
-      "codename": "Echo",
-      "role": "Iro Emotion & Voice AI Trainer",
-      "avatar": "ai_voice",
-      "currentTask": "80/80 mock pass · waiting for Gemini key"
-    },
-    {
-      "id": "agent-17",
-      "name": "Agent 17 · Google Cloud & APIs",
-      "folder": "infra/gcp/",
-      "badge": "5/5 Script Tests · gcloud Logged In",
-      "highlights": [
-        "Verified gcloud SDK 595.0.0 installed & completed browser login",
-        "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
-        "Passed 5/5 verify-scripts.test.mjs tests"
-      ],
-      "pending": [
-        "Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh",
-        "Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"
-      ],
-      "waitingForUser": "Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.",
-      "percent": 60,
-      "status": "in_progress",
-      "codename": "Stratos",
-      "role": "Google Cloud & Firebase DevOps",
-      "avatar": "cloud",
-      "currentTask": "GCP scripts ready · waiting for billing pick"
-    }
-  ],
-  "milestones": [
-    {
-      "id": "ms-asc",
-      "name": "App Store Connect Setup",
-      "status": "in_progress",
-      "percent": 50,
-      "badge": "Drafts Saved · Needs Assets",
-      "highlights": [
-        "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
-        "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
-        "Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR",
-        "Created TestFlight internal testing group (Peppiro Pilot Internal)",
-        "Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"
-      ],
-      "pending": [
-        "Upload the 5 captured 6.9-inch screenshots to App Store Connect",
-        "Complete App Privacy Nutrition Labels (7 data types in web UI)",
-        "Complete Export / App Compliance & Paid Apps / Tax compliance setup",
-        "Attach review screenshots for the 6 subscriptions & 2 top-ups",
-        "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
-      ],
-      "waitingForUser": "App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).",
-      "codename": "App Store Connect",
-      "role": "Apple Store & TestFlight",
-      "avatar": "store_apple",
-      "currentTask": "Uploading 6.9\" shots & completing labels"
-    },
-    {
-      "id": "ms-iphone",
-      "name": "iPhone Physical Device Install",
-      "status": "in_progress",
-      "percent": 75,
-      "badge": "Live Supabase on Device",
-      "highlights": [
-        "Created & imported Apple Development signing certificate into Keychain",
-        "Created & installed development provisioning profile for test iPhone 15 Pro Max",
-        "Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"
-      ],
-      "pending": [
-        "Reinstall final build once Cloud Run API_BASE_URL is deployed"
-      ],
-      "codename": "iPhone Pilot Device",
-      "role": "Physical Hardware Install",
-      "avatar": "iphone",
-      "currentTask": "Live Supabase on device · awaiting Cloud Run URL"
-    },
-    {
-      "id": "ms-cloud",
-      "name": "Supabase & Cloud Run Live Deploy",
-      "status": "in_progress",
-      "percent": 75,
-      "badge": "Supabase Live · Needs Backend Keys",
-      "highlights": [
-        "Connected official Supabase MCP to Pro organization",
-        "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
-        "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"
-      ],
-      "pending": [
-        "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
-      ],
-      "waitingForUser": "Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run.",
-      "codename": "Cloud & APIs Deploy",
-      "role": "Supabase + GCP Cloud Run",
-      "avatar": "cloud",
-      "currentTask": "Supabase live · awaiting GCP billing pick"
-    },
-    {
-      "id": "ms-admin",
-      "name": "Admin Web Minimum",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "Built & Audited · Firebase Next",
-      "highlights": [
-        "Next.js admin app built & 17/17 Vitest/RTL tests pass",
-        "Compiled .next chunk security & zero-PII audit passed (36 files)"
-      ],
-      "pending": [
-        "Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"
-      ],
-      "waitingForUser": "Confirm switching hosting to Firebase Hosting (peppiro.web.app & peppiro-admin.web.app).",
-      "codename": "Admin Web Console",
-      "role": "Firebase Hosting (peppiro-admin.web.app)",
-      "avatar": "admin",
-      "currentTask": "Ready for Firebase Hosting setup"
-    },
-    {
-      "id": "ms-play",
-      "name": "Google Play Console Setup",
-      "status": "pending",
-      "percent": 0,
-      "badge": "Queued",
-      "highlights": [],
-      "pending": [
-        "Create Play Console app listing & upload icons/feature graphic",
-        "Complete Data Safety & AI-generated content forms",
-        "Upload signed AAB to Play Internal Testing track"
-      ],
-      "waitingForUser": "Google Play Console: provide Play Console access or release keystore for signed Android AAB.",
-      "codename": "Google Play Console",
-      "role": "Android Internal Track",
-      "avatar": "store_play",
-      "currentTask": "Awaiting Play Console access / keystore"
-    },
-    {
-      "id": "ms-pilot",
-      "name": "Desk Simulation, Walk Test & 7 PM Car Pilot",
-      "status": "pending",
-      "percent": 0,
-      "badge": "7:00 PM IST Gate",
-      "highlights": [],
-      "pending": [
-        "Run 3 Chennai GPX routes in iOS Simulator / Android Emulator",
-        "Complete 15-minute real-phone walk test",
-        "Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"
-      ],
-      "codename": "Desk Sim & 7 PM Pilot",
-      "role": "Chennai Route Validation",
-      "avatar": "car",
-      "currentTask": "Queued behind live Cloud Run deploy"
-    }
-  ],
-  "postDeployment": [
-    {
-      "id": "agent-12",
-      "name": "Agent 12 · Marketing Website",
-      "folder": "marketing/website/",
-      "badge": "9/9 Tests · Netlify Logged In",
-      "highlights": [
-        "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
-        "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config",
-        "Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"
-      ],
-      "pending": [
-        "Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"
-      ],
-      "percent": 75,
-      "status": "in_progress",
-      "waitingForUser": "Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.",
-      "codename": "Aura",
-      "role": "Marketing Website Builder",
-      "avatar": "website",
-      "currentTask": "Built & tested · switching target to Firebase Hosting"
-    },
-    {
-      "id": "agent-13",
-      "name": "Agent 13 · Content & Social Studio",
-      "folder": "marketing/content/ · marketing/social/",
-      "badge": "100% Kit Ready",
-      "highlights": [
-        "Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)",
-        "Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags",
-        "Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts",
-        "Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"
-      ],
-      "pending": [],
-      "percent": 100,
-      "status": "done",
-      "codename": "Quill",
-      "role": "Content & Social Studio",
-      "avatar": "content",
-      "currentTask": "Articles, scripts & PNG card studio ready"
-    },
-    {
-      "id": "agent-14",
-      "name": "Agent 14 · Sales & Fleet Outreach",
-      "folder": "sales/",
-      "badge": "100% Playbook Ready",
-      "highlights": [
-        "Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks",
-        "Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard",
-        "Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"
-      ],
-      "pending": [],
-      "percent": 100,
-      "status": "done",
-      "codename": "Apex",
-      "role": "Sales & Fleet Strategist",
-      "avatar": "sales",
-      "currentTask": "Fleet pitch deck, outreach & ROI calc ready"
-    },
-    {
-      "id": "agent-15",
-      "name": "Agent 15 · Market & Trend Intel",
-      "folder": "intel/",
-      "badge": "7/7 Tests · Briefing Ready",
-      "highlights": [
-        "Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization",
-        "Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing",
-        "Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"
-      ],
-      "pending": [
-        "Activate weekly post-deployment schedule once Cloud Run is live"
-      ],
-      "percent": 75,
-      "status": "in_progress",
-      "codename": "Radar",
-      "role": "Market & Trend Analyst",
-      "avatar": "intel",
-      "currentTask": "Trend briefing & weekly watcher ready"
-    },
-    {
-      "id": "agent-16",
-      "name": "Agent 16 · Crash & Store Auto-Reply",
-      "folder": "ops/",
-      "badge": "14/14 Tests · Mock Verified",
-      "highlights": [
-        "Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker",
-        "Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)",
-        "Passed 14/14 ops tests & mock crash/review CLI runs"
-      ],
-      "pending": [
-        "Connect live store/admin env vars & activate hourly/daily schedule post-deploy"
-      ],
-      "percent": 75,
-      "status": "in_progress",
-      "codename": "Pulse",
-      "role": "Crash Ops & Review Responder",
-      "avatar": "ops",
-      "currentTask": "SLO crash digest & store auto-reply ready"
-    }
-  ]
-};
+    /* FALLBACK_DATA_START */
+    const FALLBACK_DATA = {"project":"Peppiro v0.1","tagline":"Voice-first driving buddy · One-day multi-agent build tracker","updatedAt":"2026-12-15T11:57:00+05:30","agents":[{"id":"agent-1","name":"Agent 1 · Architect","folder":"PROJECT_BRIEF.md · docs/ · shared/","status":"done","percent":100,"badge":"Approved & Locked","highlights":["Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens","Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)","Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)","Created cross-agent change request log (docs/requests.md)"],"pending":[],"codename":"OClockArchie","role":"Architect & Contract Lead","avatar":"architect","currentTask":"API contract & schema locked"},{"id":"agent-2","name":"Agent 2 · Backend","folder":"backend/","status":"in_progress","percent":67,"badge":"24/24 Unit Tests Pass","highlights":["Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations","Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services","Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund","Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"],"pending":["Configure Google Secret Manager & .env keys","Deploy Fastify backend to Cloud Run (asia-south1)"],"codename":"OClockBolt","role":"Backend API Engineer","avatar":"backend","currentTask":"Ready for Cloud Run deploy"},{"id":"agent-3","name":"Agent 3 · Database & Security","folder":"supabase/","status":"done","percent":100,"badge":"Live in Mumbai · Verified","highlights":["Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index","Configured strict RLS policies & append-only immutability triggers","Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs","Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)","Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed","Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"],"pending":[],"codename":"OClockVault","role":"Database & Security Guardian","avatar":"database","currentTask":"Mumbai Supabase live & verified"},{"id":"agent-4","name":"Agent 4 · iOS App & CarPlay","folder":"ios/","status":"in_progress","percent":71,"badge":"16/16 Tests · Live Supabase on iPhone","highlights":["Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens","Drew animated 6-mood cartoon Iro synced to speech loudness","Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off","Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass","Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"],"pending":["Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish","Archive & upload TestFlight Build 1 (0.1.0)"],"codename":"OClockSwift","role":"iOS & CarPlay Engineer","avatar":"ios","currentTask":"Installed on iPhone · ready for final API URL"},{"id":"agent-5","name":"Agent 5 · Android App","folder":"android/","status":"in_progress","percent":67,"badge":"17/17 Unit Tests Pass","highlights":["Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)","Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences","Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService","Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"],"pending":["Wire live Supabase + Cloud Run URLs & run device instrumented tests","Sign release APK & AAB with production keystore"],"codename":"OClockDroid","role":"Android Drive-Mode Engineer","avatar":"android","currentTask":"Ready for spoken-Yes fix & live URL"},{"id":"agent-6","name":"Agent 6 · QA, Simulation & Store","folder":"tests/ · simulation/ · store/","status":"in_progress","percent":67,"badge":"Local QA & Assets Pass","highlights":["Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script","Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)","Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics","Drafted App Store & Play listings, privacy labels & privacy/terms web pages"],"pending":["Run live API, 40-prompt & 50-genuine suite against Cloud Run","Install k6 & run 20-VU 5-minute load test"],"codename":"OClockScout","role":"QA, GPX Sim & Store Assets","avatar":"qa","currentTask":"Waiting for live backend to run 40-prompt & k6"},{"id":"agent-7","name":"Agent 7 · Web Admin Builder","folder":"admin/","badge":"17/17 Tests · Netlify Logged In","highlights":["Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture","Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions","Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"],"pending":["Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"],"percent":75,"status":"in_progress","waitingForUser":"Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.","codename":"OClockNova","role":"Web Admin Builder","avatar":"admin","currentTask":"Built & tested · switching target to Firebase Hosting"},{"id":"agent-8","name":"Agent 8 · Admin Security QA","folder":"tests/admin-qa/","badge":"7/7 API · 36 Files Audited","highlights":["Built admin-api-security.test.mjs & audit-admin-web.mjs","Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)","Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)","Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"],"pending":["Run admin-api-security.test.mjs against live Cloud Run URL"],"percent":80,"status":"in_progress","codename":"OClockAegis","role":"Admin Security Auditor","avatar":"security","currentTask":"36 files audited · ready for live endpoint test"},{"id":"agent-9","name":"Agent 9 · iOS Deep QA & Shots","folder":"ios/PeppiroUITests/ · tests/ios-qa/","badge":"16/16 Tests · 5 App Store Shots","highlights":["Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)","Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator","Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)","Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"],"pending":["Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"],"percent":80,"status":"in_progress","codename":"OClockPixel","role":"iOS QA & Screenshot Specialist","avatar":"ios_qa","currentTask":"16/16 tests pass · 5 App Store shots ready"},{"id":"agent-10","name":"Agent 10 · Android Deep QA","folder":"android/.../qa/ · tests/android-qa/","badge":"34/34 Tests · 13/13 Security Pass","highlights":["Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI","Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)","Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)","Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"],"pending":["Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL","Run instrumented tests on emulator/device & sign release AAB"],"percent":67,"status":"in_progress","codename":"OClockSpark","role":"Android QA & Bug Hunter","avatar":"android_qa","currentTask":"34/34 tests pass · flagged spoken-Yes bug"},{"id":"agent-11","name":"Agent 11 · Iro Human-Emotion AI","folder":"backend/src/prompts/ · tests/conversation/","badge":"34/34 Tests · 80/80 Sim Pass","highlights":["Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)","Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards","Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"],"pending":["Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"],"percent":75,"status":"in_progress","waitingForUser":"Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.","codename":"OClockEcho","role":"Iro Emotion & Voice AI Trainer","avatar":"ai_voice","currentTask":"80/80 mock pass · waiting for Gemini key"},{"id":"agent-17","name":"Agent 17 · Google Cloud & APIs","folder":"infra/gcp/","badge":"5/5 Script Tests · gcloud Logged In","highlights":["Verified gcloud SDK 595.0.0 installed & completed browser login","Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)","Passed 5/5 verify-scripts.test.mjs tests"],"pending":["Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh","Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"],"waitingForUser":"Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.","percent":60,"status":"in_progress","codename":"OClockStratos","role":"Google Cloud & Firebase DevOps","avatar":"cloud","currentTask":"GCP scripts ready · waiting for billing pick"}],"milestones":[{"id":"ms-asc","name":"App Store Connect Setup","status":"in_progress","percent":50,"badge":"Drafts Saved · Needs Assets","highlights":["Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities","Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes","Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR","Created TestFlight internal testing group (Peppiro Pilot Internal)","Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"],"pending":["Upload the 5 captured 6.9-inch screenshots to App Store Connect","Complete App Privacy Nutrition Labels (7 data types in web UI)","Complete Export / App Compliance & Paid Apps / Tax compliance setup","Attach review screenshots for the 6 subscriptions & 2 top-ups","Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"],"waitingForUser":"App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).","codename":"App Store Connect","role":"Apple Store & TestFlight","avatar":"store_apple","currentTask":"Uploading 6.9\" shots & completing labels"},{"id":"ms-iphone","name":"iPhone Physical Device Install","status":"in_progress","percent":75,"badge":"Live Supabase on Device","highlights":["Created & imported Apple Development signing certificate into Keychain","Created & installed development provisioning profile for test iPhone 15 Pro Max","Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"],"pending":["Reinstall final build once Cloud Run API_BASE_URL is deployed"],"codename":"iPhone Pilot Device","role":"Physical Hardware Install","avatar":"iphone","currentTask":"Live Supabase on device · awaiting Cloud Run URL"},{"id":"ms-cloud","name":"Supabase & Cloud Run Live Deploy","status":"in_progress","percent":75,"badge":"Supabase Live · Needs Backend Keys","highlights":["Connected official Supabase MCP to Pro organization","Provisioned Mumbai (ap-south-1) Supabase project & initialized .env","Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"],"pending":["Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"],"waitingForUser":"Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run.","codename":"Cloud & APIs Deploy","role":"Supabase + GCP Cloud Run","avatar":"cloud","currentTask":"Supabase live · awaiting GCP billing pick"},{"id":"ms-admin","name":"Admin Web Minimum","status":"in_progress","percent":67,"badge":"Built & Audited · Firebase Next","highlights":["Next.js admin app built & 17/17 Vitest/RTL tests pass","Compiled .next chunk security & zero-PII audit passed (36 files)"],"pending":["Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"],"waitingForUser":"Confirm switching hosting to Firebase Hosting (peppiro.web.app & peppiro-admin.web.app).","codename":"Admin Web Console","role":"Firebase Hosting (peppiro-admin.web.app)","avatar":"admin","currentTask":"Ready for Firebase Hosting setup"},{"id":"ms-play","name":"Google Play Console Setup","status":"pending","percent":0,"badge":"Queued","highlights":[],"pending":["Create Play Console app listing & upload icons/feature graphic","Complete Data Safety & AI-generated content forms","Upload signed AAB to Play Internal Testing track"],"waitingForUser":"Google Play Console: provide Play Console access or release keystore for signed Android AAB.","codename":"Google Play Console","role":"Android Internal Track","avatar":"store_play","currentTask":"Awaiting Play Console access / keystore"},{"id":"ms-pilot","name":"Desk Simulation, Walk Test & 7 PM Car Pilot","status":"pending","percent":0,"badge":"7:00 PM IST Gate","highlights":[],"pending":["Run 3 Chennai GPX routes in iOS Simulator / Android Emulator","Complete 15-minute real-phone walk test","Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"],"codename":"Desk Sim & 7 PM Pilot","role":"Chennai Route Validation","avatar":"car","currentTask":"Queued behind live Cloud Run deploy"}],"postDeployment":[{"id":"agent-12","name":"Agent 12 · Marketing Website","folder":"marketing/website/","badge":"9/9 Tests · Netlify Logged In","highlights":["Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator","Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config","Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"],"pending":["Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"],"percent":75,"status":"in_progress","waitingForUser":"Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.","codename":"OClockAura","role":"Marketing Website Builder","avatar":"website","currentTask":"Built & tested · switching target to Firebase Hosting"},{"id":"agent-13","name":"Agent 13 · Content & Social Studio","folder":"marketing/content/ · marketing/social/","badge":"100% Kit Ready","highlights":["Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)","Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags","Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts","Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"],"pending":[],"percent":100,"status":"done","codename":"OClockQuill","role":"Content & Social Studio","avatar":"content","currentTask":"Articles, scripts & PNG card studio ready"},{"id":"agent-14","name":"Agent 14 · Sales & Fleet Outreach","folder":"sales/","badge":"100% Playbook Ready","highlights":["Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks","Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard","Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"],"pending":[],"percent":100,"status":"done","codename":"OClockApex","role":"Sales & Fleet Strategist","avatar":"sales","currentTask":"Fleet pitch deck, outreach & ROI calc ready"},{"id":"agent-15","name":"Agent 15 · Market & Trend Intel","folder":"intel/","badge":"7/7 Tests · Briefing Ready","highlights":["Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization","Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing","Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"],"pending":["Activate weekly post-deployment schedule once Cloud Run is live"],"percent":75,"status":"in_progress","codename":"OClockRadar","role":"Market & Trend Analyst","avatar":"intel","currentTask":"Trend briefing & weekly watcher ready"},{"id":"agent-16","name":"Agent 16 · Crash & Store Auto-Reply","folder":"ops/","badge":"14/14 Tests · Mock Verified","highlights":["Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker","Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)","Passed 14/14 ops tests & mock crash/review CLI runs"],"pending":["Connect live store/admin env vars & activate hourly/daily schedule post-deploy"],"percent":75,"status":"in_progress","codename":"OClockPulse","role":"Crash Ops & Review Responder","avatar":"ops","currentTask":"SLO crash digest & store auto-reply ready"}],"leadStatus":"🚗 Keyar is driving — will reply after reaching office."};
+    /* FALLBACK_DATA_END */
 
     let currentFilter = 'all';
     let lastData = FALLBACK_DATA;
@@ -987,31 +583,32 @@
       el.innerHTML = filtered.map(item => {
         const ringClass = item.waitingForUser ? 'waiting' : item.status;
         const iconSvg = AVATAR_SVGS[item.avatar] || AVATAR_SVGS.architect;
-        const title = item.codename ? `${item.codename}` : item.name;
-        const subtitle = item.role ? `${item.name} · ${item.role}` : '';
+        const title = item.codename || item.name;
+        const agentPrefix = item.id && item.id.startsWith('agent-') ? item.name.split(' · ')[0] : '';
+        const subtitle = agentPrefix && item.role ? `${agentPrefix} · ${item.role}` : (item.role || '');
         return `
         <article class="card">
           <div class="card-head">
             <div class="identity">
               <div class="avatar-wrap ${ringClass}" aria-hidden="true">${iconSvg}</div>
-              <div style="min-width:0">
-                <h3>${title}</h3>
+              <div class="card-title-block">
+                <h3 title="${title}">${title}</h3>
                 ${subtitle ? `<div class="role-sub">${subtitle}</div>` : ''}
-                <div style="display:flex;flex-wrap:wrap;gap:5px">
-                  ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
-                  ${item.currentTask ? `<span class="task-chip">${item.currentTask}</span>` : ''}
-                </div>
               </div>
             </div>
-            <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none">
+            <div class="card-status">
               ${item.waitingForUser ? '<span class="pill danger">⏳ Needs You</span>' : statusPill(item.status)}
-              ${item.badge ? `<span class="pill" style="font-size:12px">${item.badge}</span>` : ''}
             </div>
+          </div>
+          <div class="card-meta">
+            ${item.currentTask ? `<span class="task-chip">${item.currentTask}</span>` : ''}
+            ${item.badge ? `<span class="badge-pill">${item.badge}</span>` : ''}
+            ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
           </div>
           ${item.waitingForUser ? `<div class="waiting-banner"><strong>Waiting for your instruction:</strong> ${item.waitingForUser}</div>` : ''}
           <div class="progress-row">
             <div class="track"><div class="${barClass(item.status)}" style="width:${item.percent}%"></div></div>
-            <span class="pct-label" style="min-width:86px">${item.done}/${item.total} · ${item.percent}%</span>
+            <span class="pct-label">${item.done}/${item.total} · ${item.percent}%</span>
           </div>
           <ul class="items">
             ${(item.highlights || []).map(h => `<li><span class="ic-done">✓</span><span>${h}</span></li>`).join('')}
@@ -1065,12 +662,16 @@
       if (waitingItems.length || leadStatusText) {
         spotlight.classList.add('visible');
         document.getElementById('waiting-count').textContent = String(waitingItems.length);
-        document.getElementById('waiting-list').innerHTML = waitingItems.map(w => `
+        document.getElementById('waiting-list').innerHTML = waitingItems.map(w => {
+          const label = w.codename
+            ? (w.id && w.id.startsWith('agent-') ? `${w.codename} · ${w.name.split(' · ')[0]} (${w.role})` : `${w.codename} · ${w.role || w.name}`)
+            : w.name;
+          return `
           <div class="waiting-item">
-            <strong>${w.codename ? `${w.codename} · ${w.name}` : w.name}</strong>
+            <strong>${label}</strong>
             ${w.waitingForUser}
-          </div>
-        `).join('');
+          </div>`;
+        }).join('');
       } else {
         spotlight.classList.remove('visible');
       }

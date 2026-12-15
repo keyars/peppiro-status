@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:54:00+05:30",
+  "updatedAt": "2026-12-15T11:57:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -17,7 +17,7 @@
         "Created cross-agent change request log (docs/requests.md)"
       ],
       "pending": [],
-      "codename": "Archie",
+      "codename": "OClockArchie",
       "role": "Architect & Contract Lead",
       "avatar": "architect",
       "currentTask": "API contract & schema locked"
@@ -39,7 +39,7 @@
         "Configure Google Secret Manager & .env keys",
         "Deploy Fastify backend to Cloud Run (asia-south1)"
       ],
-      "codename": "Bolt",
+      "codename": "OClockBolt",
       "role": "Backend API Engineer",
       "avatar": "backend",
       "currentTask": "Ready for Cloud Run deploy"
@@ -60,7 +60,7 @@
         "Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"
       ],
       "pending": [],
-      "codename": "Vault",
+      "codename": "OClockVault",
       "role": "Database & Security Guardian",
       "avatar": "database",
       "currentTask": "Mumbai Supabase live & verified"
@@ -83,7 +83,7 @@
         "Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ],
-      "codename": "Swift",
+      "codename": "OClockSwift",
       "role": "iOS & CarPlay Engineer",
       "avatar": "ios",
       "currentTask": "Installed on iPhone · ready for final API URL"
@@ -105,7 +105,7 @@
         "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
         "Sign release APK & AAB with production keystore"
       ],
-      "codename": "Droid",
+      "codename": "OClockDroid",
       "role": "Android Drive-Mode Engineer",
       "avatar": "android",
       "currentTask": "Ready for spoken-Yes fix & live URL"
@@ -127,7 +127,7 @@
         "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
         "Install k6 & run 20-VU 5-minute load test"
       ],
-      "codename": "Scout",
+      "codename": "OClockScout",
       "role": "QA, GPX Sim & Store Assets",
       "avatar": "qa",
       "currentTask": "Waiting for live backend to run 40-prompt & k6"
@@ -148,7 +148,7 @@
       "percent": 75,
       "status": "in_progress",
       "waitingForUser": "Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.",
-      "codename": "Nova",
+      "codename": "OClockNova",
       "role": "Web Admin Builder",
       "avatar": "admin",
       "currentTask": "Built & tested · switching target to Firebase Hosting"
@@ -169,7 +169,7 @@
       ],
       "percent": 80,
       "status": "in_progress",
-      "codename": "Aegis",
+      "codename": "OClockAegis",
       "role": "Admin Security Auditor",
       "avatar": "security",
       "currentTask": "36 files audited · ready for live endpoint test"
@@ -190,7 +190,7 @@
       ],
       "percent": 80,
       "status": "in_progress",
-      "codename": "Pixel",
+      "codename": "OClockPixel",
       "role": "iOS QA & Screenshot Specialist",
       "avatar": "ios_qa",
       "currentTask": "16/16 tests pass · 5 App Store shots ready"
@@ -212,7 +212,7 @@
       ],
       "percent": 67,
       "status": "in_progress",
-      "codename": "Spark",
+      "codename": "OClockSpark",
       "role": "Android QA & Bug Hunter",
       "avatar": "android_qa",
       "currentTask": "34/34 tests pass · flagged spoken-Yes bug"
@@ -233,7 +233,7 @@
       "percent": 75,
       "status": "in_progress",
       "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.",
-      "codename": "Echo",
+      "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
       "currentTask": "80/80 mock pass · waiting for Gemini key"
@@ -255,7 +255,7 @@
       "waitingForUser": "Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.",
       "percent": 60,
       "status": "in_progress",
-      "codename": "Stratos",
+      "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
       "currentTask": "GCP scripts ready · waiting for billing pick"
@@ -399,7 +399,7 @@
       "percent": 75,
       "status": "in_progress",
       "waitingForUser": "Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.",
-      "codename": "Aura",
+      "codename": "OClockAura",
       "role": "Marketing Website Builder",
       "avatar": "website",
       "currentTask": "Built & tested · switching target to Firebase Hosting"
@@ -418,7 +418,7 @@
       "pending": [],
       "percent": 100,
       "status": "done",
-      "codename": "Quill",
+      "codename": "OClockQuill",
       "role": "Content & Social Studio",
       "avatar": "content",
       "currentTask": "Articles, scripts & PNG card studio ready"
@@ -436,7 +436,7 @@
       "pending": [],
       "percent": 100,
       "status": "done",
-      "codename": "Apex",
+      "codename": "OClockApex",
       "role": "Sales & Fleet Strategist",
       "avatar": "sales",
       "currentTask": "Fleet pitch deck, outreach & ROI calc ready"
@@ -456,7 +456,7 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "codename": "Radar",
+      "codename": "OClockRadar",
       "role": "Market & Trend Analyst",
       "avatar": "intel",
       "currentTask": "Trend briefing & weekly watcher ready"
@@ -476,7 +476,7 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "codename": "Pulse",
+      "codename": "OClockPulse",
       "role": "Crash Ops & Review Responder",
       "avatar": "ops",
       "currentTask": "SLO crash digest & store auto-reply ready"
