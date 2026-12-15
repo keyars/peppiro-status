@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:46:00+05:30",
+  "updatedAt": "2026-12-15T11:54:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -481,5 +481,6 @@
       "avatar": "ops",
       "currentTask": "SLO crash digest & store auto-reply ready"
     }
-  ]
+  ],
+  "leadStatus": "🚗 Keyar is driving — will reply after reaching office."
 }
