@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:37:15+05:30",
+  "updatedAt": "2026-12-15T23:38:30+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 212405842,
-        "freshPlusOutput": 15660380,
-        "totalPct": 70.3,
-        "freshPct": 63.4,
+        "totalTokens": 212945774,
+        "freshPlusOutput": 15681623,
+        "totalPct": 69.9,
+        "freshPct": 63.1,
         "cacheHitPct": 93.1,
-        "turns": 756
+        "turns": 759
       }
     },
     {
@@ -137,7 +137,7 @@
         "totalTokens": 6742259,
         "freshPlusOutput": 730471,
         "totalPct": 2.2,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 90.9,
         "turns": 44
       }
@@ -146,58 +146,55 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "Local QA & Assets Pass",
+      "status": "done",
+      "percent": 100,
+      "badge": "50/50 Genuine · 5,646 Load · 32/40 Prompts",
       "highlights": [
         "Executed 10-step live Firebase + Cloud Run E2E QA suite (real Chennai Porur Geocode, Places gas station, Maps yes, location-off chat & /v1/account/delete)",
-        "Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script",
-        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park) & App Store / Play graphics",
-        "Drafted App Store & Play listings, privacy labels & privacy/terms web pages"
+        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park), App Store / Play graphics, privacy labels & privacy/terms pages",
+        "50/50 Genuine-Answers PASS against live Cloud Run (p50 1,730 ms, 42 real open places, 0 fabricated ratings)",
+        "5,646/5,646 Node 20-VU Load PASS (75.03 RPS, p50 57 ms, p95 123 ms, 0.000% errors) & cleaned up all 16 test users",
+        "32/40 EN/HI/TA Prompts PASS (p50 1,461 ms) & caught 2 backend bugs in ask.ts (highly-rated follow-up regex & memoryAction)"
       ],
-      "pending": [
-        "Run 40-prompt & 50-genuine suite against Cloud Run",
-        "Install k6 & run 20-VU 5-minute load test"
-      ],
+      "pending": [],
       "codename": "OClockScout",
       "role": "QA, GPX Sim & Store Assets",
       "avatar": "qa",
-      "currentTask": "Running 40-prompt, 50-genuine & Cloud Run load tests",
+      "currentTask": "Live QA complete (50/50 genuine, 75 RPS load, 2 backend bugs logged)",
       "tokenStats": {
-        "totalTokens": 5293124,
-        "freshPlusOutput": 566033,
-        "totalPct": 1.8,
-        "freshPct": 2.3,
-        "cacheHitPct": 90.8,
-        "turns": 62
+        "totalTokens": 5724960,
+        "freshPlusOutput": 584471,
+        "totalPct": 1.9,
+        "freshPct": 2.4,
+        "cacheHitPct": 91.3,
+        "turns": 65
       }
     },
     {
       "id": "agent-7",
       "name": "Agent 7 · Web Admin Builder",
       "folder": "admin/",
-      "badge": "LIVE at peppiro-admin.web.app · 17/17 Tests",
+      "badge": "Admin v2 LIVE · 17/17 Admin + 50/50 API Tests",
       "highlights": [
         "Migrated Peppiro Admin to Firebase Auth + static export on Firebase Hosting (peppiro-admin.web.app)",
         "Isolated Super Admin Email + Password login (removed Google button, provisioned admin@peppiro.app owner)",
-        "Fixed auth/invalid-credential raw error banner -> friendly message + added Show/Hide password toggle (17/17 Vitest pass)"
+        "Fixed auth/invalid-credential raw error banner -> friendly message + added Show/Hide password toggle (17/17 Vitest pass)",
+        "Built & deployed 100% dynamic 5-section Admin v2 (Overview, Users, Plans >=80% Guard, Broadcasts, Finance/CSV Exports) with Today/Week/Month/Overall toggle on Firebase Hosting & Cloud Run peppiro-api-00005-sjc (17/17 Admin + 50/50 Backend)"
       ],
-      "pending": [
-        "Build Admin Platform Manager v1.0 (100% dynamic) from OClockStrat PRD & OClockCanvas Designs"
-      ],
-      "percent": 75,
-      "status": "in_progress",
+      "pending": [],
+      "percent": 100,
+      "status": "done",
       "codename": "OClockNova",
       "role": "Web Admin Developer",
       "avatar": "admin",
-      "currentTask": "Building 100% dynamic Admin v2 (5 sections + Today/Week/Month/Overall) & deploying",
+      "currentTask": "Dynamic 5-section Admin v2 LIVE (peppiro-admin.web.app + peppiro-api-00005-sjc)",
       "tokenStats": {
-        "totalTokens": 9874313,
-        "freshPlusOutput": 1118597,
-        "totalPct": 3.3,
-        "freshPct": 4.5,
-        "cacheHitPct": 90.1,
-        "turns": 65
+        "totalTokens": 11084890,
+        "freshPlusOutput": 1131904,
+        "totalPct": 3.6,
+        "freshPct": 4.6,
+        "cacheHitPct": 91.1,
+        "turns": 69
       }
     },
     {
@@ -213,11 +210,19 @@
         "QA & security-test Admin Platform Manager v1.0 after OClockNova builds it"
       ],
       "percent": 75,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockAegis",
       "role": "Admin Security & Browser QA",
       "avatar": "security",
-      "currentTask": "Verified Admin Super-Admin login & dashboard live; ready for Admin v1.0 QA"
+      "currentTask": "Running Vitest, security headers & live Chromium QA across all 5 Admin v2 sections",
+      "tokenStats": {
+        "totalTokens": 36358,
+        "freshPlusOutput": 20138,
+        "totalPct": 0,
+        "freshPct": 0.1,
+        "cacheHitPct": 45.5,
+        "turns": 2
+      }
     },
     {
       "id": "agent-9",
@@ -242,7 +247,7 @@
       "tokenStats": {
         "totalTokens": 18699208,
         "freshPlusOutput": 1062952,
-        "totalPct": 6.2,
+        "totalPct": 6.1,
         "freshPct": 4.3,
         "cacheHitPct": 94.8,
         "turns": 151
@@ -272,7 +277,7 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 3.7,
+        "totalPct": 3.6,
         "freshPct": 2.3,
         "cacheHitPct": 95.3,
         "turns": 59
@@ -419,7 +424,7 @@
         "totalTokens": 1693349,
         "freshPlusOutput": 259659,
         "totalPct": 0.6,
-        "freshPct": 1.1,
+        "freshPct": 1,
         "cacheHitPct": 89.6,
         "turns": 16
       }
@@ -442,12 +447,12 @@
       "pending": [],
       "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
       "tokenStats": {
-        "totalTokens": 840193,
-        "freshPlusOutput": 174502,
-        "totalPct": 0.3,
-        "freshPct": 0.7,
-        "cacheHitPct": 80.1,
-        "turns": 13
+        "totalTokens": 1770086,
+        "freshPlusOutput": 214967,
+        "totalPct": 0.6,
+        "freshPct": 0.9,
+        "cacheHitPct": 88.5,
+        "turns": 24
       }
     }
   ],
@@ -716,14 +721,14 @@
       "tokenStats": {
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
-        "totalPct": 0.4,
+        "totalPct": 0.3,
         "freshPct": 0.7,
         "cacheHitPct": 87.3,
         "turns": 12
       }
     }
   ],
-  "leadStatus": "🟢 Keyar is back · 2 Agents Running",
+  "leadStatus": "🟢 Keyar is back · 1 Agent Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1073,15 +1078,15 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:37 PM IST",
-    "grandTotalTokens": 301981231,
-    "grandFreshPlusOutput": 24661258,
-    "grandInputTokens": 22352305,
-    "grandCacheReadTokens": 277319973,
-    "grandOutputTokens": 2308953,
-    "overallCacheHitPct": 92.5,
-    "totalTurns": 1519,
-    "totalSessions": 33,
+    "asOf": "11:38 PM IST",
+    "grandTotalTokens": 305129827,
+    "grandFreshPlusOutput": 24774849,
+    "grandInputTokens": 22443305,
+    "grandCacheReadTokens": 280354978,
+    "grandOutputTokens": 2331544,
+    "overallCacheHitPct": 92.6,
+    "totalTurns": 1542,
+    "totalSessions": 34,
     "byAgent": [
       {
         "id": "agent-1",
@@ -1089,14 +1094,14 @@
         "role": "Architect & Main Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 756,
-        "inputTokens": 14694721,
-        "cacheReadTokens": 196745462,
-        "outputTokens": 965659,
-        "freshPlusOutput": 15660380,
-        "totalTokens": 212405842,
-        "totalPct": 70.3,
-        "freshPct": 63.4,
+        "turns": 759,
+        "inputTokens": 14709876,
+        "cacheReadTokens": 197264151,
+        "outputTokens": 971747,
+        "freshPlusOutput": 15681623,
+        "totalTokens": 212945774,
+        "totalPct": 69.9,
+        "freshPct": 63.1,
         "cacheHitPct": 93.1
       },
       {
@@ -1111,7 +1116,7 @@
         "outputTokens": 86725,
         "freshPlusOutput": 1062952,
         "totalTokens": 18699208,
-        "totalPct": 6.2,
+        "totalPct": 6.1,
         "freshPct": 4.3,
         "cacheHitPct": 94.8
       },
@@ -1143,7 +1148,7 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 3.7,
+        "totalPct": 3.6,
         "freshPct": 2.3,
         "cacheHitPct": 95.3
       },
@@ -1153,15 +1158,15 @@
         "role": "Web Admin Developer",
         "avatar": "admin",
         "sessions": 2,
-        "turns": 65,
-        "inputTokens": 961495,
-        "cacheReadTokens": 8755716,
-        "outputTokens": 157102,
-        "freshPlusOutput": 1118597,
-        "totalTokens": 9874313,
-        "totalPct": 3.3,
-        "freshPct": 4.5,
-        "cacheHitPct": 90.1
+        "turns": 69,
+        "inputTokens": 970977,
+        "cacheReadTokens": 9952986,
+        "outputTokens": 160927,
+        "freshPlusOutput": 1131904,
+        "totalTokens": 11084890,
+        "totalPct": 3.6,
+        "freshPct": 4.6,
+        "cacheHitPct": 91.1
       },
       {
         "id": "agent-11",
@@ -1192,7 +1197,7 @@
         "freshPlusOutput": 730471,
         "totalTokens": 6742259,
         "totalPct": 2.2,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 90.9
       },
       {
@@ -1201,15 +1206,15 @@
         "role": "QA, GPX Sim & Store Assets",
         "avatar": "qa",
         "sessions": 2,
-        "turns": 62,
-        "inputTokens": 477333,
-        "cacheReadTokens": 4727091,
-        "outputTokens": 88700,
-        "freshPlusOutput": 566033,
-        "totalTokens": 5293124,
-        "totalPct": 1.8,
-        "freshPct": 2.3,
-        "cacheHitPct": 90.8
+        "turns": 65,
+        "inputTokens": 488711,
+        "cacheReadTokens": 5140489,
+        "outputTokens": 95760,
+        "freshPlusOutput": 584471,
+        "totalTokens": 5724960,
+        "totalPct": 1.9,
+        "freshPct": 2.4,
+        "cacheHitPct": 91.3
       },
       {
         "id": "agent-2",
@@ -1260,6 +1265,22 @@
         "cacheHitPct": 86.4
       },
       {
+        "id": "agent-23",
+        "codename": "OClockBoard",
+        "role": "Status Dashboard & Telemetry Engineer",
+        "avatar": "board",
+        "sessions": 1,
+        "turns": 24,
+        "inputTokens": 201382,
+        "cacheReadTokens": 1555119,
+        "outputTokens": 13585,
+        "freshPlusOutput": 214967,
+        "totalTokens": 1770086,
+        "totalPct": 0.6,
+        "freshPct": 0.9,
+        "cacheHitPct": 88.5
+      },
+      {
         "id": "agent-21",
         "codename": "OClockCanvas",
         "role": "Playful Pastel Admin Designer",
@@ -1272,7 +1293,7 @@
         "freshPlusOutput": 259659,
         "totalTokens": 1693349,
         "totalPct": 0.6,
-        "freshPct": 1.1,
+        "freshPct": 1,
         "cacheHitPct": 89.6
       },
       {
@@ -1303,7 +1324,7 @@
         "outputTokens": 32344,
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
-        "totalPct": 0.4,
+        "totalPct": 0.3,
         "freshPct": 0.7,
         "cacheHitPct": 87.3
       },
@@ -1338,22 +1359,6 @@
         "totalPct": 0.3,
         "freshPct": 0.5,
         "cacheHitPct": 86.7
-      },
-      {
-        "id": "agent-23",
-        "codename": "OClockBoard",
-        "role": "Status Dashboard & Telemetry Engineer",
-        "avatar": "board",
-        "sessions": 1,
-        "turns": 13,
-        "inputTokens": 165854,
-        "cacheReadTokens": 665691,
-        "outputTokens": 8648,
-        "freshPlusOutput": 174502,
-        "totalTokens": 840193,
-        "totalPct": 0.3,
-        "freshPct": 0.7,
-        "cacheHitPct": 80.1
       },
       {
         "id": "agent-14",
@@ -1418,6 +1423,22 @@
         "totalPct": 0,
         "freshPct": 0.2,
         "cacheHitPct": 28.8
+      },
+      {
+        "id": "agent-8",
+        "codename": "OClockAegis",
+        "role": "Admin Security & Browser QA",
+        "avatar": "security",
+        "sessions": 1,
+        "turns": 2,
+        "inputTokens": 19457,
+        "cacheReadTokens": 16220,
+        "outputTokens": 681,
+        "freshPlusOutput": 20138,
+        "totalTokens": 36358,
+        "totalPct": 0,
+        "freshPct": 0.1,
+        "cacheHitPct": 45.5
       }
     ]
   }
