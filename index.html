@@ -416,7 +416,7 @@
     const FALLBACK_DATA = {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:30:00+05:30",
+  "updatedAt": "2026-12-15T11:34:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -474,7 +474,7 @@
       "folder": "ios/",
       "status": "in_progress",
       "percent": 71,
-      "badge": "11/11 Sim Tests · On Device",
+      "badge": "Wiring Live Supabase → iPhone",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
@@ -603,6 +603,22 @@
       "percent": 75,
       "status": "in_progress",
       "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark."
+    },
+    {
+      "id": "agent-17",
+      "name": "Agent 17 · Google Cloud & APIs",
+      "folder": "infra/gcp/",
+      "badge": "Building Scripts · Needs Auth",
+      "highlights": [
+        "Verified gcloud SDK 595.0.0 installed locally and triggered browser sign-in"
+      ],
+      "pending": [
+        "Build idempotent GCP bootstrap, Secret Manager, INR 2,000 budget alert & Cloud Run deploy scripts",
+        "Run 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh once gcloud login & Supabase backend key are ready"
+      ],
+      "waitingForUser": "Complete the Google Cloud sign-in tab just opened in Chrome (gcloud auth login) and add Supabase backend secret key to local .env.",
+      "percent": 33,
+      "status": "in_progress"
     }
   ],
   "milestones": [
@@ -654,9 +670,9 @@
         "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"
       ],
       "pending": [
-        "Add SUPABASE_SERVICE_ROLE_KEY, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
+        "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Google Cloud & APIs: approve installing gcloud CLI + sign in (or add SUPABASE_SERVICE_ROLE_KEY, GOOGLE_MAPS_API_KEY, GEMINI_API_KEY to local .env) so Cloud Run deploys."
+      "waitingForUser": "Google Cloud & APIs: approve installing gcloud CLI + sign in (or add Supabase backend secret key, GOOGLE_MAPS_API_KEY, GEMINI_API_KEY to local .env) so Cloud Run deploys."
     },
     {
       "id": "ms-admin",
