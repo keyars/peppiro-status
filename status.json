@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T16:52:00+05:30",
+  "updatedAt": "2026-12-15T16:57:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -220,7 +220,7 @@
       "id": "agent-11",
       "name": "Agent 11 · Iro Human-Emotion AI",
       "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "34/34 Tests · 80/80 Sim Pass",
+      "badge": "34/34 Tests · Gemini Key Ready",
       "highlights": [
         "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
         "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
@@ -231,34 +231,34 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.",
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "80/80 mock pass · waiting for Gemini key"
+      "currentTask": "Gemini key provisioned · ready for live 80-scenario run"
     },
     {
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "Project peppiro Created · Waiting Billing",
+      "badge": "APIs & Keys Live · Ready for Cloud Run",
       "highlights": [
         "Verified gcloud SDK 595.0.0 installed & completed browser login",
         "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
         "Passed 5/5 verify-scripts.test.mjs tests",
-        "Created standalone GCP project peppiro under dedicated Peppiro GCP profile"
+        "Created standalone GCP project peppiro under dedicated Peppiro GCP profile",
+        "Linked dedicated INR billing account to peppiro & enabled 12 GCP + Firebase APIs",
+        "Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert"
       ],
       "pending": [
-        "Link new dedicated Peppiro Billing Account to peppiro & run 01-bootstrap-gcp.sh",
-        "Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"
+        "Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"
       ],
-      "waitingForUser": "Create new dedicated 'Peppiro Billing' account at console.cloud.google.com/billing/create so we can link it to peppiro.",
-      "percent": 67,
+      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.",
+      "percent": 86,
       "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "Project peppiro created · awaiting billing account"
+      "currentTask": "Maps + Gemini keys live · awaiting Supabase secret key"
     }
   ],
   "milestones": [
@@ -311,22 +311,23 @@
       "id": "ms-cloud",
       "name": "Supabase & Cloud Run Live Deploy",
       "status": "in_progress",
-      "percent": 80,
-      "badge": "Supabase Live · Needs Backend Keys",
+      "percent": 83,
+      "badge": "GCP & Keys Ready · Needs Supabase Key",
       "highlights": [
         "Connected official Supabase MCP to Pro organization",
         "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
         "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes",
-        "Created standalone GCP project peppiro"
+        "Created standalone GCP project peppiro",
+        "Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager"
       ],
       "pending": [
-        "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
+        "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Create new dedicated 'Peppiro Billing' account to link to peppiro, then add Supabase backend secret key.",
+      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).",
       "codename": "Cloud & APIs Deploy",
       "role": "Supabase + GCP Cloud Run",
       "avatar": "cloud",
-      "currentTask": "Project peppiro created · awaiting billing account"
+      "currentTask": "Maps + Gemini keys live · awaiting Supabase secret key"
     },
     {
       "id": "ms-admin",
