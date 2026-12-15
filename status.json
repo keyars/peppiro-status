@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T18:24:00+05:30",
+  "updatedAt": "2026-12-15T18:35:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -224,7 +224,7 @@
       "id": "agent-11",
       "name": "Agent 11 · Iro Human-Emotion AI",
       "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "80/80 Mock · Queued for Personal GCP",
+      "badge": "80/80 Mock · Enable AI Studio Prepay",
       "highlights": [
         "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
         "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
@@ -238,32 +238,33 @@
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "80/80 mock pass · awaiting personal GCP Gemini key",
-      "waitingForUser": "Queued behind new personal GCP project & Gemini key (do not fund old org project)."
+      "currentTask": "Personal peppiro-prod Gemini key created · add AI Studio prepay",
+      "waitingForUser": "Activate AI Studio prepay credits on personal project peppiro-prod at aistudio.google.com/projects (returned HTTP 402; no org block now)."
     },
     {
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "Dedicated Gmail Ready · Needs TOS & Billing",
+      "badge": "peppiro-prod Live · Ready for Cloud Run",
       "highlights": [
         "Verified gcloud SDK 595.0.0 installed & completed browser login",
         "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
         "Passed 5/5 verify-scripts.test.mjs tests",
         "Created standalone GCP project peppiro under dedicated Peppiro GCP profile",
         "Linked dedicated INR billing account to peppiro & enabled 12 GCP + Firebase APIs",
-        "Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert"
+        "Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert",
+        "Bootstrapped personal peppiro-prod GCP project (INR billing, 12 APIs, Secret Manager keys & ₹2,000 budget)"
       ],
       "pending": [
         "Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"
       ],
-      "waitingForUser": "Accept Google Cloud TOS + create INR Billing Account on the dedicated Peppiro Gmail, then paste SUPABASE_SERVICE_ROLE_KEY into local .env.",
-      "percent": 86,
+      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.",
+      "percent": 88,
       "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "Dedicated Peppiro Gmail logged in · awaiting TOS + billing"
+      "currentTask": "peppiro-prod APIs & keys live · awaiting Supabase secret key"
     }
   ],
   "milestones": [
@@ -318,23 +319,24 @@
       "id": "ms-cloud",
       "name": "Supabase & Cloud Run Live Deploy",
       "status": "in_progress",
-      "percent": 83,
-      "badge": "GCP & Keys Ready · Needs Supabase Key",
+      "percent": 86,
+      "badge": "peppiro-prod Ready · Needs Supabase Key",
       "highlights": [
         "Connected official Supabase MCP to Pro organization",
         "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
         "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes",
         "Created standalone GCP project peppiro",
-        "Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager"
+        "Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager",
+        "Bootstrapped personal peppiro-prod project (12 APIs, INR billing, Secret Manager keys & ₹2,000 budget)"
       ],
       "pending": [
         "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Accept Google Cloud TOS + create INR Billing Account on the dedicated Peppiro Gmail, and paste SUPABASE_SERVICE_ROLE_KEY into local .env.",
+      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).",
       "codename": "Cloud & APIs Deploy",
       "role": "Supabase + GCP Cloud Run",
       "avatar": "cloud",
-      "currentTask": "Supabase live · awaiting personal GCP TOS & billing"
+      "currentTask": "peppiro-prod keys live · awaiting Supabase secret key"
     },
     {
       "id": "ms-admin",
@@ -493,11 +495,11 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:24 PM IST",
-    "elapsedMinutes": 523,
-    "actualWorkingMinutes": 170,
-    "combinedAgentMinutes": 295,
-    "onHoldMinutes": 293,
+    "asOf": "06:35 PM IST",
+    "elapsedMinutes": 536,
+    "actualWorkingMinutes": 176,
+    "combinedAgentMinutes": 302,
+    "onHoldMinutes": 300,
     "notWorkingMinutes": 99,
     "hours": [
       {
@@ -632,84 +634,86 @@
         "label": "06–07 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 3,
-        "holdMin": 19,
+        "workingMin": 9,
+        "holdMin": 26,
         "idleMin": 0,
-        "summary": "Current hour (live) · Upgraded hourly timeline to auto-advance with live IST clock; ready for peppiro.app GCP setup",
+        "summary": "Current hour (live) · Created personal peppiro-prod GCP project, linked INR billing, bootstrapped 12 APIs, Secret Manager keys & ₹2,000 budget",
         "activeAgents": [
-          "agent-1"
+          "agent-1",
+          "agent-11",
+          "agent-17"
         ]
       }
     ],
     "agentHours": [
       {
         "id": "agent-1",
-        "window": "09:39–18:22",
-        "workingMin": 135,
+        "window": "09:39–18:35",
+        "workingMin": 138,
         "holdMin": 0,
-        "idleMin": 388
+        "idleMin": 398
       },
       {
         "id": "agent-4",
         "window": "10:06–11:35 & 17:17–17:20",
         "workingMin": 22,
-        "holdMin": 474,
+        "holdMin": 487,
         "idleMin": 27
       },
       {
         "id": "agent-9",
         "window": "11:10–11:41 & 17:25–17:55",
         "workingMin": 31,
-        "holdMin": 401,
+        "holdMin": 414,
         "idleMin": 91
       },
       {
         "id": "agent-10",
         "window": "11:10–11:38",
         "workingMin": 19,
-        "holdMin": 413,
+        "holdMin": 426,
         "idleMin": 91
       },
       {
         "id": "agent-7",
         "window": "11:10–11:24",
         "workingMin": 14,
-        "holdMin": 418,
+        "holdMin": 431,
         "idleMin": 91
       },
       {
         "id": "agent-5",
         "window": "10:06–10:29 & 17:17–17:20",
         "workingMin": 16,
-        "holdMin": 480,
+        "holdMin": 493,
         "idleMin": 27
       },
       {
         "id": "agent-11",
-        "window": "11:10–11:19 & 17:17–17:20",
-        "workingMin": 11,
-        "holdMin": 421,
+        "window": "11:10–11:19 & 17:17–17:20 & 18:34",
+        "workingMin": 12,
+        "holdMin": 433,
         "idleMin": 91
       },
       {
         "id": "agent-2",
         "window": "10:06–10:14 & 17:17–17:20",
         "workingMin": 10,
-        "holdMin": 486,
+        "holdMin": 499,
         "idleMin": 27
       },
       {
         "id": "agent-6",
         "window": "10:06–10:12",
         "workingMin": 6,
-        "holdMin": 490,
+        "holdMin": 503,
         "idleMin": 27
       },
       {
         "id": "agent-17",
-        "window": "11:34–11:36 & 16:54–16:56",
-        "workingMin": 5,
-        "holdMin": 403,
+        "window": "11:34–11:36 & 16:54–16:56 & 18:31–18:33",
+        "workingMin": 8,
+        "holdMin": 413,
         "idleMin": 115
       },
       {
@@ -717,20 +721,20 @@
         "window": "10:06–10:10",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 519
+        "idleMin": 532
       },
       {
         "id": "agent-8",
         "window": "11:10–11:14",
         "workingMin": 4,
-        "holdMin": 428,
+        "holdMin": 441,
         "idleMin": 91
       },
       {
         "id": "agent-12",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 420,
+        "holdMin": 433,
         "idleMin": 99
       },
       {
@@ -738,13 +742,13 @@
         "window": "11:18–11:23",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 519
+        "idleMin": 532
       },
       {
         "id": "agent-15",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 420,
+        "holdMin": 433,
         "idleMin": 99
       },
       {
@@ -752,13 +756,13 @@
         "window": "11:18–11:21",
         "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 520
+        "idleMin": 533
       },
       {
         "id": "agent-16",
         "window": "11:18–11:22",
         "workingMin": 3,
-        "holdMin": 421,
+        "holdMin": 434,
         "idleMin": 99
       }
     ],
