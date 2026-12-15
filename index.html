@@ -267,21 +267,58 @@
       align-items: flex-start;
       gap: 10px;
     }
+    .identity {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      min-width: 0;
+    }
+    .avatar-wrap {
+      flex: none;
+      width: 58px;
+      height: 58px;
+      border-radius: 20px;
+      background: #2A2440;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2.5px solid var(--border);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.22);
+    }
+    .avatar-wrap.done { border-color: var(--mint); background: rgba(30,77,62,0.55); }
+    .avatar-wrap.in_progress { border-color: var(--peach); }
+    .avatar-wrap.waiting { border-color: var(--danger); box-shadow: 0 0 0 4px rgba(255,180,196,0.16); }
     .card-head h3 {
       margin: 0;
       font-family: 'Baloo 2', system-ui, sans-serif;
-      font-size: 20px;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .role-sub {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .task-chip {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 12px;
       font-weight: 700;
-      line-height: 1.2;
+      color: var(--mint);
+      background: rgba(142,240,200,0.10);
+      padding: 3px 10px;
+      border-radius: 999px;
     }
     .folder {
       display: inline-block;
-      margin-top: 4px;
-      font-size: 12px;
+      margin-top: 5px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--lavender);
       background: var(--raised);
-      padding: 3px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
     }
     .progress-row {
@@ -416,7 +453,7 @@
     const FALLBACK_DATA = {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:42:00+05:30",
+  "updatedAt": "2026-12-15T11:46:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -431,7 +468,11 @@
         "Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)",
         "Created cross-agent change request log (docs/requests.md)"
       ],
-      "pending": []
+      "pending": [],
+      "codename": "Archie",
+      "role": "Architect & Contract Lead",
+      "avatar": "architect",
+      "currentTask": "API contract & schema locked"
     },
     {
       "id": "agent-2",
@@ -449,7 +490,11 @@
       "pending": [
         "Configure Google Secret Manager & .env keys",
         "Deploy Fastify backend to Cloud Run (asia-south1)"
-      ]
+      ],
+      "codename": "Bolt",
+      "role": "Backend API Engineer",
+      "avatar": "backend",
+      "currentTask": "Ready for Cloud Run deploy"
     },
     {
       "id": "agent-3",
@@ -466,7 +511,11 @@
         "Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed",
         "Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"
       ],
-      "pending": []
+      "pending": [],
+      "codename": "Vault",
+      "role": "Database & Security Guardian",
+      "avatar": "database",
+      "currentTask": "Mumbai Supabase live & verified"
     },
     {
       "id": "agent-4",
@@ -485,7 +534,11 @@
       "pending": [
         "Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish",
         "Archive & upload TestFlight Build 1 (0.1.0)"
-      ]
+      ],
+      "codename": "Swift",
+      "role": "iOS & CarPlay Engineer",
+      "avatar": "ios",
+      "currentTask": "Installed on iPhone · ready for final API URL"
     },
     {
       "id": "agent-5",
@@ -503,7 +556,11 @@
       "pending": [
         "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
         "Sign release APK & AAB with production keystore"
-      ]
+      ],
+      "codename": "Droid",
+      "role": "Android Drive-Mode Engineer",
+      "avatar": "android",
+      "currentTask": "Ready for spoken-Yes fix & live URL"
     },
     {
       "id": "agent-6",
@@ -521,7 +578,11 @@
       "pending": [
         "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
         "Install k6 & run 20-VU 5-minute load test"
-      ]
+      ],
+      "codename": "Scout",
+      "role": "QA, GPX Sim & Store Assets",
+      "avatar": "qa",
+      "currentTask": "Waiting for live backend to run 40-prompt & k6"
     },
     {
       "id": "agent-7",
@@ -534,11 +595,15 @@
         "Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"
       ],
       "pending": [
-        "Deploy admin/ to Netlify (admin.peppiro.app) with live env vars"
+        "Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Approve deploying admin/ to Netlify (and provide Cloud Run URL once deployed)."
+      "waitingForUser": "Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.",
+      "codename": "Nova",
+      "role": "Web Admin Builder",
+      "avatar": "admin",
+      "currentTask": "Built & tested · switching target to Firebase Hosting"
     },
     {
       "id": "agent-8",
@@ -555,7 +620,11 @@
         "Run admin-api-security.test.mjs against live Cloud Run URL"
       ],
       "percent": 80,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Aegis",
+      "role": "Admin Security Auditor",
+      "avatar": "security",
+      "currentTask": "36 files audited · ready for live endpoint test"
     },
     {
       "id": "agent-9",
@@ -572,7 +641,11 @@
         "Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"
       ],
       "percent": 80,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Pixel",
+      "role": "iOS QA & Screenshot Specialist",
+      "avatar": "ios_qa",
+      "currentTask": "16/16 tests pass · 5 App Store shots ready"
     },
     {
       "id": "agent-10",
@@ -590,7 +663,11 @@
         "Run instrumented tests on emulator/device & sign release AAB"
       ],
       "percent": 67,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Spark",
+      "role": "Android QA & Bug Hunter",
+      "avatar": "android_qa",
+      "currentTask": "34/34 tests pass · flagged spoken-Yes bug"
     },
     {
       "id": "agent-11",
@@ -607,7 +684,11 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark."
+      "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark.",
+      "codename": "Echo",
+      "role": "Iro Emotion & Voice AI Trainer",
+      "avatar": "ai_voice",
+      "currentTask": "80/80 mock pass · waiting for Gemini key"
     },
     {
       "id": "agent-17",
@@ -621,11 +702,15 @@
       ],
       "pending": [
         "Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh",
-        "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
+        "Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"
       ],
       "waitingForUser": "Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.",
       "percent": 60,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Stratos",
+      "role": "Google Cloud & Firebase DevOps",
+      "avatar": "cloud",
+      "currentTask": "GCP scripts ready · waiting for billing pick"
     }
   ],
   "milestones": [
@@ -649,7 +734,11 @@
         "Attach review screenshots for the 6 subscriptions & 2 top-ups",
         "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
       ],
-      "waitingForUser": "App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API)."
+      "waitingForUser": "App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).",
+      "codename": "App Store Connect",
+      "role": "Apple Store & TestFlight",
+      "avatar": "store_apple",
+      "currentTask": "Uploading 6.9\" shots & completing labels"
     },
     {
       "id": "ms-iphone",
@@ -664,7 +753,11 @@
       ],
       "pending": [
         "Reinstall final build once Cloud Run API_BASE_URL is deployed"
-      ]
+      ],
+      "codename": "iPhone Pilot Device",
+      "role": "Physical Hardware Install",
+      "avatar": "iphone",
+      "currentTask": "Live Supabase on device · awaiting Cloud Run URL"
     },
     {
       "id": "ms-cloud",
@@ -680,23 +773,30 @@
       "pending": [
         "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run."
+      "waitingForUser": "Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run.",
+      "codename": "Cloud & APIs Deploy",
+      "role": "Supabase + GCP Cloud Run",
+      "avatar": "cloud",
+      "currentTask": "Supabase live · awaiting GCP billing pick"
     },
     {
       "id": "ms-admin",
       "name": "Admin Web Minimum",
       "status": "in_progress",
-      "percent": 75,
-      "badge": "Built & Audited · Ready for Netlify",
+      "percent": 67,
+      "badge": "Built & Audited · Firebase Next",
       "highlights": [
         "Next.js admin app built & 17/17 Vitest/RTL tests pass",
-        "Compiled .next chunk security & zero-PII audit passed (36 files)",
-        "Netlify CLI authenticated & ready to create sites"
+        "Compiled .next chunk security & zero-PII audit passed (36 files)"
       ],
       "pending": [
-        "Deploy admin web to Netlify (admin.peppiro.app)"
+        "Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"
       ],
-      "waitingForUser": "Say 'Deploy Peppiro site & Admin to Netlify' when ready to publish."
+      "waitingForUser": "Confirm switching hosting to Firebase Hosting (peppiro.web.app & peppiro-admin.web.app).",
+      "codename": "Admin Web Console",
+      "role": "Firebase Hosting (peppiro-admin.web.app)",
+      "avatar": "admin",
+      "currentTask": "Ready for Firebase Hosting setup"
     },
     {
       "id": "ms-play",
@@ -710,7 +810,11 @@
         "Complete Data Safety & AI-generated content forms",
         "Upload signed AAB to Play Internal Testing track"
       ],
-      "waitingForUser": "Google Play Console: provide Play Console access or release keystore for signed Android AAB."
+      "waitingForUser": "Google Play Console: provide Play Console access or release keystore for signed Android AAB.",
+      "codename": "Google Play Console",
+      "role": "Android Internal Track",
+      "avatar": "store_play",
+      "currentTask": "Awaiting Play Console access / keystore"
     },
     {
       "id": "ms-pilot",
@@ -723,7 +827,11 @@
         "Run 3 Chennai GPX routes in iOS Simulator / Android Emulator",
         "Complete 15-minute real-phone walk test",
         "Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"
-      ]
+      ],
+      "codename": "Desk Sim & 7 PM Pilot",
+      "role": "Chennai Route Validation",
+      "avatar": "car",
+      "currentTask": "Queued behind live Cloud Run deploy"
     }
   ],
   "postDeployment": [
@@ -738,11 +846,15 @@
         "Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"
       ],
       "pending": [
-        "Deploy marketing/website/ to Netlify (peppiro.app)"
+        "Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Say 'Deploy Peppiro site & Admin to Netlify' to publish peppiro.app."
+      "waitingForUser": "Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.",
+      "codename": "Aura",
+      "role": "Marketing Website Builder",
+      "avatar": "website",
+      "currentTask": "Built & tested · switching target to Firebase Hosting"
     },
     {
       "id": "agent-13",
@@ -757,7 +869,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done"
+      "status": "done",
+      "codename": "Quill",
+      "role": "Content & Social Studio",
+      "avatar": "content",
+      "currentTask": "Articles, scripts & PNG card studio ready"
     },
     {
       "id": "agent-14",
@@ -771,7 +887,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done"
+      "status": "done",
+      "codename": "Apex",
+      "role": "Sales & Fleet Strategist",
+      "avatar": "sales",
+      "currentTask": "Fleet pitch deck, outreach & ROI calc ready"
     },
     {
       "id": "agent-15",
@@ -787,7 +907,11 @@
         "Activate weekly post-deployment schedule once Cloud Run is live"
       ],
       "percent": 75,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Radar",
+      "role": "Market & Trend Analyst",
+      "avatar": "intel",
+      "currentTask": "Trend briefing & weekly watcher ready"
     },
     {
       "id": "agent-16",
@@ -803,7 +927,11 @@
         "Connect live store/admin env vars & activate hourly/daily schedule post-deploy"
       ],
       "percent": 75,
-      "status": "in_progress"
+      "status": "in_progress",
+      "codename": "Pulse",
+      "role": "Crash Ops & Review Responder",
+      "avatar": "ops",
+      "currentTask": "SLO crash digest & store auto-reply ready"
     }
   ]
 };
@@ -833,6 +961,30 @@
       return 'fill pending';
     }
 
+    const AVATAR_SVGS = {
+      architect: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="8" stroke="#C9B8FF" stroke-width="2.5"/><path d="M24 14L15 34M24 14L33 34M18 27h12" stroke="#8EF0C8" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="14" r="3" fill="#FFC2A8"/></svg>`,
+      backend: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="9" y="10" width="30" height="12" rx="5" fill="#4A4170" stroke="#C9B8FF" stroke-width="2"/><rect x="9" y="26" width="30" height="12" rx="5" fill="#4A4170" stroke="#8EF0C8" stroke-width="2"/><path d="M26 17l-4 7h6l-4 7" stroke="#FFC2A8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      database: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><ellipse cx="24" cy="14" rx="13" ry="5" fill="#4A4170" stroke="#8EF0C8" stroke-width="2.3"/><path d="M11 14v10c0 2.8 5.8 5 13 5s13-2.2 13-5V14M11 24v10c0 2.8 5.8 5 13 5s13-2.2 13-5V24" stroke="#C9B8FF" stroke-width="2.3"/><circle cx="34" cy="34" r="5" fill="#8EF0C8"/><path d="M32 34l1.5 1.5L36.5 32" stroke="#12352A" stroke-width="2" stroke-linecap="round"/></svg>`,
+      ios: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="14" y="6" width="20" height="36" rx="5" fill="#3A3258" stroke="#C9B8FF" stroke-width="2.4"/><path d="M21 10h6" stroke="#FFC2A8" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="#8EF0C8"/><path d="M21 24c1.5 2 4.5 2 6 0" stroke="#12352A" stroke-width="2" stroke-linecap="round"/></svg>`,
+      android: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M14 23a10 10 0 0 1 20 0v12a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V23z" fill="#8EF0C8"/><path d="M18 14l-3-5M30 14l3-5" stroke="#8EF0C8" stroke-width="2.5" stroke-linecap="round"/><circle cx="20" cy="20" r="2" fill="#12352A"/><circle cx="28" cy="20" r="2" fill="#12352A"/><rect x="9" y="23" width="3" height="10" rx="1.5" fill="#C9B8FF"/><rect x="36" y="23" width="3" height="10" rx="1.5" fill="#C9B8FF"/></svg>`,
+      qa: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M12 36c4-10 8-8 12-14s6-12 12-12" stroke="#8EF0C8" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="36" r="4" fill="#FFC2A8"/><circle cx="36" cy="10" r="4" fill="#C9B8FF"/><circle cx="24" cy="22" r="3" fill="#FFFFFF"/></svg>`,
+      admin: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="28" rx="6" fill="#3A3258" stroke="#C9B8FF" stroke-width="2.2"/><rect x="13" y="24" width="5" height="9" rx="2" fill="#8EF0C8"/><rect x="21" y="18" width="5" height="15" rx="2" fill="#FFC2A8"/><rect x="29" y="15" width="5" height="18" rx="2" fill="#C9B8FF"/></svg>`,
+      security: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M24 7l13 5v11c0 8.5-5.5 14.5-13 18-7.5-3.5-13-9.5-13-18V12l13-5z" fill="#3A3258" stroke="#8EF0C8" stroke-width="2.4"/><rect x="19" y="21" width="10" height="9" rx="2.5" fill="#FFC2A8"/><path d="M21 21v-3a3 3 0 0 1 6 0v3" stroke="#C9B8FF" stroke-width="2.2"/></svg>`,
+      ios_qa: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="10" y="9" width="28" height="30" rx="6" fill="#3A3258" stroke="#C9B8FF" stroke-width="2.2"/><circle cx="24" cy="24" r="7" stroke="#8EF0C8" stroke-width="2.5"/><circle cx="24" cy="24" r="3" fill="#FFC2A8"/><circle cx="32" cy="15" r="2" fill="#8EF0C8"/></svg>`,
+      android_qa: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><circle cx="22" cy="22" r="10" stroke="#8EF0C8" stroke-width="2.6"/><path d="M30 30l8 8" stroke="#FFC2A8" stroke-width="3.2" stroke-linecap="round"/><path d="M18 22l3 3 5-6" stroke="#C9B8FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      ai_voice: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="15" fill="#F5C9A0" stroke="#FFFFFF" stroke-width="2.5"/><path d="M11 21c1-7 6-12 13-12s12 5 13 12c-3-3-7-4-13-4s-10 1-13 4z" fill="#6B4A8F"/><circle cx="19" cy="24" r="2.2" fill="#1F2933"/><circle cx="29" cy="24" r="2.2" fill="#1F2933"/><path d="M19 30c2.5 2.5 7.5 2.5 10 0" stroke="#7A3B2E" stroke-width="2.4" stroke-linecap="round"/><circle cx="37" cy="13" r="4" fill="#FFB4C4"/></svg>`,
+      website: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="15" stroke="#C9B8FF" stroke-width="2.3"/><ellipse cx="24" cy="24" rx="7" ry="15" stroke="#8EF0C8" stroke-width="2"/><path d="M10 24h28M13 16h22M13 32h22" stroke="#FFC2A8" stroke-width="1.8"/></svg>`,
+      content: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M32 10l6 6-18 18-8 2 2-8 18-18z" fill="#FFC2A8"/><path d="M28 14l6 6" stroke="#2A2440" stroke-width="2.2"/><path d="M10 39h28" stroke="#8EF0C8" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+      sales: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M10 34l10-10 7 6 11-14" stroke="#8EF0C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 16h7v7" stroke="#8EF0C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="24" r="3" fill="#FFC2A8"/><circle cx="27" cy="30" r="3" fill="#C9B8FF"/></svg>`,
+      intel: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="15" stroke="#C9B8FF" stroke-width="2"/><circle cx="24" cy="24" r="9" stroke="#8EF0C8" stroke-width="1.8" stroke-dasharray="3 3"/><path d="M24 24l10-8" stroke="#FFC2A8" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="#FFFFFF"/></svg>`,
+      ops: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M8 25h7l4-10 6 18 5-12 3 4h7" stroke="#8EF0C8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 10l1.5 3.5L41 15l-3.5 1.5L36 20l-1.5-3.5L31 15l3.5-1.5L36 10z" fill="#FFC2A8"/></svg>`,
+      cloud: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M16 34h18a8 8 0 0 0 1.5-15.8A11 11 0 0 0 14 21a7 7 0 0 0 2 13z" fill="#4A4170" stroke="#C9B8FF" stroke-width="2.2"/><path d="M24 20v12M20 24l4-4 4 4" stroke="#8EF0C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      store_apple: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="10" y="10" width="28" height="28" rx="9" fill="#C9B8FF"/><path d="M24 15l7 16M24 15l-7 16M15 26h18" stroke="#12352A" stroke-width="2.8" stroke-linecap="round"/></svg>`,
+      iphone: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><rect x="15" y="7" width="18" height="34" rx="4.5" fill="#3A3258" stroke="#8EF0C8" stroke-width="2.4"/><path d="M21 35h6" stroke="#C9B8FF" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="21" r="4" fill="#FFC2A8"/></svg>`,
+      store_play: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M14 11l22 13-22 13V11z" fill="#8EF0C8" stroke="#12352A" stroke-width="2" stroke-linejoin="round"/><path d="M14 11l14 13-14 13" stroke="#C9B8FF" stroke-width="2"/></svg>`,
+      car: `<svg width="36" height="36" viewBox="0 0 48 48" fill="none"><path d="M11 26l4-9h18l4 9v8H11v-8z" fill="#C9B8FF"/><circle cx="16" cy="34" r="3.5" fill="#8EF0C8"/><circle cx="32" cy="34" r="3.5" fill="#8EF0C8"/><path d="M16 22h16" stroke="#2A2440" stroke-width="2.4" stroke-linecap="round"/></svg>`
+    };
+
     function renderCards(items, containerId) {
       const el = document.getElementById(containerId);
       const computed = items.map(computeItem);
@@ -845,14 +997,26 @@
         el.innerHTML = '<div class="card"><p style="margin:0;color:var(--muted)">No items match this filter.</p></div>';
         return;
       }
-      el.innerHTML = filtered.map(item => `
+      el.innerHTML = filtered.map(item => {
+        const ringClass = item.waitingForUser ? 'waiting' : item.status;
+        const iconSvg = AVATAR_SVGS[item.avatar] || AVATAR_SVGS.architect;
+        const title = item.codename ? `${item.codename}` : item.name;
+        const subtitle = item.role ? `${item.name} · ${item.role}` : '';
+        return `
         <article class="card">
           <div class="card-head">
-            <div>
-              <h3>${item.name}</h3>
-              ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
+            <div class="identity">
+              <div class="avatar-wrap ${ringClass}" aria-hidden="true">${iconSvg}</div>
+              <div style="min-width:0">
+                <h3>${title}</h3>
+                ${subtitle ? `<div class="role-sub">${subtitle}</div>` : ''}
+                <div style="display:flex;flex-wrap:wrap;gap:5px">
+                  ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
+                  ${item.currentTask ? `<span class="task-chip">${item.currentTask}</span>` : ''}
+                </div>
+              </div>
             </div>
-            <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+            <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none">
               ${item.waitingForUser ? '<span class="pill danger">⏳ Needs You</span>' : statusPill(item.status)}
               ${item.badge ? `<span class="pill" style="font-size:12px">${item.badge}</span>` : ''}
             </div>
@@ -866,8 +1030,8 @@
             ${(item.highlights || []).map(h => `<li><span class="ic-done">✓</span><span>${h}</span></li>`).join('')}
             ${(item.pending || []).map(p => `<li><span class="ic-pend">○</span><span class="pend-text">${p}</span></li>`).join('')}
           </ul>
-        </article>
-      `).join('');
+        </article>`;
+      }).join('');
     }
 
     function render(data) {
@@ -905,7 +1069,7 @@
         document.getElementById('waiting-count').textContent = String(waitingItems.length);
         document.getElementById('waiting-list').innerHTML = waitingItems.map(w => `
           <div class="waiting-item">
-            <strong>${w.name}</strong>
+            <strong>${w.codename ? `${w.codename} · ${w.name}` : w.name}</strong>
             ${w.waitingForUser}
           </div>
         `).join('');
