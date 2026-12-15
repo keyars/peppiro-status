@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T00:22:18+05:30",
+  "updatedAt": "2026-12-16T00:24:32+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 249151893,
-        "freshPlusOutput": 17609741,
-        "totalPct": 68.1,
+        "totalTokens": 252300895,
+        "freshPlusOutput": 17669820,
+        "totalPct": 68.3,
         "freshPct": 61,
-        "cacheHitPct": 93.3,
-        "turns": 874
+        "cacheHitPct": 93.4,
+        "turns": 881
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -134,7 +134,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 80,
       "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
@@ -161,7 +161,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "TestFlight Build 1 (0.1.0) uploaded to ASC (PROCESSING); CarPlay gated behind Apple entitlement",
+      "currentTask": "Implementing hands-free auto-listen voice mode (iOS, CarPlay & Android)",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
@@ -179,7 +179,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 75,
       "badge": "35/35 Gradle Tests · Firebase Auth & Live URL Wired",
       "highlights": [
@@ -202,7 +202,7 @@
       "codename": "OClockDroid",
       "role": "Principal Android & Drive-Mode Staff Engineer",
       "avatar": "android",
-      "currentTask": "35/35 Gradle unit tests pass with Firebase Auth REST",
+      "currentTask": "Implementing hands-free auto-listen voice mode (iOS, CarPlay & Android)",
       "tokenStats": {
         "totalTokens": 6742259,
         "freshPlusOutput": 730471,
@@ -251,7 +251,7 @@
       "tokenStats": {
         "totalTokens": 5724960,
         "freshPlusOutput": 584471,
-        "totalPct": 1.6,
+        "totalPct": 1.5,
         "freshPct": 2,
         "cacheHitPct": 91.3,
         "turns": 65
@@ -980,7 +980,7 @@
       "tokenStats": {
         "totalTokens": 923898,
         "freshPlusOutput": 147510,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 88.9,
         "turns": 15
@@ -1141,11 +1141,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🏁 All Tasks Complete · 0 Agents Running",
+  "leadStatus": "🟢 2 Agents Running (OClockSwift, OClockDroid)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "12:22 AM IST (Dec 16)",
+    "asOf": "12:24 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1432,7 +1432,8 @@
           "agent-9",
           "agent-16",
           "agent-23",
-          "agent-24"
+          "agent-24",
+          "agent-5"
         ]
       }
     ],
@@ -1561,14 +1562,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "12:22 AM IST",
-    "grandTotalTokens": 366873673,
-    "grandFreshPlusOutput": 28836037,
-    "grandInputTokens": 26155434,
-    "grandCacheReadTokens": 338037636,
-    "grandOutputTokens": 2680603,
-    "overallCacheHitPct": 92.8,
-    "totalTurns": 1898,
+    "asOf": "12:24 AM IST",
+    "grandTotalTokens": 370022675,
+    "grandFreshPlusOutput": 28896116,
+    "grandInputTokens": 26204933,
+    "grandCacheReadTokens": 341126559,
+    "grandOutputTokens": 2691183,
+    "overallCacheHitPct": 92.9,
+    "totalTurns": 1905,
     "totalSessions": 41,
     "byAgent": [
       {
@@ -1577,15 +1578,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 874,
-        "inputTokens": 16518706,
-        "cacheReadTokens": 231542152,
-        "outputTokens": 1091035,
-        "freshPlusOutput": 17609741,
-        "totalTokens": 249151893,
-        "totalPct": 68.1,
+        "turns": 881,
+        "inputTokens": 16568205,
+        "cacheReadTokens": 234631075,
+        "outputTokens": 1101615,
+        "freshPlusOutput": 17669820,
+        "totalTokens": 252300895,
+        "totalPct": 68.3,
         "freshPct": 61,
-        "cacheHitPct": 93.3
+        "cacheHitPct": 93.4
       },
       {
         "id": "agent-9",
@@ -1727,7 +1728,7 @@
         "outputTokens": 95760,
         "freshPlusOutput": 584471,
         "totalTokens": 5724960,
-        "totalPct": 1.6,
+        "totalPct": 1.5,
         "freshPct": 2,
         "cacheHitPct": 91.3
       },
@@ -1871,7 +1872,7 @@
         "outputTokens": 50760,
         "freshPlusOutput": 147510,
         "totalTokens": 923898,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 88.9
       },
