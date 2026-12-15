@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T00:07:10+05:30",
+  "updatedAt": "2026-12-16T00:07:32+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 231721638,
-        "freshPlusOutput": 17291619,
-        "totalPct": 68.5,
+        "totalTokens": 232078142,
+        "freshPlusOutput": 17298395,
+        "totalPct": 68.4,
         "freshPct": 62.5,
         "cacheHitPct": 93,
-        "turns": 829
+        "turns": 830
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -659,7 +659,7 @@
       "role": "Principal Telemetry & Status Engineering Lead",
       "avatar": "board",
       "folder": "docs/status/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
       "badge": "LIVE · Dedicated Board Owner",
       "highlights": [
@@ -674,17 +674,21 @@
         {
           "text": "Publishes verified zero-PII snapshots via sync-agent-tokens.mjs & publish.sh",
           "completedAt": "2026-12-15T23:57:00+05:30"
+        },
+        {
+          "text": "Built 0-token deterministic CLI (docs/status/update-board.mjs) to flip In Progress/Done/Idle live in ~6s with 0 LLM tokens",
+          "completedAt": "2026-12-16T00:07:32+05:30"
         }
       ],
       "pending": [],
-      "currentTask": "Building 0-token live status sync CLI (update-board.mjs)",
+      "currentTask": "Built 0-token live status CLI (update-board.mjs) so In Progress is always live",
       "tokenStats": {
-        "totalTokens": 11228210,
-        "freshPlusOutput": 800812,
-        "totalPct": 3.3,
+        "totalTokens": 11680778,
+        "freshPlusOutput": 806880,
+        "totalPct": 3.4,
         "freshPct": 2.9,
-        "cacheHitPct": 93.5,
-        "turns": 87
+        "cacheHitPct": 93.7,
+        "turns": 89
       },
       "trustScore": 85,
       "trustEvidence": "Owns live dashboard & token telemetry reliably; docked for spending 4.47M tokens across 49 micro-update turns and leaving agent-18/19 unmapped & Unknown Agent unattributed in the 11:43 PM snapshot."
@@ -1118,7 +1122,7 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockBoard)",
+  "leadStatus": "🏁 All Tasks Complete · 0 Agents Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1494,13 +1498,13 @@
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
     "asOf": "12:07 AM IST",
-    "grandTotalTokens": 338309547,
-    "grandFreshPlusOutput": 27700360,
-    "grandInputTokens": 25152580,
-    "grandCacheReadTokens": 310609187,
-    "grandOutputTokens": 2547780,
+    "grandTotalTokens": 339118619,
+    "grandFreshPlusOutput": 27713204,
+    "grandInputTokens": 25164526,
+    "grandCacheReadTokens": 311405415,
+    "grandOutputTokens": 2548678,
     "overallCacheHitPct": 92.5,
-    "totalTurns": 1750,
+    "totalTurns": 1753,
     "totalSessions": 38,
     "byAgent": [
       {
@@ -1509,13 +1513,13 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 829,
-        "inputTokens": 16244816,
-        "cacheReadTokens": 214430019,
-        "outputTokens": 1046803,
-        "freshPlusOutput": 17291619,
-        "totalTokens": 231721638,
-        "totalPct": 68.5,
+        "turns": 830,
+        "inputTokens": 16251192,
+        "cacheReadTokens": 214779747,
+        "outputTokens": 1047203,
+        "freshPlusOutput": 17298395,
+        "totalTokens": 232078142,
+        "totalPct": 68.4,
         "freshPct": 62.5,
         "cacheHitPct": 93
       },
@@ -1557,15 +1561,15 @@
         "role": "Principal Telemetry & Status Engineering Lead",
         "avatar": "board",
         "sessions": 1,
-        "turns": 87,
-        "inputTokens": 729513,
-        "cacheReadTokens": 10427398,
-        "outputTokens": 71299,
-        "freshPlusOutput": 800812,
-        "totalTokens": 11228210,
-        "totalPct": 3.3,
+        "turns": 89,
+        "inputTokens": 735083,
+        "cacheReadTokens": 10873898,
+        "outputTokens": 71797,
+        "freshPlusOutput": 806880,
+        "totalTokens": 11680778,
+        "totalPct": 3.4,
         "freshPct": 2.9,
-        "cacheHitPct": 93.5
+        "cacheHitPct": 93.7
       },
       {
         "id": "agent-10",
