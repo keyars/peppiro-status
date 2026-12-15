@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:34:00+05:30",
+  "updatedAt": "2026-12-15T11:42:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -59,16 +59,16 @@
       "folder": "ios/",
       "status": "in_progress",
       "percent": 71,
-      "badge": "Wiring Live Supabase → iPhone",
+      "badge": "16/16 Tests · Live Supabase on iPhone",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
         "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
-        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 2 UI tests pass on Simulator",
-        "Signed & installed Peppiro.app on test iPhone 15 Pro Max"
+        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass",
+        "Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"
       ],
       "pending": [
-        "Wire live Supabase + Cloud Run URLs into Config.xcconfig & rebuild",
+        "Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ]
     },
@@ -112,7 +112,7 @@
       "id": "agent-7",
       "name": "Agent 7 · Web Admin Builder",
       "folder": "admin/",
-      "badge": "17/17 Tests · Built",
+      "badge": "17/17 Tests · Netlify Logged In",
       "highlights": [
         "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture",
         "Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions",
@@ -123,7 +123,7 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Needs Netlify deploy access & live Cloud Run API URL to publish admin.peppiro.app."
+      "waitingForUser": "Approve deploying admin/ to Netlify (and provide Cloud Run URL once deployed)."
     },
     {
       "id": "agent-8",
@@ -146,30 +146,35 @@
       "id": "agent-9",
       "name": "Agent 9 · iOS Deep QA & Shots",
       "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
-      "badge": "Testing Now",
+      "badge": "16/16 Tests · 5 App Store Shots",
       "highlights": [
-        "Expanded UI journey & App Store 6.9-inch screenshot capture plan"
+        "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
+        "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
+        "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
+        "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"
       ],
       "pending": [
-        "Run expanded XCUITests & Info.plist security/design audit",
-        "Capture 5 clean 1320x2868 App Store screenshots & write IOS_QA_REPORT.md"
+        "Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"
       ],
-      "percent": 33,
+      "percent": 80,
       "status": "in_progress"
     },
     {
       "id": "agent-10",
       "name": "Agent 10 · Android Deep QA",
       "folder": "android/.../qa/ · tests/android-qa/",
-      "badge": "Testing Now",
+      "badge": "34/34 Tests · 13/13 Security Pass",
       "highlights": [
-        "Defined Android drive-mode, Rule 6, Maps URI & manifest security QA plan"
+        "Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI",
+        "Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)",
+        "Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)",
+        "Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"
       ],
       "pending": [
-        "Run expanded Robolectric/Compose QA tests & lintDebug",
-        "Write ANDROID_QA_REPORT.md with findings & AVD status"
+        "Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL",
+        "Run instrumented tests on emulator/device & sign release AAB"
       ],
-      "percent": 33,
+      "percent": 67,
       "status": "in_progress"
     },
     {
@@ -193,16 +198,18 @@
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "Building Scripts · Needs Auth",
+      "badge": "5/5 Script Tests · gcloud Logged In",
       "highlights": [
-        "Verified gcloud SDK 595.0.0 installed locally and triggered browser sign-in"
+        "Verified gcloud SDK 595.0.0 installed & completed browser login",
+        "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
+        "Passed 5/5 verify-scripts.test.mjs tests"
       ],
       "pending": [
-        "Build idempotent GCP bootstrap, Secret Manager, INR 2,000 budget alert & Cloud Run deploy scripts",
-        "Run 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh once gcloud login & Supabase backend key are ready"
+        "Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh",
+        "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Complete the Google Cloud sign-in tab just opened in Chrome (gcloud auth login) and add Supabase backend secret key to local .env.",
-      "percent": 33,
+      "waitingForUser": "Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.",
+      "percent": 60,
       "status": "in_progress"
     }
   ],
@@ -211,16 +218,17 @@
       "id": "ms-asc",
       "name": "App Store Connect Setup",
       "status": "in_progress",
-      "percent": 44,
+      "percent": 50,
       "badge": "Drafts Saved · Needs Assets",
       "highlights": [
         "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
         "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
         "Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR",
-        "Created TestFlight internal testing group (Peppiro Pilot Internal)"
+        "Created TestFlight internal testing group (Peppiro Pilot Internal)",
+        "Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"
       ],
       "pending": [
-        "Upload 6.9-inch iPhone App Store screenshots (3–5 images)",
+        "Upload the 5 captured 6.9-inch screenshots to App Store Connect",
         "Complete App Privacy Nutrition Labels (7 data types in web UI)",
         "Complete Export / App Compliance & Paid Apps / Tax compliance setup",
         "Attach review screenshots for the 6 subscriptions & 2 top-ups",
@@ -233,14 +241,14 @@
       "name": "iPhone Physical Device Install",
       "status": "in_progress",
       "percent": 75,
-      "badge": "UI Installed · Needs Backend",
+      "badge": "Live Supabase on Device",
       "highlights": [
         "Created & imported Apple Development signing certificate into Keychain",
         "Created & installed development provisioning profile for test iPhone 15 Pro Max",
-        "Built, signed & launched Peppiro.app on iPhone 15 Pro Max"
+        "Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"
       ],
       "pending": [
-        "Reinstall live-connected build once Supabase + Cloud Run URLs are wired"
+        "Reinstall final build once Cloud Run API_BASE_URL is deployed"
       ]
     },
     {
@@ -257,22 +265,23 @@
       "pending": [
         "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Google Cloud & APIs: approve installing gcloud CLI + sign in (or add Supabase backend secret key, GOOGLE_MAPS_API_KEY, GEMINI_API_KEY to local .env) so Cloud Run deploys."
+      "waitingForUser": "Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run."
     },
     {
       "id": "ms-admin",
       "name": "Admin Web Minimum",
       "status": "in_progress",
-      "percent": 67,
+      "percent": 75,
       "badge": "Built & Audited · Ready for Netlify",
       "highlights": [
         "Next.js admin app built & 17/17 Vitest/RTL tests pass",
-        "Compiled .next chunk security & zero-PII audit passed (36 files)"
+        "Compiled .next chunk security & zero-PII audit passed (36 files)",
+        "Netlify CLI authenticated & ready to create sites"
       ],
       "pending": [
         "Deploy admin web to Netlify (admin.peppiro.app)"
       ],
-      "waitingForUser": "Netlify: confirm Netlify access when ready to deploy admin.peppiro.app & peppiro.app."
+      "waitingForUser": "Say 'Deploy Peppiro site & Admin to Netlify' when ready to publish."
     },
     {
       "id": "ms-play",
@@ -307,7 +316,7 @@
       "id": "agent-12",
       "name": "Agent 12 · Marketing Website",
       "folder": "marketing/website/",
-      "badge": "9/9 Tests · Built",
+      "badge": "9/9 Tests · Netlify Logged In",
       "highlights": [
         "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
         "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config",
@@ -318,7 +327,7 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Needs Netlify access & live store links to publish peppiro.app."
+      "waitingForUser": "Say 'Deploy Peppiro site & Admin to Netlify' to publish peppiro.app."
     },
     {
       "id": "agent-13",
