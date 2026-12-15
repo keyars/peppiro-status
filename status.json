@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T00:48:44+05:30",
+  "updatedAt": "2026-12-16T00:49:07+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 260698739,
-        "freshPlusOutput": 18109617,
-        "totalPct": 64.9,
+        "totalTokens": 260809245,
+        "freshPlusOutput": 18114829,
+        "totalPct": 64.8,
         "freshPct": 60,
         "cacheHitPct": 93.5,
-        "turns": 921
+        "turns": 922
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -134,7 +134,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 80,
       "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
@@ -161,7 +161,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Upgrading iOS to v1.0.0 (Build 1), adding Settings version footer, cleaning stale beta copy, and installing onto Keyar's iPhone",
+      "currentTask": "Independent adversarial QA on iOS & CarPlay Hands-Free mode, v1.0.0 Settings version display, and cleaned beta copy",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
@@ -382,11 +382,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "16/16 iOS tests + all 8/8 App Store Subscriptions & Top-ups READY_TO_SUBMIT (175 territories)",
+      "currentTask": "Independent adversarial QA on iOS & CarPlay Hands-Free mode, v1.0.0 Settings version display, and cleaned beta copy",
       "tokenStats": {
         "totalTokens": 19621837,
         "freshPlusOutput": 1228793,
@@ -432,12 +432,12 @@
       "avatar": "android_qa",
       "currentTask": "Re-verifying OClockDroid's 4 Hands-Free QA fixes, Android v1.0.0 Settings version display, and cleaned beta copy",
       "tokenStats": {
-        "totalTokens": 15822044,
-        "freshPlusOutput": 828002,
-        "totalPct": 3.9,
-        "freshPct": 2.7,
-        "cacheHitPct": 95.3,
-        "turns": 96
+        "totalTokens": 16190646,
+        "freshPlusOutput": 836846,
+        "totalPct": 4,
+        "freshPct": 2.8,
+        "cacheHitPct": 95.4,
+        "turns": 98
       },
       "trustScore": 80,
       "trustEvidence": "Built 17 Compose QA tests (35/35 pass), caught & fixed spoken-Yes Maps handoff bug, 13/13 security checks; docked for 0 attached emulators/devices (connectedDebugAndroidTest unrun)."
@@ -521,7 +521,7 @@
         "totalTokens": 449540,
         "freshPlusOutput": 166773,
         "totalPct": 0.1,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 66.7,
         "turns": 21
       },
@@ -1145,11 +1145,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 2 Agents Running (OClockSwift, OClockSpark)",
+  "leadStatus": "🟢 2 Agents Running (OClockPixel, OClockSpark)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "12:48 AM IST (Dec 16)",
+    "asOf": "12:49 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1567,14 +1567,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "12:48 AM IST",
-    "grandTotalTokens": 401895260,
-    "grandFreshPlusOutput": 30309418,
-    "grandInputTokens": 27382910,
-    "grandCacheReadTokens": 371585842,
-    "grandOutputTokens": 2926508,
+    "asOf": "12:49 AM IST",
+    "grandTotalTokens": 402374368,
+    "grandFreshPlusOutput": 30323474,
+    "grandInputTokens": 27391865,
+    "grandCacheReadTokens": 372050894,
+    "grandOutputTokens": 2931609,
     "overallCacheHitPct": 93.1,
-    "totalTurns": 2105,
+    "totalTurns": 2108,
     "totalSessions": 44,
     "byAgent": [
       {
@@ -1583,13 +1583,13 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 921,
-        "inputTokens": 16960974,
-        "cacheReadTokens": 242589122,
-        "outputTokens": 1148643,
-        "freshPlusOutput": 18109617,
-        "totalTokens": 260698739,
-        "totalPct": 64.9,
+        "turns": 922,
+        "inputTokens": 16963994,
+        "cacheReadTokens": 242694416,
+        "outputTokens": 1150835,
+        "freshPlusOutput": 18114829,
+        "totalTokens": 260809245,
+        "totalPct": 64.8,
         "freshPct": 60,
         "cacheHitPct": 93.5
       },
@@ -1647,15 +1647,15 @@
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
         "sessions": 2,
-        "turns": 96,
-        "inputTokens": 732505,
-        "cacheReadTokens": 14994042,
-        "outputTokens": 95497,
-        "freshPlusOutput": 828002,
-        "totalTokens": 15822044,
-        "totalPct": 3.9,
-        "freshPct": 2.7,
-        "cacheHitPct": 95.3
+        "turns": 98,
+        "inputTokens": 738440,
+        "cacheReadTokens": 15353800,
+        "outputTokens": 98406,
+        "freshPlusOutput": 836846,
+        "totalTokens": 16190646,
+        "totalPct": 4,
+        "freshPct": 2.8,
+        "cacheHitPct": 95.4
       },
       {
         "id": "agent-5",
@@ -1926,7 +1926,7 @@
         "freshPlusOutput": 166773,
         "totalTokens": 449540,
         "totalPct": 0.1,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 66.7
       },
       {
