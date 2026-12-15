@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T10:50:00+05:30",
+  "updatedAt": "2026-12-15T11:00:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,9 +22,9 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "done",
-      "percent": 90,
-      "badge": "24/24 Tests Pass",
+      "status": "in_progress",
+      "percent": 67,
+      "badge": "24/24 Unit Tests Pass",
       "highlights": [
         "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
         "Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services",
@@ -32,16 +32,17 @@
         "Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"
       ],
       "pending": [
-        "Deploy to Cloud Run (asia-south1) once gcloud CLI & Secret Manager keys are configured"
+        "Configure Google Secret Manager & .env keys",
+        "Deploy Fastify backend to Cloud Run (asia-south1)"
       ]
     },
     {
       "id": "agent-3",
       "name": "Agent 3 · Database & Security",
       "folder": "supabase/",
-      "status": "done",
-      "percent": 85,
-      "badge": "66 pgTAP Assertions",
+      "status": "in_progress",
+      "percent": 67,
+      "badge": "66 pgTAP Assertions Ready",
       "highlights": [
         "Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index",
         "Configured strict RLS policies & append-only immutability triggers",
@@ -49,34 +50,36 @@
         "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)"
       ],
       "pending": [
-        "Run supabase test db & push to Mumbai project once Supabase CLI + Docker are installed"
+        "Apply migrations & plans seed to Mumbai Supabase project",
+        "Run live SQL/pgTAP & security advisors verification"
       ]
     },
     {
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "done",
-      "percent": 100,
-      "badge": "Installed on iPhone",
+      "status": "in_progress",
+      "percent": 71,
+      "badge": "11/11 Sim Tests · On Device",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
         "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
         "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 2 UI tests pass on Simulator",
-        "Signed and installed Peppiro.app directly onto iPhone 15 Pro Max; 11/11 simulator tests re-verified"
+        "Signed & installed Peppiro.app on test iPhone 15 Pro Max"
       ],
       "pending": [
-        "Populate live Supabase/Cloud Run URLs in Config.xcconfig when backend is deployed"
+        "Wire live Supabase + Cloud Run URLs into Config.xcconfig & rebuild",
+        "Archive & upload TestFlight Build 1 (0.1.0)"
       ]
     },
     {
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "done",
-      "percent": 95,
-      "badge": "17/17 Tests Pass",
+      "status": "in_progress",
+      "percent": 67,
+      "badge": "17/17 Unit Tests Pass",
       "highlights": [
         "Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)",
         "Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences",
@@ -84,16 +87,17 @@
         "Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"
       ],
       "pending": [
-        "Sign release APK/AAB with production keystore & attach device for instrumented tests"
+        "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
+        "Sign release APK & AAB with production keystore"
       ]
     },
     {
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "done",
-      "percent": 90,
-      "badge": "All Local Checks Pass",
+      "status": "in_progress",
+      "percent": 67,
+      "badge": "Local QA & Assets Pass",
       "highlights": [
         "Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script",
         "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)",
@@ -101,7 +105,8 @@
         "Drafted App Store & Play listings, privacy labels & privacy/terms web pages"
       ],
       "pending": [
-        "Run live API/prompt/genuine/k6 suite against deployed Cloud Run URL"
+        "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
+        "Install k6 & run 20-VU 5-minute load test"
       ]
     }
   ],
@@ -109,9 +114,9 @@
     {
       "id": "ms-asc",
       "name": "App Store Connect Setup",
-      "status": "done",
-      "percent": 85,
-      "badge": "Drafts Saved",
+      "status": "in_progress",
+      "percent": 44,
+      "badge": "Drafts Saved · Needs Assets",
       "highlights": [
         "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
         "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
@@ -119,21 +124,42 @@
         "Created TestFlight internal testing group (Peppiro Pilot Internal)"
       ],
       "pending": [
-        "Fill 7 App Privacy labels in App Store Connect web UI, upload screenshots & TestFlight build"
+        "Upload 6.9-inch iPhone App Store screenshots (3–5 images)",
+        "Complete App Privacy Nutrition Labels (7 data types in web UI)",
+        "Complete Export / App Compliance & Paid Apps / Tax compliance setup",
+        "Attach review screenshots for the 6 subscriptions & 2 top-ups",
+        "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
       ]
     },
     {
       "id": "ms-iphone",
       "name": "iPhone Physical Device Install",
-      "status": "done",
-      "percent": 100,
-      "badge": "Installed on Device",
+      "status": "in_progress",
+      "percent": 75,
+      "badge": "UI Installed · Needs Backend",
       "highlights": [
         "Created & imported Apple Development signing certificate into Keychain",
         "Created & installed development provisioning profile for test iPhone 15 Pro Max",
-        "Agent 4 built, signed, and installed app.peppiro.ios on iPhone 15 Pro Max via devicectl"
+        "Built, signed & launched Peppiro.app on iPhone 15 Pro Max"
       ],
-      "pending": []
+      "pending": [
+        "Reinstall live-connected build once Supabase + Cloud Run URLs are wired"
+      ]
+    },
+    {
+      "id": "ms-cloud",
+      "name": "Supabase & Cloud Run Live Deploy",
+      "status": "in_progress",
+      "percent": 25,
+      "badge": "Upgrading Org",
+      "highlights": [
+        "Connected official Supabase MCP to organization"
+      ],
+      "pending": [
+        "Upgrade Supabase org to Pro & create Mumbai (ap-south-1) project",
+        "Apply 3 migrations + plans seed & run security advisors",
+        "Deploy Cloud Run (asia-south1) with Secret Manager keys"
+      ]
     },
     {
       "id": "ms-admin",
@@ -143,18 +169,8 @@
       "badge": "Queued",
       "highlights": [],
       "pending": [
-        "Build Next.js admin dashboard for Netlify once backend Cloud Run URL is live"
-      ]
-    },
-    {
-      "id": "ms-cloud",
-      "name": "Supabase & Cloud Run Live Deploy",
-      "status": "pending",
-      "percent": 0,
-      "badge": "Needs Keys & CLIs",
-      "highlights": [],
-      "pending": [
-        "Fill .env / Secret Manager, install gcloud & Supabase CLI, push DB & deploy backend"
+        "Build Next.js sign-in + pilot dashboard (GET /admin/v1/metrics)",
+        "Deploy admin web to Netlify (admin.peppiro.app)"
       ]
     },
     {
@@ -165,7 +181,9 @@
       "badge": "Queued",
       "highlights": [],
       "pending": [
-        "Create Google Play app listing, upload signed AAB to internal track & fill Data Safety"
+        "Create Play Console app listing & upload icons/feature graphic",
+        "Complete Data Safety & AI-generated content forms",
+        "Upload signed AAB to Play Internal Testing track"
       ]
     },
     {
@@ -176,7 +194,9 @@
       "badge": "7:00 PM IST Gate",
       "highlights": [],
       "pending": [
-        "Play 3 Chennai GPX routes, complete 15-min walk test, verify go/no-go checklist at 7 PM IST"
+        "Run 3 Chennai GPX routes in iOS Simulator / Android Emulator",
+        "Complete 15-minute real-phone walk test",
+        "Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"
       ]
     }
   ]
