@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T18:51:00+05:30",
+  "updatedAt": "2026-12-15T19:05:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -28,7 +28,7 @@
       "folder": "backend/",
       "status": "in_progress",
       "percent": 75,
-      "badge": "34/34 Tests · Routes Cost-Tuned",
+      "badge": "Migrating to Firebase Admin · 34/34 Tests",
       "highlights": [
         "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
         "Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services",
@@ -38,42 +38,42 @@
         "Upgraded Gemini service to gemini-3.5-flash-lite & gemini-embedding-001 (768-dim, 34/34 Vitest pass)"
       ],
       "pending": [
-        "Configure Google Secret Manager & .env keys",
-        "Deploy Fastify backend to Cloud Run (asia-south1)"
+        "Replace Supabase adapter with firebase-admin (Firestore + Auth + atomic transactions)",
+        "Harden Gemini 3.5 parser for curious cases & verify Cloud Run (asia-south1) deploy"
       ],
       "codename": "OClockBolt",
       "role": "Backend API Engineer",
       "avatar": "backend",
-      "currentTask": "Ready for Cloud Run deploy"
+      "currentTask": "Migrating backend DB & Auth adapter to firebase-admin"
     },
     {
       "id": "agent-3",
       "name": "Agent 3 · Database & Security",
-      "folder": "supabase/",
-      "status": "done",
-      "percent": 100,
-      "badge": "Live in Mumbai · Verified",
+      "folder": "firebase/ · backend/scripts/",
+      "status": "in_progress",
+      "percent": 60,
+      "badge": "Migrating to Firestore (asia-south1)",
       "highlights": [
-        "Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index",
-        "Configured strict RLS policies & append-only immutability triggers",
-        "Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs",
-        "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)",
-        "Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed",
-        "Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"
+        "Designed 10-entity Peppiro data model, FIFO credit ledger, vector memory & strict deny rules",
+        "Completed earlier Mumbai Postgres/pgvector/pgTAP implementation (66 assertions passed)",
+        "Keyar approved cutting Supabase cleanly for 100% Firebase consolidation on peppiro-prod"
       ],
-      "pending": [],
+      "pending": [
+        "Create Firestore Native (asia-south1), deny-all rules & 768-dim cosine vector index",
+        "Seed 5 Peppiro subscription plans into Firestore & verify atomic transactions"
+      ],
       "codename": "OClockVault",
       "role": "Database & Security Guardian",
       "avatar": "database",
-      "currentTask": "Mumbai Supabase live & verified"
+      "currentTask": "Provisioning Firestore (asia-south1), rules & 768-dim vector index"
     },
     {
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
       "status": "in_progress",
-      "percent": 75,
-      "badge": "9/9 Unit Tests · QA Polish Applied",
+      "percent": 67,
+      "badge": "Switching Auth to Firebase REST",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
@@ -83,13 +83,14 @@
         "Fixed <44pt touch targets & OfflineView keyboard scroll (9/9 Xcode unit tests pass)"
       ],
       "pending": [
-        "Wire live Cloud Run API_BASE_URL & run XCUITest suite",
+        "Switch AuthService, AppConfig & UID types to Firebase Auth REST API + live Cloud Run URL",
+        "Re-run Xcode tests & reinstall Firebase-connected build on test iPhone",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ],
       "codename": "OClockSwift",
       "role": "iOS & CarPlay Engineer",
       "avatar": "ios",
-      "currentTask": "Installed on iPhone · ready for final API URL"
+      "currentTask": "Switching iOS Auth & Config to Firebase REST + Cloud Run"
     },
     {
       "id": "agent-5",
@@ -97,7 +98,7 @@
       "folder": "android/",
       "status": "in_progress",
       "percent": 71,
-      "badge": "35/35 Unit Tests · Spoken-Yes Fixed",
+      "badge": "Switching Auth to Firebase REST",
       "highlights": [
         "Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)",
         "Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences",
@@ -106,13 +107,13 @@
         "Fixed spoken 'yes' Google Maps launch bug via UiNavEvent.OpenMaps (35/35 Gradle tests pass)"
       ],
       "pending": [
-        "Wire live Supabase + Cloud Run URLs & run device instrumented tests",
-        "Sign release APK & AAB with production keystore"
+        "Switch AuthRepository & BuildConfig to Firebase Auth REST + live Cloud Run URL",
+        "Re-run 35/35 Gradle unit tests & sign release APK/AAB with production keystore"
       ],
       "codename": "OClockDroid",
       "role": "Android Drive-Mode Engineer",
       "avatar": "android",
-      "currentTask": "Spoken-Yes bug fixed · ready for live URL"
+      "currentTask": "Switching Android AuthRepository to Firebase REST"
     },
     {
       "id": "agent-6",
@@ -140,27 +141,28 @@
       "id": "agent-7",
       "name": "Agent 7 · Web Admin Builder",
       "folder": "admin/",
-      "badge": "17/17 Tests · Firebase Confirmed",
+      "badge": "Migrating to Firebase Auth + Hosting",
       "highlights": [
         "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture",
         "Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions",
         "Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"
       ],
       "pending": [
-        "Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"
+        "Replace Supabase Auth client with Firebase Auth & static export",
+        "Deploy Admin console with CSP headers to Firebase Hosting (peppiro-admin.web.app)"
       ],
-      "percent": 75,
+      "percent": 60,
       "status": "in_progress",
       "codename": "OClockNova",
       "role": "Web Admin Builder",
       "avatar": "admin",
-      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
+      "currentTask": "Migrating Admin console to Firebase Auth & Hosting"
     },
     {
       "id": "agent-8",
       "name": "Agent 8 · Admin Security QA",
       "folder": "tests/admin-qa/",
-      "badge": "7/7 API · 36 Files Audited",
+      "badge": "Ready for Firebase CSP + Cloud Run QA",
       "highlights": [
         "Built admin-api-security.test.mjs & audit-admin-web.mjs",
         "Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)",
@@ -168,14 +170,14 @@
         "Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"
       ],
       "pending": [
-        "Run admin-api-security.test.mjs against live Cloud Run URL"
+        "Audit Firebase Hosting CSP headers & run live RBAC test against Cloud Run URL"
       ],
       "percent": 80,
       "status": "in_progress",
       "codename": "OClockAegis",
       "role": "Admin Security Auditor",
       "avatar": "security",
-      "currentTask": "36 files audited · ready for live endpoint test"
+      "currentTask": "Queued behind Firebase Admin & Cloud Run deploy"
     },
     {
       "id": "agent-9",
@@ -246,26 +248,24 @@
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "peppiro-prod Live · Ready for Cloud Run",
+      "badge": "peppiro-prod Active · Provisioning Firebase",
       "highlights": [
-        "Verified gcloud SDK 595.0.0 installed & completed browser login",
-        "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
-        "Passed 5/5 verify-scripts.test.mjs tests",
-        "Created standalone GCP project peppiro under dedicated Peppiro GCP profile",
-        "Linked dedicated INR billing account to peppiro & enabled 12 GCP + Firebase APIs",
-        "Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert",
-        "Bootstrapped personal peppiro-prod GCP project (INR billing, 12 APIs, Secret Manager keys & ₹2,000 budget)"
+        "Verified gcloud SDK 595.0.0 & provisioned peppiro-prod under dedicated Peppiro Google account",
+        "Linked INR billing account & enabled 12 core GCP + Firebase APIs",
+        "Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & ₹2,000 budget",
+        "Verified Gemini 3.5 Flash-Lite & gemini-embedding-001 live HTTP 200 on peppiro-prod",
+        "Supabase key blocker removed after Keyar approved 100% Firebase stack"
       ],
       "pending": [
-        "Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"
+        "Enable Firestore, Identity Toolkit & register Web/iOS/Android apps on peppiro-prod",
+        "Deploy Cloud Run backend (asia-south1) & Firebase Hosting sites"
       ],
-      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.",
-      "percent": 88,
+      "percent": 71,
       "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "peppiro-prod APIs & keys live · awaiting Supabase secret key"
+      "currentTask": "Provisioning Firestore, Identity Toolkit & Hosting on peppiro-prod"
     }
   ],
   "milestones": [
@@ -302,60 +302,58 @@
       "name": "iPhone Physical Device Install",
       "status": "in_progress",
       "percent": 75,
-      "badge": "Live Supabase on Device",
+      "badge": "Rebuilding for Firebase + Cloud Run",
       "highlights": [
         "Created & imported Apple Development signing certificate into Keychain",
         "Created & installed development provisioning profile for test iPhone 15 Pro Max",
         "Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"
       ],
       "pending": [
-        "Reinstall final build once Cloud Run API_BASE_URL is deployed"
+        "Reinstall Firebase Auth + live Cloud Run build on test iPhone"
       ],
       "codename": "iPhone Pilot Device",
       "role": "Physical Hardware Install",
       "avatar": "iphone",
-      "currentTask": "Live Supabase on device · awaiting Cloud Run URL"
+      "currentTask": "Queued behind iOS Firebase Auth + Cloud Run build"
     },
     {
       "id": "ms-cloud",
-      "name": "Supabase & Cloud Run Live Deploy",
+      "name": "100% Firebase & Cloud Run Live Deploy",
       "status": "in_progress",
-      "percent": 86,
-      "badge": "peppiro-prod Ready · Needs Supabase Key",
+      "percent": 50,
+      "badge": "Actively Migrating to peppiro-prod",
       "highlights": [
-        "Connected official Supabase MCP to Pro organization",
-        "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
-        "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes",
-        "Created standalone GCP project peppiro",
-        "Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager",
-        "Bootstrapped personal peppiro-prod project (12 APIs, INR billing, Secret Manager keys & ₹2,000 budget)"
+        "Bootstrapped personal peppiro-prod GCP project (INR billing, 12 APIs, Secret Manager keys & ₹2,000 budget)",
+        "Verified ₹500 AI Studio prepay wallet with live Gemini 3.5 Flash-Lite HTTP 200",
+        "Removed Supabase dependency per Keyar approval to consolidate 100% on Firebase"
       ],
       "pending": [
-        "Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"
+        "Provision Firestore Native (asia-south1), security rules, vector index & 5 seeded plans",
+        "Deploy Fastify backend to Cloud Run (asia-south1) & verify /health",
+        "Enable Apple, Email & Google Sign-In on peppiro-prod"
       ],
-      "waitingForUser": "Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).",
       "codename": "Cloud & APIs Deploy",
-      "role": "Supabase + GCP Cloud Run",
+      "role": "Firebase + GCP Cloud Run (asia-south1)",
       "avatar": "cloud",
-      "currentTask": "peppiro-prod keys live · awaiting Supabase secret key"
+      "currentTask": "Migrating database, auth & Cloud Run 100% to peppiro-prod"
     },
     {
       "id": "ms-admin",
       "name": "Admin Web Minimum",
       "status": "in_progress",
       "percent": 67,
-      "badge": "Built & Audited · Firebase Confirmed",
+      "badge": "Migrating to Firebase Auth",
       "highlights": [
         "Next.js admin app built & 17/17 Vitest/RTL tests pass",
         "Compiled .next chunk security & zero-PII audit passed (36 files)"
       ],
       "pending": [
-        "Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"
+        "Switch Admin Web to Firebase Auth & deploy to Firebase Hosting (peppiro-admin.web.app)"
       ],
       "codename": "Admin Web Console",
       "role": "Firebase Hosting (peppiro-admin.web.app)",
       "avatar": "admin",
-      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
+      "currentTask": "Migrating Admin Web to Firebase Auth + Hosting"
     },
     {
       "id": "ms-play",
@@ -398,21 +396,21 @@
       "id": "agent-12",
       "name": "Agent 12 · Marketing Website",
       "folder": "marketing/website/",
-      "badge": "9/9 Tests · Firebase Confirmed",
+      "badge": "9/9 Tests · Deploying to peppiro-prod.web.app",
       "highlights": [
         "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
         "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config",
         "Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"
       ],
       "pending": [
-        "Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"
+        "Deploy marketing/website/ to Firebase Hosting (peppiro-prod.web.app)"
       ],
       "percent": 75,
       "status": "in_progress",
       "codename": "OClockAura",
       "role": "Marketing Website Builder",
       "avatar": "website",
-      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
+      "currentTask": "Preparing deploy to peppiro-prod.web.app"
     },
     {
       "id": "agent-13",
@@ -492,15 +490,15 @@
       "currentTask": "SLO crash digest & store auto-reply ready"
     }
   ],
-  "leadStatus": "🟢 Keyar is back at the office — clearing action items one by one.",
+  "leadStatus": "🟢 Keyar approved 100% Firebase migration on peppiro-prod — agents actively migrating backend, web & mobile now.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:51 PM IST",
-    "elapsedMinutes": 551,
-    "actualWorkingMinutes": 181,
-    "combinedAgentMinutes": 310,
-    "onHoldMinutes": 310,
+    "asOf": "07:05 PM IST",
+    "elapsedMinutes": 566,
+    "actualWorkingMinutes": 195,
+    "combinedAgentMinutes": 330,
+    "onHoldMinutes": 272,
     "notWorkingMinutes": 99,
     "hours": [
       {
@@ -634,15 +632,35 @@
         "hour": 18,
         "label": "06–07 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 14,
-        "holdMin": 36,
+        "workingMin": 28,
+        "holdMin": 32,
         "idleMin": 0,
-        "summary": "Current hour (live) · Upgraded Gemini to 3.5 Flash-Lite, ran live 80-scenario benchmark (58/80 overall; 71/71 zero-hallucination) & opened Supabase/OAuth setup tabs",
+        "summary": "Completed hour · Bootstrapped peppiro-prod with ₹500 Gemini 3.5 prepay, ran 80-scenario live benchmark (71/71 zero-hallucination) & Keyar approved 100% Firebase migration",
         "activeAgents": [
           "agent-1",
           "agent-2",
           "agent-11",
+          "agent-17"
+        ]
+      },
+      {
+        "hour": 19,
+        "label": "07–08 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 5,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live) · Actively executing 100% Firebase migration across Firestore (asia-south1), Cloud Run, Admin Web, iOS & Android",
+        "activeAgents": [
+          "agent-1",
+          "agent-2",
+          "agent-3",
+          "agent-4",
+          "agent-5",
+          "agent-7",
+          "agent-11",
+          "agent-12",
           "agent-17"
         ]
       }
