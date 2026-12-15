@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T00:34:32+05:30",
+  "updatedAt": "2026-12-16T00:40:01+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 256631297,
-        "freshPlusOutput": 17767808,
-        "totalPct": 67.3,
-        "freshPct": 60.2,
+        "totalTokens": 259150967,
+        "freshPlusOutput": 17947342,
+        "totalPct": 66.8,
+        "freshPct": 60.1,
         "cacheHitPct": 93.5,
-        "turns": 890
+        "turns": 904
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -81,8 +81,8 @@
       "tokenStats": {
         "totalTokens": 5967784,
         "freshPlusOutput": 671207,
-        "totalPct": 1.6,
-        "freshPct": 2.3,
+        "totalPct": 1.5,
+        "freshPct": 2.2,
         "cacheHitPct": 90.6,
         "turns": 62
       },
@@ -161,16 +161,16 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Implementing hands-free auto-listen voice mode (iOS, CarPlay & Android)",
+      "currentTask": "Upgrading iOS to v1.0.0 (Build 1), adding Settings version footer, cleaning stale beta copy, and installing onto Keyar's iPhone",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
-        "totalTokens": 17589019,
-        "freshPlusOutput": 1752600,
-        "totalPct": 4.6,
+        "totalTokens": 19337109,
+        "freshPlusOutput": 1789906,
+        "totalPct": 5,
         "freshPct": 6,
-        "cacheHitPct": 91,
-        "turns": 129
+        "cacheHitPct": 91.7,
+        "turns": 141
       },
       "trustScore": 86,
       "trustEvidence": "Verified 16/16 Xcode tests + physical iPhone install + TestFlight Build 1 (0.1.0) archived & uploaded to ASC (EXPORT SUCCEEDED). Honest gap: CarPlay entitlement & 45-min car pilot pending."
@@ -210,7 +210,7 @@
       "tokenStats": {
         "totalTokens": 10960145,
         "freshPlusOutput": 975365,
-        "totalPct": 2.9,
+        "totalPct": 2.8,
         "freshPct": 3.3,
         "cacheHitPct": 92.6,
         "turns": 77
@@ -296,7 +296,7 @@
       "tokenStats": {
         "totalTokens": 11084890,
         "freshPlusOutput": 1131904,
-        "totalPct": 2.9,
+        "totalPct": 2.8,
         "freshPct": 3.8,
         "cacheHitPct": 91.1,
         "turns": 69
@@ -333,7 +333,7 @@
       "tokenStats": {
         "totalTokens": 960095,
         "freshPlusOutput": 161765,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 84.7,
         "turns": 17
@@ -390,8 +390,8 @@
       "tokenStats": {
         "totalTokens": 19621837,
         "freshPlusOutput": 1228793,
-        "totalPct": 5.1,
-        "freshPct": 4.2,
+        "totalPct": 5,
+        "freshPct": 4.1,
         "cacheHitPct": 94.3,
         "turns": 176
       },
@@ -432,12 +432,12 @@
       "avatar": "android_qa",
       "currentTask": "Independent adversarial QA for Android hands-free voice",
       "tokenStats": {
-        "totalTokens": 11102851,
-        "freshPlusOutput": 564831,
-        "totalPct": 2.9,
-        "freshPct": 1.9,
-        "cacheHitPct": 95.3,
-        "turns": 59
+        "totalTokens": 13847978,
+        "freshPlusOutput": 772465,
+        "totalPct": 3.6,
+        "freshPct": 2.6,
+        "cacheHitPct": 95,
+        "turns": 84
       },
       "trustScore": 80,
       "trustEvidence": "Built 17 Compose QA tests (35/35 pass), caught & fixed spoken-Yes Maps handoff bug, 13/13 security checks; docked for 0 attached emulators/devices (connectedDebugAndroidTest unrun)."
@@ -476,7 +476,7 @@
         "totalTokens": 7393402,
         "freshPlusOutput": 611033,
         "totalPct": 1.9,
-        "freshPct": 2.1,
+        "freshPct": 2,
         "cacheHitPct": 93,
         "turns": 65
       },
@@ -620,7 +620,7 @@
         "totalTokens": 855336,
         "freshPlusOutput": 133644,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 86.7,
         "turns": 12
       },
@@ -695,8 +695,8 @@
       "tokenStats": {
         "totalTokens": 17779944,
         "freshPlusOutput": 1147381,
-        "totalPct": 4.7,
-        "freshPct": 3.9,
+        "totalPct": 4.6,
+        "freshPct": 3.8,
         "cacheHitPct": 94,
         "turns": 112
       },
@@ -1137,7 +1137,7 @@
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 87.3,
         "turns": 12
       },
@@ -1149,7 +1149,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "12:34 AM IST (Dec 16)",
+    "asOf": "12:40 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1567,15 +1567,15 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "12:34 AM IST",
-    "grandTotalTokens": 382100419,
-    "grandFreshPlusOutput": 29451981,
-    "grandInputTokens": 26648278,
-    "grandCacheReadTokens": 352648438,
-    "grandOutputTokens": 2803703,
+    "asOf": "12:40 AM IST",
+    "grandTotalTokens": 389113306,
+    "grandFreshPlusOutput": 29876455,
+    "grandInputTokens": 27009081,
+    "grandCacheReadTokens": 359236851,
+    "grandOutputTokens": 2867374,
     "overallCacheHitPct": 93,
-    "totalTurns": 1983,
-    "totalSessions": 43,
+    "totalTurns": 2034,
+    "totalSessions": 44,
     "byAgent": [
       {
         "id": "agent-1",
@@ -1583,14 +1583,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 890,
-        "inputTokens": 16658009,
-        "cacheReadTokens": 238863489,
-        "outputTokens": 1109799,
-        "freshPlusOutput": 17767808,
-        "totalTokens": 256631297,
-        "totalPct": 67.3,
-        "freshPct": 60.2,
+        "turns": 904,
+        "inputTokens": 16816831,
+        "cacheReadTokens": 241203625,
+        "outputTokens": 1130511,
+        "freshPlusOutput": 17947342,
+        "totalTokens": 259150967,
+        "totalPct": 66.8,
+        "freshPct": 60.1,
         "cacheHitPct": 93.5
       },
       {
@@ -1605,9 +1605,25 @@
         "outputTokens": 106740,
         "freshPlusOutput": 1228793,
         "totalTokens": 19621837,
-        "totalPct": 5.1,
-        "freshPct": 4.2,
+        "totalPct": 5,
+        "freshPct": 4.1,
         "cacheHitPct": 94.3
+      },
+      {
+        "id": "agent-4",
+        "codename": "OClockSwift",
+        "role": "Principal iOS & CarPlay Staff Engineer",
+        "avatar": "ios",
+        "sessions": 3,
+        "turns": 141,
+        "inputTokens": 1597697,
+        "cacheReadTokens": 17547203,
+        "outputTokens": 192209,
+        "freshPlusOutput": 1789906,
+        "totalTokens": 19337109,
+        "totalPct": 5,
+        "freshPct": 6,
+        "cacheHitPct": 91.7
       },
       {
         "id": "agent-23",
@@ -1621,41 +1637,25 @@
         "outputTokens": 94322,
         "freshPlusOutput": 1147381,
         "totalTokens": 17779944,
-        "totalPct": 4.7,
-        "freshPct": 3.9,
-        "cacheHitPct": 94
-      },
-      {
-        "id": "agent-4",
-        "codename": "OClockSwift",
-        "role": "Principal iOS & CarPlay Staff Engineer",
-        "avatar": "ios",
-        "sessions": 3,
-        "turns": 129,
-        "inputTokens": 1564955,
-        "cacheReadTokens": 15836419,
-        "outputTokens": 187645,
-        "freshPlusOutput": 1752600,
-        "totalTokens": 17589019,
         "totalPct": 4.6,
-        "freshPct": 6,
-        "cacheHitPct": 91
+        "freshPct": 3.8,
+        "cacheHitPct": 94
       },
       {
         "id": "agent-10",
         "codename": "OClockSpark",
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
-        "sessions": 1,
-        "turns": 59,
-        "inputTokens": 518591,
-        "cacheReadTokens": 10538020,
-        "outputTokens": 46240,
-        "freshPlusOutput": 564831,
-        "totalTokens": 11102851,
-        "totalPct": 2.9,
-        "freshPct": 1.9,
-        "cacheHitPct": 95.3
+        "sessions": 2,
+        "turns": 84,
+        "inputTokens": 687830,
+        "cacheReadTokens": 13075513,
+        "outputTokens": 84635,
+        "freshPlusOutput": 772465,
+        "totalTokens": 13847978,
+        "totalPct": 3.6,
+        "freshPct": 2.6,
+        "cacheHitPct": 95
       },
       {
         "id": "agent-7",
@@ -1669,7 +1669,7 @@
         "outputTokens": 160927,
         "freshPlusOutput": 1131904,
         "totalTokens": 11084890,
-        "totalPct": 2.9,
+        "totalPct": 2.8,
         "freshPct": 3.8,
         "cacheHitPct": 91.1
       },
@@ -1685,7 +1685,7 @@
         "outputTokens": 181779,
         "freshPlusOutput": 975365,
         "totalTokens": 10960145,
-        "totalPct": 2.9,
+        "totalPct": 2.8,
         "freshPct": 3.3,
         "cacheHitPct": 92.6
       },
@@ -1702,7 +1702,7 @@
         "freshPlusOutput": 611033,
         "totalTokens": 7393402,
         "totalPct": 1.9,
-        "freshPct": 2.1,
+        "freshPct": 2,
         "cacheHitPct": 93
       },
       {
@@ -1717,8 +1717,8 @@
         "outputTokens": 119248,
         "freshPlusOutput": 671207,
         "totalTokens": 5967784,
-        "totalPct": 1.6,
-        "freshPct": 2.3,
+        "totalPct": 1.5,
+        "freshPct": 2.2,
         "cacheHitPct": 90.6
       },
       {
@@ -1846,7 +1846,7 @@
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 87.3
       },
       {
@@ -1861,7 +1861,7 @@
         "outputTokens": 17576,
         "freshPlusOutput": 161765,
         "totalTokens": 960095,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 84.7
       },
@@ -1894,7 +1894,7 @@
         "freshPlusOutput": 133644,
         "totalTokens": 855336,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 86.7
       },
       {
