@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T20:26:28+05:30",
+  "updatedAt": "2026-12-15T21:25:19+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -30,17 +30,16 @@
       "percent": 100,
       "badge": "LIVE on Cloud Run · 37/37 Tests",
       "highlights": [
-        "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
-        "Implemented Gemini 3.5 Flash-Lite, gemini-embedding-001 (768-dim), Places New & TRAFFIC_UNAWARE Routes",
-        "Replaced Supabase with firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 38/38 Vitest pass",
-        "Fixed Firebase UID non-UUID RevenueCat webhook schema, added /admin/v1/me & idempotent 150-credit Free auto-grant on /v1/me",
-        "Deployed peppiro-api-00003-v82 live to Cloud Run (asia-south1): /health HTTP 200 (db=ok) & 401 auth gates verified"
+        "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations on Cloud Run (asia-south1)",
+        "Migrated 100% from Supabase to firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 44/44 Vitest pass",
+        "Shipped OClockMargin optimizations: 0.1-credit chat/where_am_i, 0-credit trip_context follow-ups, Maps TTL caches & static prompt caching",
+        "Deployed peppiro-api-00004-r7v live: /health HTTP 200 (db=ok) & 10/10 live E2E checks PASS"
       ],
       "pending": [],
       "codename": "OClockBolt",
       "role": "Backend API Engineer",
       "avatar": "backend",
-      "currentTask": "Live on Cloud Run (asia-south1) · 37/37 tests pass"
+      "currentTask": "Cloud Run peppiro-api-00004-r7v LIVE · 44/44 Vitest & 10/10 E2E pass"
     },
     {
       "id": "agent-3",
@@ -69,18 +68,19 @@
       "percent": 80,
       "badge": "9/9 Xcode Tests · Installed on iPhone",
       "highlights": [
-        "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off",
-        "Migrated AuthService, AppConfig, String UIDs, Info.plist & Config.xcconfig (via Base.xcconfig) to Firebase Auth REST + live Cloud Run URL",
-        "Fixed honest top-up balance refresh + OutOfCreditsView daily-cap vs empty-balance copy & added ITSAppUsesNonExemptEncryption=false",
-        "Passed 9/9 Xcode unit tests, compiled signed Peppiro.app & reinstalled onto unlocked test iPhone 15 Pro Max"
+        "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off + gated CarPlaySceneDelegate",
+        "Migrated AuthService, AppConfig, String UIDs & Info.plist to Firebase Auth REST + live Cloud Run URL",
+        "Fixed OutOfCreditsView (.verifiedCapReached copy) + PlansView (0.1 credit legend) & reinstalled onto Keyar test iPhone"
       ],
       "pending": [
+        "Request Apple CarPlay entitlement & enable CARPLAY_ENABLED",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ],
       "codename": "OClockSwift",
       "role": "iOS & CarPlay Engineer",
       "avatar": "ios",
-      "currentTask": "Installed Firebase + Cloud Run build on iPhone · ready for TestFlight"
+      "currentTask": "Installed on iPhone (0.1 credit + verified cap copy); CarPlay gated behind Apple entitlement",
+      "waitingForUser": "Apple CarPlay entitlement: request com.apple.developer.carplay-voice-based-conversation at developer.apple.com/contact/carplay/ (~1-2 wk Apple review) so Peppiro appears on the CarPlay screen; also approve TestFlight Build 1."
     },
     {
       "id": "agent-5",
@@ -130,37 +130,38 @@
       "folder": "admin/",
       "badge": "LIVE at peppiro-admin.web.app · 17/17 Tests",
       "highlights": [
-        "Built Next.js 15 /login & / dashboard (8 KPI tiles, 7-intent chart, 50 anonymized questions)",
-        "Migrated Admin auth to Firebase SDK + /admin/v1/me & static export (17/17 Vitest/RTL pass)",
-        "Deployed static build (32 files) live to https://peppiro-admin.web.app with CSP & all 6 security headers (HTTP/2 200)"
+        "Migrated Peppiro Admin to Firebase Auth + static export on Firebase Hosting (peppiro-admin.web.app)",
+        "Isolated Super Admin Email + Password login (removed Google button, provisioned admin@peppiro.app owner)",
+        "Fixed auth/invalid-credential raw error banner -> friendly message + added Show/Hide password toggle (17/17 Vitest pass)"
       ],
-      "pending": [],
+      "pending": [
+        "Build Admin Platform Manager v1.0 (100% dynamic) from OClockStrat PRD & OClockCanvas Designs"
+      ],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockNova",
-      "role": "Web Admin Builder",
+      "role": "Web Admin Developer",
       "avatar": "admin",
-      "currentTask": "Live at https://peppiro-admin.web.app (HTTP/2 200)"
+      "currentTask": "Awaiting OClockStrat PRD & OClockCanvas Playful Pastel designs to build Admin v1.0"
     },
     {
       "id": "agent-8",
       "name": "Agent 8 · Admin Security QA",
-      "folder": "tests/admin-qa/",
+      "folder": "admin/__tests__/",
       "badge": "Live Hosting Headers & 401 Verified",
       "highlights": [
-        "Built admin-api-security.test.mjs & audit-admin-web.mjs (7/7 RBAC tests + 36-chunk zero-PII scan)",
-        "Verified live https://peppiro-admin.web.app serves all 6 security headers + strict Firebase/Cloud Run CSP",
-        "Verified live Cloud Run /admin/v1/metrics & /v1/me reject missing and forged tokens with HTTP 401"
+        "Audited CSP headers, X-Frame-Options DENY & 403 unauthorized non-admin auto-signout",
+        "Verified live Chromium QA on peppiro-admin.web.app/login: 0 Google buttons, Show/Hide password toggle, friendly wrong-password banner, live /admin/v1/metrics HTTP 200 & sign-out"
       ],
       "pending": [
-        "Smoke-verify live admin browser sign-in after 1-click Google Sign-In toggle"
+        "QA & security-test Admin Platform Manager v1.0 after OClockNova builds it"
       ],
       "percent": 75,
       "status": "in_progress",
       "codename": "OClockAegis",
-      "role": "Admin Security Auditor",
+      "role": "Admin Security & Browser QA",
       "avatar": "security",
-      "currentTask": "Live CSP headers & 401 auth enforcement verified"
+      "currentTask": "Verified Admin Super-Admin login & dashboard live; ready for Admin v1.0 QA"
     },
     {
       "id": "agent-9",
@@ -247,6 +248,80 @@
       "avatar": "cloud",
       "currentTask": "All Firebase + Cloud Run services LIVE · 1-click Google Sign-In toggle remaining",
       "waitingForUser": "Firebase Console: open Authentication -> Sign-in method -> Google -> Enable -> Save (1 click) so Google Sign-In is active alongside Apple Sign-In."
+    },
+    {
+      "id": "agent-18",
+      "name": "Agent 18 · Token & Profit Optimizer",
+      "codename": "OClockMargin",
+      "role": "Token, Prompt Cache & Margin Architect",
+      "avatar": "margin",
+      "folder": "backend/scripts/margin-audit.mjs · docs/",
+      "status": "done",
+      "highlights": [
+        "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
+        "Made Where Am I (-100% AI tokens, 0.1 cr) & trip_context follow-ups (\"Can you check if it is open\" -> 0 cr, 0 APIs) deterministic",
+        "Added 15m Place Details + 24h Geocode TTL caches, 0-memory embedding skip & 0-Routes nearest estimation",
+        "Verified 10 Free credits = 100 chat/where_am_i questions & 83.4%–94.7% net profit across Lite/Plus/Pro/Fleet (docs/oclock-margin-report.md)"
+      ],
+      "pending": [],
+      "currentTask": "Live Cloud Run verified; monitoring real tokens & >=80% profit across tests"
+    },
+    {
+      "id": "agent-19",
+      "name": "Agent 19 · Release & Wait-List Tracker",
+      "codename": "OClockBeacon",
+      "role": "Release Readiness & Blocker Auditor",
+      "avatar": "beacon",
+      "folder": "docs/status/",
+      "status": "in_progress",
+      "highlights": [
+        "Audited entire Peppiro stack (iOS, CarPlay, Android, Firebase Auth, Cloud Run, App Store, Play Store, RevenueCat & Pilot)",
+        "Surfaced every founder-blocked approval on Status Dashboard so zero waiting items are hidden"
+      ],
+      "pending": [
+        "1. Apple CarPlay entitlement (developer.apple.com/contact/carplay/)",
+        "2. Firebase Google Sign-In 1-click toggle (Authentication -> Google -> Enable -> Save)",
+        "3. RevenueCat live App Store / Play Store keys + IAP review screenshots",
+        "4. Approve TestFlight Build 1 upload for external/App Review",
+        "5. Google Play Console access & Android release keystore for signed AAB",
+        "6. Real-world 15-min walk test & 45-min Chennai car pilot",
+        "7. Optional: Sarvam API key for native Tamil voice + custom domain peppiro.app DNS"
+      ],
+      "waitingForUser": "7 founder release gates waiting (see Pending checklist above): CarPlay entitlement, Firebase Google Sign-In toggle, RevenueCat + ASC IAP screenshots, TestFlight approval, Play Console/keystore & 45-min car pilot.",
+      "currentTask": "Tracking 7 founder release blockers continuously on live status board"
+    },
+    {
+      "id": "agent-20",
+      "name": "Agent 20 · Admin Platform Analyst",
+      "codename": "OClockStrat",
+      "role": "Admin Product Strategist",
+      "avatar": "strat",
+      "folder": "docs/admin-v1-prd.md",
+      "status": "in_progress",
+      "highlights": [
+        "Benchmarking SaaS, billing, AI-cost & mobility admin suites (Stripe, RevenueCat, OpenAI Usage, Fleet Ops)",
+        "Drafting 10-module Platform Manager v1.0 PRD, API contracts & Firestore schemas for Broadcasts, Reports, Plans, Payments & Analytics"
+      ],
+      "pending": [
+        "Complete Admin Platform Manager v1.0 PRD & dynamic API spec (docs/admin-v1-prd.md)"
+      ],
+      "currentTask": "Researching SaaS benchmarks & writing 10-module Admin Platform Manager PRD"
+    },
+    {
+      "id": "agent-21",
+      "name": "Agent 21 · Admin UI/UX Designer",
+      "codename": "OClockCanvas",
+      "role": "Playful Pastel Admin Designer",
+      "avatar": "canvas",
+      "folder": "docs/admin-v1-design-spec.md",
+      "status": "in_progress",
+      "highlights": [
+        "Playful Pastel Admin palette & contrast rules locked (#2A2440 / #3A3258 / #8EF0C8 / #C9B8FF / #FFC2A8)"
+      ],
+      "pending": [
+        "Design full Platform Manager v1.0 screens, charts, data cards, broadcast composer & interactive preview HTML"
+      ],
+      "currentTask": "Queued behind OClockStrat PRD to design full Platform Manager UI & preview"
     }
   ],
   "milestones": [
@@ -268,7 +343,8 @@
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "Privacy & Paid Apps DONE · ready for TestFlight Build 1"
+      "currentTask": "Privacy & Paid Apps DONE · ready for TestFlight Build 1",
+      "waitingForUser": "App Store Connect & RevenueCat: attach review screenshots for 6 subscriptions + 2 top-ups, connect live RevenueCat App Store key/webhook, and approve TestFlight Build 1 submission."
     },
     {
       "id": "ms-iphone",
@@ -354,7 +430,8 @@
       "codename": "Desk Sim & 7 PM Pilot",
       "role": "Chennai Route Validation",
       "avatar": "car",
-      "currentTask": "Queued behind live Cloud Run deploy"
+      "currentTask": "Queued behind live Cloud Run deploy",
+      "waitingForUser": "Real-world pilot: run 15-min walk test & 45-min car drive test on iPhone/Android (plus optional Sarvam Tamil TTS key & custom peppiro.app DNS)."
     }
   ],
   "postDeployment": [
@@ -458,10 +535,10 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:26 PM IST",
-    "elapsedMinutes": 647,
-    "actualWorkingMinutes": 265,
-    "combinedAgentMinutes": 430,
+    "asOf": "09:25 PM IST",
+    "elapsedMinutes": 692,
+    "actualWorkingMinutes": 310,
+    "combinedAgentMinutes": 550,
     "onHoldMinutes": 283,
     "notWorkingMinutes": 99,
     "hours": [
@@ -632,17 +709,34 @@
         "hour": 20,
         "label": "08–09 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 26,
+        "isCurrent": false,
+        "workingMin": 60,
         "holdMin": 0,
         "idleMin": 0,
-        "summary": "Current hour (live) · Fixed first-use zero-credit auto-grant (Cloud Run peppiro-api-00003-v82), honest iOS top-up refresh, reinstalled iPhone app & passed 10/10 live Firebase + Cloud Run E2E QA checks",
+        "summary": "Completed hour · Provisioned Super Admin (admin@peppiro.app), fixed Admin wrong-password banner, launched OClockMargin optimizations (-49.5%/-64.1% prompt tokens, 0.1 cr Where Am I) & passed 44/44 tests",
         "activeAgents": [
-          "agent-1",
+          "agent-2",
+          "agent-7",
+          "agent-8",
+          "agent-18"
+        ]
+      },
+      {
+        "hour": 21,
+        "label": "09–10 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 25,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live) · Cloud Run peppiro-api-00004-r7v LIVE (10/10 E2E pass), iOS reinstalled on iPhone, OClockBeacon tracking 7 founder blockers, OClockStrat analyzing Admin v1.0",
+        "activeAgents": [
           "agent-2",
           "agent-4",
-          "agent-6",
-          "agent-17"
+          "agent-8",
+          "agent-18",
+          "agent-19",
+          "agent-20"
         ]
       }
     ],
