@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T22:14:35+05:30",
+  "updatedAt": "2026-12-15T22:21:29+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -20,7 +20,15 @@
       "codename": "OClockArchie",
       "role": "Architect & Contract Lead",
       "avatar": "architect",
-      "currentTask": "API contract & schema locked"
+      "currentTask": "API contract & schema locked",
+      "tokenStats": {
+        "totalTokens": 206430891,
+        "freshPlusOutput": 14684617,
+        "totalPct": 73.9,
+        "freshPct": 67.5,
+        "cacheHitPct": 93.3,
+        "turns": 705
+      }
     },
     {
       "id": "agent-2",
@@ -39,7 +47,15 @@
       "codename": "OClockBolt",
       "role": "Backend API Engineer",
       "avatar": "backend",
-      "currentTask": "Cloud Run peppiro-api-00004-r7v LIVE · 44/44 Vitest & 10/10 E2E pass"
+      "currentTask": "Cloud Run peppiro-api-00004-r7v LIVE · 44/44 Vitest & 10/10 E2E pass",
+      "tokenStats": {
+        "totalTokens": 3250662,
+        "freshPlusOutput": 404187,
+        "totalPct": 1.2,
+        "freshPct": 1.9,
+        "cacheHitPct": 90.2,
+        "turns": 30
+      }
     },
     {
       "id": "agent-3",
@@ -58,7 +74,15 @@
       "codename": "OClockVault",
       "role": "Database & Security Guardian",
       "avatar": "database",
-      "currentTask": "Firestore, vector index, deny rules & 5 plans live"
+      "currentTask": "Firestore, vector index, deny rules & 5 plans live",
+      "tokenStats": {
+        "totalTokens": 3111424,
+        "freshPlusOutput": 498150,
+        "totalPct": 1.1,
+        "freshPct": 2.3,
+        "cacheHitPct": 86.4,
+        "turns": 44
+      }
     },
     {
       "id": "agent-4",
@@ -80,7 +104,15 @@
       "role": "iOS & CarPlay Engineer",
       "avatar": "ios",
       "currentTask": "Installed on iPhone (0.1 credit + verified cap copy); CarPlay gated behind Apple entitlement",
-      "waitingForUser": "Apple CarPlay entitlement: request com.apple.developer.carplay-voice-based-conversation at developer.apple.com/contact/carplay/ (~1-2 wk Apple review) so Peppiro appears on the CarPlay screen; also approve TestFlight Build 1."
+      "waitingForUser": "Apple CarPlay entitlement: request com.apple.developer.carplay-voice-based-conversation at developer.apple.com/contact/carplay/ (~1-2 wk Apple review) so Peppiro appears on the CarPlay screen; also approve TestFlight Build 1.",
+      "tokenStats": {
+        "totalTokens": 12188848,
+        "freshPlusOutput": 1404358,
+        "totalPct": 4.4,
+        "freshPct": 6.5,
+        "cacheHitPct": 89.4,
+        "turns": 61
+      }
     },
     {
       "id": "agent-5",
@@ -100,7 +132,15 @@
       "codename": "OClockDroid",
       "role": "Android Drive-Mode Engineer",
       "avatar": "android",
-      "currentTask": "35/35 Gradle unit tests pass with Firebase Auth REST"
+      "currentTask": "35/35 Gradle unit tests pass with Firebase Auth REST",
+      "tokenStats": {
+        "totalTokens": 6742259,
+        "freshPlusOutput": 730471,
+        "totalPct": 2.4,
+        "freshPct": 3.4,
+        "cacheHitPct": 90.9,
+        "turns": 44
+      }
     },
     {
       "id": "agent-6",
@@ -122,7 +162,15 @@
       "codename": "OClockScout",
       "role": "QA, GPX Sim & Store Assets",
       "avatar": "qa",
-      "currentTask": "Waiting for live backend to run 40-prompt & k6"
+      "currentTask": "Waiting for live backend to run 40-prompt & k6",
+      "tokenStats": {
+        "totalTokens": 1891841,
+        "freshPlusOutput": 249247,
+        "totalPct": 0.7,
+        "freshPct": 1.1,
+        "cacheHitPct": 89.6,
+        "turns": 24
+      }
     },
     {
       "id": "agent-7",
@@ -142,7 +190,15 @@
       "codename": "OClockNova",
       "role": "Web Admin Developer",
       "avatar": "admin",
-      "currentTask": "Ready to build 100% dynamic 5-section Admin v2 with Today/Week/Month/Overall toggle"
+      "currentTask": "Ready to build 100% dynamic 5-section Admin v2 with Today/Week/Month/Overall toggle",
+      "tokenStats": {
+        "totalTokens": 2512106,
+        "freshPlusOutput": 187107,
+        "totalPct": 0.9,
+        "freshPct": 0.9,
+        "cacheHitPct": 94.3,
+        "turns": 30
+      }
     },
     {
       "id": "agent-8",
@@ -183,7 +239,15 @@
       "codename": "OClockPixel",
       "role": "iOS QA & Screenshot Specialist",
       "avatar": "ios_qa",
-      "currentTask": "iPhone, iPad, Duo & Header assets ready"
+      "currentTask": "iPhone, iPad, Duo & Header assets ready",
+      "tokenStats": {
+        "totalTokens": 17288589,
+        "freshPlusOutput": 878934,
+        "totalPct": 6.2,
+        "freshPct": 4,
+        "cacheHitPct": 95.3,
+        "turns": 124
+      }
     },
     {
       "id": "agent-10",
@@ -205,7 +269,15 @@
       "codename": "OClockSpark",
       "role": "Android QA & Bug Hunter",
       "avatar": "android_qa",
-      "currentTask": "34/34 tests pass · flagged spoken-Yes bug"
+      "currentTask": "34/34 tests pass · flagged spoken-Yes bug",
+      "tokenStats": {
+        "totalTokens": 11102851,
+        "freshPlusOutput": 564831,
+        "totalPct": 4,
+        "freshPct": 2.6,
+        "cacheHitPct": 95.3,
+        "turns": 59
+      }
     },
     {
       "id": "agent-11",
@@ -225,7 +297,15 @@
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "0 JSON errors · 80/80 safe & under 25 words on Gemini 3.5"
+      "currentTask": "0 JSON errors · 80/80 safe & under 25 words on Gemini 3.5",
+      "tokenStats": {
+        "totalTokens": 3450062,
+        "freshPlusOutput": 249980,
+        "totalPct": 1.2,
+        "freshPct": 1.2,
+        "cacheHitPct": 94.4,
+        "turns": 32
+      }
     },
     {
       "id": "agent-17",
@@ -247,7 +327,15 @@
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
       "currentTask": "All Firebase + Cloud Run services LIVE · 1-click Google Sign-In toggle remaining",
-      "waitingForUser": "Firebase Console: open Authentication -> Sign-in method -> Google -> Enable -> Save (1 click) so Google Sign-In is active alongside Apple Sign-In."
+      "waitingForUser": "Firebase Console: open Authentication -> Sign-in method -> Google -> Enable -> Save (1 click) so Google Sign-In is active alongside Apple Sign-In.",
+      "tokenStats": {
+        "totalTokens": 411711,
+        "freshPlusOutput": 138553,
+        "totalPct": 0.1,
+        "freshPct": 0.6,
+        "cacheHitPct": 70.6,
+        "turns": 18
+      }
     },
     {
       "id": "agent-18",
@@ -261,7 +349,8 @@
         "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
         "Made Where Am I (-100% AI tokens, 0.1 cr) & trip_context follow-ups (\"Can you check if it is open\" -> 0 cr, 0 APIs) deterministic",
         "Added 15m Place Details + 24h Geocode TTL caches, 0-memory embedding skip & 0-Routes nearest estimation",
-        "Verified 10 Free credits = 100 chat/where_am_i questions & 83.4%–94.7% net profit across Lite/Plus/Pro/Fleet (docs/oclock-margin-report.md)"
+        "Verified 10 Free credits = 100 chat/where_am_i questions & 83.4%–94.7% net profit across Lite/Plus/Pro/Fleet (docs/oclock-margin-report.md)",
+        "Built Per-Agent Token Consumption & % Share aggregator (sync-agent-tokens.mjs) tracking every OClock* & Unknown Agent from morning start (09:39 AM IST) to now"
       ],
       "pending": [],
       "currentTask": "Live Cloud Run verified; monitoring real tokens & >=80% profit across tests"
@@ -304,7 +393,15 @@
         "Locked Zero-PII Firestore schemas, RBAC roles, 80%-profit safety validator & full /admin/v1/* + /v1/announcements REST API contracts"
       ],
       "pending": [],
-      "currentTask": "Completed 10-module Admin Platform Manager v1.0 PRD & API contract"
+      "currentTask": "Completed 10-module Admin Platform Manager v1.0 PRD & API contract",
+      "tokenStats": {
+        "totalTokens": 855336,
+        "freshPlusOutput": 133644,
+        "totalPct": 0.3,
+        "freshPct": 0.6,
+        "cacheHitPct": 86.7,
+        "turns": 12
+      }
     },
     {
       "id": "agent-21",
@@ -320,7 +417,15 @@
         "Verified 1440x900 desktop render in headless Chromium (0 JS errors, all 4 time toggles working) & updated docs/admin-v1-design-spec.md + admin-v1-design-preview.html"
       ],
       "pending": [],
-      "currentTask": "Spacious Admin v2 UI + Today/This Week/This Month/Overall prototype verified & ready for OClockNova"
+      "currentTask": "Spacious Admin v2 UI + Today/This Week/This Month/Overall prototype verified & ready for OClockNova",
+      "tokenStats": {
+        "totalTokens": 1693349,
+        "freshPlusOutput": 259659,
+        "totalPct": 0.6,
+        "freshPct": 1.2,
+        "cacheHitPct": 89.6,
+        "turns": 16
+      }
     }
   ],
   "milestones": [
@@ -438,20 +543,28 @@
       "id": "agent-12",
       "name": "Agent 12 · Marketing Website",
       "folder": "marketing/website/",
-      "badge": "LIVE at peppiro-prod.web.app · 9/9 Tests",
+      "badge": "SEO/AEO/GEO LIVE · 11/11 Tests · 9/9 HTTP 200",
       "highlights": [
-        "Built responsive Playful Pastel Peppiro marketing landing page + privacy.html + terms.html & deployed live to https://peppiro-prod.web.app",
-        "Queued to implement OClockRank full SEO, AEO, GEO & AI-searchability plan (robots.txt, sitemap.xml, llms.txt, JSON-LD, og-card.png & answer blocks)"
+        "Built responsive Playful Pastel Peppiro marketing landing page, privacy.html & terms.html deployed at https://peppiro-prod.web.app",
+        "Implemented OClockRank full SEO, AEO & GEO plan: robots.txt (AI crawlers allowed), sitemap.xml, llms.txt, llms-full.txt & 1200x630 og-card.png",
+        "Added @graph JSON-LD (Organization, WebSite, Speakable, Breadcrumb, SoftwareApplication+Offers, HowTo, FAQPage), AEO #quick-answers & 0.1-credit copy",
+        "Passed 11/11 tests & verified all 9 live peppiro-prod.web.app endpoints returning HTTP/2 200"
       ],
-      "pending": [
-        "Implement OClockRank SEO, AEO, GEO & AI-searchability upgrades & redeploy peppiro-prod.web.app"
-      ],
+      "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "done",
       "codename": "OClockAura",
       "role": "Marketing Website Builder",
       "avatar": "website",
-      "currentTask": "Implementing OClockRank SEO, AEO, GEO & AI-searchability plan in marketing/website/"
+      "currentTask": "Marketing site 100% SEO/AEO/GEO ready & LIVE (11/11 tests, 9/9 URLs HTTP 200)",
+      "tokenStats": {
+        "totalTokens": 3211646,
+        "freshPlusOutput": 465384,
+        "totalPct": 1.2,
+        "freshPct": 2.1,
+        "cacheHitPct": 88,
+        "turns": 36
+      }
     },
     {
       "id": "agent-13",
@@ -470,7 +583,15 @@
       "codename": "OClockQuill",
       "role": "Content & Social Studio",
       "avatar": "content",
-      "currentTask": "Articles, scripts & PNG card studio ready"
+      "currentTask": "Articles, scripts & PNG card studio ready",
+      "tokenStats": {
+        "totalTokens": 923898,
+        "freshPlusOutput": 147510,
+        "totalPct": 0.3,
+        "freshPct": 0.7,
+        "cacheHitPct": 88.9,
+        "turns": 15
+      }
     },
     {
       "id": "agent-14",
@@ -488,7 +609,15 @@
       "codename": "OClockApex",
       "role": "Sales & Fleet Strategist",
       "avatar": "sales",
-      "currentTask": "Fleet pitch deck, outreach & ROI calc ready"
+      "currentTask": "Fleet pitch deck, outreach & ROI calc ready",
+      "tokenStats": {
+        "totalTokens": 785679,
+        "freshPlusOutput": 186121,
+        "totalPct": 0.3,
+        "freshPct": 0.9,
+        "cacheHitPct": 79.7,
+        "turns": 15
+      }
     },
     {
       "id": "agent-15",
@@ -508,7 +637,15 @@
       "codename": "OClockRadar",
       "role": "Market & Trend Analyst",
       "avatar": "intel",
-      "currentTask": "Trend briefing & weekly watcher ready"
+      "currentTask": "Trend briefing & weekly watcher ready",
+      "tokenStats": {
+        "totalTokens": 1327591,
+        "freshPlusOutput": 202879,
+        "totalPct": 0.5,
+        "freshPct": 0.9,
+        "cacheHitPct": 87,
+        "turns": 19
+      }
     },
     {
       "id": "agent-16",
@@ -528,7 +665,15 @@
       "codename": "OClockPulse",
       "role": "Crash Ops & Review Responder",
       "avatar": "ops",
-      "currentTask": "SLO crash digest & store auto-reply ready"
+      "currentTask": "SLO crash digest & store auto-reply ready",
+      "tokenStats": {
+        "totalTokens": 740461,
+        "freshPlusOutput": 123049,
+        "totalPct": 0.3,
+        "freshPct": 0.6,
+        "cacheHitPct": 88.3,
+        "turns": 15
+      }
     },
     {
       "id": "agent-22",
@@ -544,14 +689,22 @@
         "Specified robots.txt (AI crawlers welcomed), sitemap.xml, llms.txt, llms-full.txt, 1200x630 og-card.png, Speakable/FAQ/HowTo/Offer JSON-LD & comparison table"
       ],
       "pending": [],
-      "currentTask": "Completed Peppiro Marketing SEO, AEO, GEO & AI-searchability blueprint (docs/seo-aeo-geo-plan.md)"
+      "currentTask": "Completed Peppiro Marketing SEO, AEO, GEO & AI-searchability blueprint (docs/seo-aeo-geo-plan.md)",
+      "tokenStats": {
+        "totalTokens": 1067520,
+        "freshPlusOutput": 163533,
+        "totalPct": 0.4,
+        "freshPct": 0.8,
+        "cacheHitPct": 87.3,
+        "turns": 12
+      }
     }
   ],
   "leadStatus": "🟢 Firebase + Cloud Run LIVE, App Store Privacy Published & Peppiro installed on test iPhone — ready to test Sign in with Apple.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "10:14 PM IST",
+    "asOf": "10:21 PM IST",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -761,12 +914,13 @@
         "label": "10–11 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 14,
+        "workingMin": 21,
         "holdMin": 0,
         "idleMin": 0,
-        "summary": "Current hour (live) · OClockRank completed SEO/AEO/GEO plan; OClockAura implementing robots.txt, llms.txt, JSON-LD, og-card.png & answer blocks",
+        "summary": "Current hour (live) · OClockAura deployed full SEO/AEO/GEO Marketing App (9/9 URLs HTTP 200); OClockMargin added live morning-to-now Per-Agent Token & % Analytics",
         "activeAgents": [
           "agent-12",
+          "agent-18",
           "agent-22"
         ]
       }
@@ -893,5 +1047,339 @@
       }
     ],
     "workDate": "2026-12-15"
+  },
+  "tokenAnalytics": {
+    "windowStart": "09:39 AM IST",
+    "asOf": "10:23 PM IST",
+    "grandTotalTokens": 279048638,
+    "grandFreshPlusOutput": 21717646,
+    "grandInputTokens": 19665450,
+    "grandCacheReadTokens": 257330992,
+    "grandOutputTokens": 2052196,
+    "overallCacheHitPct": 92.9,
+    "totalTurns": 1322,
+    "totalSessions": 28,
+    "byAgent": [
+      {
+        "id": "agent-1",
+        "codename": "OClockArchie",
+        "role": "Architect & Contract Lead",
+        "avatar": "architect",
+        "sessions": 1,
+        "turns": 705,
+        "inputTokens": 13774893,
+        "cacheReadTokens": 191746274,
+        "outputTokens": 909724,
+        "freshPlusOutput": 14684617,
+        "totalTokens": 206430891,
+        "totalPct": 73.9,
+        "freshPct": 67.5,
+        "cacheHitPct": 93.3
+      },
+      {
+        "id": "agent-9",
+        "codename": "OClockPixel",
+        "role": "iOS QA & Screenshot Specialist",
+        "avatar": "ios_qa",
+        "sessions": 2,
+        "turns": 124,
+        "inputTokens": 805241,
+        "cacheReadTokens": 16409655,
+        "outputTokens": 73693,
+        "freshPlusOutput": 878934,
+        "totalTokens": 17288589,
+        "totalPct": 6.2,
+        "freshPct": 4,
+        "cacheHitPct": 95.3
+      },
+      {
+        "id": "agent-4",
+        "codename": "OClockSwift",
+        "role": "iOS & CarPlay Engineer",
+        "avatar": "ios",
+        "sessions": 1,
+        "turns": 61,
+        "inputTokens": 1282466,
+        "cacheReadTokens": 10784490,
+        "outputTokens": 121892,
+        "freshPlusOutput": 1404358,
+        "totalTokens": 12188848,
+        "totalPct": 4.4,
+        "freshPct": 6.5,
+        "cacheHitPct": 89.4
+      },
+      {
+        "id": "agent-10",
+        "codename": "OClockSpark",
+        "role": "Android QA & Bug Hunter",
+        "avatar": "android_qa",
+        "sessions": 1,
+        "turns": 59,
+        "inputTokens": 518591,
+        "cacheReadTokens": 10538020,
+        "outputTokens": 46240,
+        "freshPlusOutput": 564831,
+        "totalTokens": 11102851,
+        "totalPct": 4,
+        "freshPct": 2.6,
+        "cacheHitPct": 95.3
+      },
+      {
+        "id": "agent-5",
+        "codename": "OClockDroid",
+        "role": "Android Drive-Mode Engineer",
+        "avatar": "android",
+        "sessions": 1,
+        "turns": 44,
+        "inputTokens": 604762,
+        "cacheReadTokens": 6011788,
+        "outputTokens": 125709,
+        "freshPlusOutput": 730471,
+        "totalTokens": 6742259,
+        "totalPct": 2.4,
+        "freshPct": 3.4,
+        "cacheHitPct": 90.9
+      },
+      {
+        "id": "agent-11",
+        "codename": "OClockEcho",
+        "role": "Iro Emotion & Voice AI Trainer",
+        "avatar": "ai_voice",
+        "sessions": 1,
+        "turns": 32,
+        "inputTokens": 190612,
+        "cacheReadTokens": 3200082,
+        "outputTokens": 59368,
+        "freshPlusOutput": 249980,
+        "totalTokens": 3450062,
+        "totalPct": 1.2,
+        "freshPct": 1.2,
+        "cacheHitPct": 94.4
+      },
+      {
+        "id": "agent-2",
+        "codename": "OClockBolt",
+        "role": "Backend API Engineer",
+        "avatar": "backend",
+        "sessions": 1,
+        "turns": 30,
+        "inputTokens": 310145,
+        "cacheReadTokens": 2846475,
+        "outputTokens": 94042,
+        "freshPlusOutput": 404187,
+        "totalTokens": 3250662,
+        "totalPct": 1.2,
+        "freshPct": 1.9,
+        "cacheHitPct": 90.2
+      },
+      {
+        "id": "agent-12",
+        "codename": "OClockAura",
+        "role": "Marketing Website Builder",
+        "avatar": "website",
+        "sessions": 2,
+        "turns": 36,
+        "inputTokens": 372801,
+        "cacheReadTokens": 2746262,
+        "outputTokens": 92583,
+        "freshPlusOutput": 465384,
+        "totalTokens": 3211646,
+        "totalPct": 1.2,
+        "freshPct": 2.1,
+        "cacheHitPct": 88
+      },
+      {
+        "id": "agent-3",
+        "codename": "OClockVault",
+        "role": "Database & Security Guardian",
+        "avatar": "database",
+        "sessions": 2,
+        "turns": 44,
+        "inputTokens": 412947,
+        "cacheReadTokens": 2613274,
+        "outputTokens": 85203,
+        "freshPlusOutput": 498150,
+        "totalTokens": 3111424,
+        "totalPct": 1.1,
+        "freshPct": 2.3,
+        "cacheHitPct": 86.4
+      },
+      {
+        "id": "agent-7",
+        "codename": "OClockNova",
+        "role": "Web Admin Developer",
+        "avatar": "admin",
+        "sessions": 1,
+        "turns": 30,
+        "inputTokens": 140549,
+        "cacheReadTokens": 2324999,
+        "outputTokens": 46558,
+        "freshPlusOutput": 187107,
+        "totalTokens": 2512106,
+        "totalPct": 0.9,
+        "freshPct": 0.9,
+        "cacheHitPct": 94.3
+      },
+      {
+        "id": "agent-6",
+        "codename": "OClockScout",
+        "role": "QA, GPX Sim & Store Assets",
+        "avatar": "qa",
+        "sessions": 1,
+        "turns": 24,
+        "inputTokens": 189747,
+        "cacheReadTokens": 1642594,
+        "outputTokens": 59500,
+        "freshPlusOutput": 249247,
+        "totalTokens": 1891841,
+        "totalPct": 0.7,
+        "freshPct": 1.1,
+        "cacheHitPct": 89.6
+      },
+      {
+        "id": "agent-21",
+        "codename": "OClockCanvas",
+        "role": "Playful Pastel Admin Designer",
+        "avatar": "canvas",
+        "sessions": 1,
+        "turns": 16,
+        "inputTokens": 166629,
+        "cacheReadTokens": 1433690,
+        "outputTokens": 93030,
+        "freshPlusOutput": 259659,
+        "totalTokens": 1693349,
+        "totalPct": 0.6,
+        "freshPct": 1.2,
+        "cacheHitPct": 89.6
+      },
+      {
+        "id": "agent-15",
+        "codename": "OClockRadar",
+        "role": "Market & Trend Analyst",
+        "avatar": "intel",
+        "sessions": 1,
+        "turns": 19,
+        "inputTokens": 167832,
+        "cacheReadTokens": 1124712,
+        "outputTokens": 35047,
+        "freshPlusOutput": 202879,
+        "totalTokens": 1327591,
+        "totalPct": 0.5,
+        "freshPct": 0.9,
+        "cacheHitPct": 87
+      },
+      {
+        "id": "agent-22",
+        "codename": "OClockRank",
+        "role": "SEO, AEO & GEO Search Strategist",
+        "avatar": "rank",
+        "sessions": 1,
+        "turns": 12,
+        "inputTokens": 131189,
+        "cacheReadTokens": 903987,
+        "outputTokens": 32344,
+        "freshPlusOutput": 163533,
+        "totalTokens": 1067520,
+        "totalPct": 0.4,
+        "freshPct": 0.8,
+        "cacheHitPct": 87.3
+      },
+      {
+        "id": "agent-13",
+        "codename": "OClockQuill",
+        "role": "Content & Social Studio",
+        "avatar": "content",
+        "sessions": 1,
+        "turns": 15,
+        "inputTokens": 96750,
+        "cacheReadTokens": 776388,
+        "outputTokens": 50760,
+        "freshPlusOutput": 147510,
+        "totalTokens": 923898,
+        "totalPct": 0.3,
+        "freshPct": 0.7,
+        "cacheHitPct": 88.9
+      },
+      {
+        "id": "agent-20",
+        "codename": "OClockStrat",
+        "role": "Admin Product Strategist",
+        "avatar": "strat",
+        "sessions": 1,
+        "turns": 12,
+        "inputTokens": 110759,
+        "cacheReadTokens": 721692,
+        "outputTokens": 22885,
+        "freshPlusOutput": 133644,
+        "totalTokens": 855336,
+        "totalPct": 0.3,
+        "freshPct": 0.6,
+        "cacheHitPct": 86.7
+      },
+      {
+        "id": "agent-14",
+        "codename": "OClockApex",
+        "role": "Sales & Fleet Strategist",
+        "avatar": "sales",
+        "sessions": 1,
+        "turns": 15,
+        "inputTokens": 153012,
+        "cacheReadTokens": 599558,
+        "outputTokens": 33109,
+        "freshPlusOutput": 186121,
+        "totalTokens": 785679,
+        "totalPct": 0.3,
+        "freshPct": 0.9,
+        "cacheHitPct": 79.7
+      },
+      {
+        "id": "agent-16",
+        "codename": "OClockPulse",
+        "role": "Crash Ops & Review Responder",
+        "avatar": "ops",
+        "sessions": 1,
+        "turns": 15,
+        "inputTokens": 81781,
+        "cacheReadTokens": 617412,
+        "outputTokens": 41268,
+        "freshPlusOutput": 123049,
+        "totalTokens": 740461,
+        "totalPct": 0.3,
+        "freshPct": 0.6,
+        "cacheHitPct": 88.3
+      },
+      {
+        "id": "agent-17",
+        "codename": "OClockStratos",
+        "role": "Google Cloud & Firebase DevOps",
+        "avatar": "cloud",
+        "sessions": 3,
+        "turns": 18,
+        "inputTokens": 113919,
+        "cacheReadTokens": 273158,
+        "outputTokens": 24634,
+        "freshPlusOutput": 138553,
+        "totalTokens": 411711,
+        "totalPct": 0.1,
+        "freshPct": 0.6,
+        "cacheHitPct": 70.6
+      },
+      {
+        "id": "unknown-agent",
+        "codename": "Unknown Agent",
+        "role": "Unassigned / Browser & Ad-hoc Subagents",
+        "avatar": "unknown",
+        "sessions": 4,
+        "turns": 11,
+        "inputTokens": 40825,
+        "cacheReadTokens": 16482,
+        "outputTokens": 4607,
+        "freshPlusOutput": 45432,
+        "totalTokens": 61914,
+        "totalPct": 0,
+        "freshPct": 0.2,
+        "cacheHitPct": 28.8
+      }
+    ]
   }
 }
