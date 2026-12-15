@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T04:22:42+05:30",
+  "updatedAt": "2026-12-16T04:26:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 265387405,
-        "freshPlusOutput": 18582291,
-        "totalPct": 63.2,
+        "totalTokens": 267652512,
+        "freshPlusOutput": 18691156,
+        "totalPct": 63.4,
         "freshPct": 59.5,
         "cacheHitPct": 93.4,
-        "turns": 952
+        "turns": 963
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -48,7 +48,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -77,7 +77,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Cloud Run peppiro-api-00006-8pg LIVE · ask.ts follow-up & memoryAction bugs fixed (52/52 tests + 7/7 live)",
+      "currentTask": "Shipping Top-Up Home credit bar + foreground refresh & OClockMargin live AI/token optimizations",
       "tokenStats": {
         "totalTokens": 5967784,
         "freshPlusOutput": 671207,
@@ -134,7 +134,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 80,
       "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
@@ -161,14 +161,14 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "v1.0.0 (Build 1) uploaded to TestFlight & ASC patched to 1.0.0 · 31/31 iOS QA & 71/71 Android QA PASS",
+      "currentTask": "Shipping Top-Up Home credit bar + foreground refresh & OClockMargin live AI/token optimizations",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
         "totalTokens": 26033181,
         "freshPlusOutput": 1959654,
         "totalPct": 6.2,
-        "freshPct": 6.3,
+        "freshPct": 6.2,
         "cacheHitPct": 93.3,
         "turns": 182
       },
@@ -179,7 +179,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 75,
       "badge": "47/47 Gradle Tests · Hands-Free Voice Ready",
       "highlights": [
@@ -206,11 +206,11 @@
       "codename": "OClockDroid",
       "role": "Principal Android & Drive-Mode Staff Engineer",
       "avatar": "android",
-      "currentTask": "v1.0.0 (Build 1) uploaded to TestFlight & ASC patched to 1.0.0 · 31/31 iOS QA & 71/71 Android QA PASS",
+      "currentTask": "Shipping Top-Up Home credit bar + foreground refresh & OClockMargin live AI/token optimizations",
       "tokenStats": {
         "totalTokens": 14966199,
         "freshPlusOutput": 1095985,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 3.5,
         "cacheHitPct": 93.9,
         "turns": 94
@@ -391,7 +391,7 @@
         "totalTokens": 26993559,
         "freshPlusOutput": 1550124,
         "totalPct": 6.4,
-        "freshPct": 5,
+        "freshPct": 4.9,
         "cacheHitPct": 94.8,
         "turns": 221
       },
@@ -434,7 +434,7 @@
       "tokenStats": {
         "totalTokens": 17911806,
         "freshPlusOutput": 872086,
-        "totalPct": 4.3,
+        "totalPct": 4.2,
         "freshPct": 2.8,
         "cacheHitPct": 95.7,
         "turns": 107
@@ -475,8 +475,8 @@
       "tokenStats": {
         "totalTokens": 7393402,
         "freshPlusOutput": 611033,
-        "totalPct": 1.8,
-        "freshPct": 2,
+        "totalPct": 1.7,
+        "freshPct": 1.9,
         "cacheHitPct": 93,
         "turns": 65
       },
@@ -535,7 +535,7 @@
       "role": "Principal AI Economics, Prompt Caching & Margin Architect",
       "avatar": "margin",
       "folder": "backend/scripts/margin-audit.mjs · docs/",
-      "status": "in_progress",
+      "status": "idle",
       "highlights": [
         {
           "text": "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
@@ -559,9 +559,17 @@
         }
       ],
       "pending": [],
-      "currentTask": "Building 0-token live test watcher (watch-keyar-tests.mjs) & auditing Keyar's 00:37 IST live iPhone session for Token Plan & AI optimizations",
+      "currentTask": "Shipping Top-Up Home credit bar + foreground refresh & OClockMargin live AI/token optimizations",
       "trustScore": 88,
-      "trustEvidence": "Cut static system prompts -49.5%/-64.1%, Where Am I -100% AI tokens, 0-credit trip_context follow-ups, verified 83.4%–94.7% margin; docked for ask.ts \"Highly rated\" edge case & unmapped token row."
+      "trustEvidence": "Cut static system prompts -49.5%/-64.1%, Where Am I -100% AI tokens, 0-credit trip_context follow-ups, verified 83.4%–94.7% margin; docked for ask.ts \"Highly rated\" edge case & unmapped token row.",
+      "tokenStats": {
+        "totalTokens": 807721,
+        "freshPlusOutput": 113509,
+        "totalPct": 0.2,
+        "freshPct": 0.4,
+        "cacheHitPct": 88.2,
+        "turns": 15
+      }
     },
     {
       "id": "agent-19",
@@ -695,8 +703,8 @@
       "tokenStats": {
         "totalTokens": 19963517,
         "freshPlusOutput": 1179151,
-        "totalPct": 4.8,
-        "freshPct": 3.8,
+        "totalPct": 4.7,
+        "freshPct": 3.7,
         "cacheHitPct": 94.6,
         "turns": 119
       },
@@ -1145,11 +1153,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockMargin)",
+  "leadStatus": "🟢 3 Agents Running (OClockBolt, OClockSwift, OClockDroid)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "04:22 AM IST (Dec 16)",
+    "asOf": "04:26 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1469,7 +1477,10 @@
         "idleMin": 0,
         "summary": "Current hour (live · Dec 16) · Running: OClockMargin",
         "activeAgents": [
-          "agent-18"
+          "agent-18",
+          "agent-2",
+          "agent-4",
+          "agent-5"
         ]
       }
     ],
@@ -1598,15 +1609,15 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "04:22 AM IST",
-    "grandTotalTokens": 419670993,
-    "grandFreshPlusOutput": 31254494,
-    "grandInputTokens": 28206614,
-    "grandCacheReadTokens": 388416499,
-    "grandOutputTokens": 3047880,
+    "asOf": "04:26 AM IST",
+    "grandTotalTokens": 422743821,
+    "grandFreshPlusOutput": 31476868,
+    "grandInputTokens": 28391646,
+    "grandCacheReadTokens": 391266953,
+    "grandOutputTokens": 3085222,
     "overallCacheHitPct": 93.2,
-    "totalTurns": 2215,
-    "totalSessions": 44,
+    "totalTurns": 2241,
+    "totalSessions": 45,
     "byAgent": [
       {
         "id": "agent-1",
@@ -1614,13 +1625,13 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 952,
-        "inputTokens": 17394211,
-        "cacheReadTokens": 246805114,
-        "outputTokens": 1188080,
-        "freshPlusOutput": 18582291,
-        "totalTokens": 265387405,
-        "totalPct": 63.2,
+        "turns": 963,
+        "inputTokens": 17486133,
+        "cacheReadTokens": 248961356,
+        "outputTokens": 1205023,
+        "freshPlusOutput": 18691156,
+        "totalTokens": 267652512,
+        "totalPct": 63.4,
         "freshPct": 59.5,
         "cacheHitPct": 93.4
       },
@@ -1637,7 +1648,7 @@
         "freshPlusOutput": 1550124,
         "totalTokens": 26993559,
         "totalPct": 6.4,
-        "freshPct": 5,
+        "freshPct": 4.9,
         "cacheHitPct": 94.8
       },
       {
@@ -1653,7 +1664,7 @@
         "freshPlusOutput": 1959654,
         "totalTokens": 26033181,
         "totalPct": 6.2,
-        "freshPct": 6.3,
+        "freshPct": 6.2,
         "cacheHitPct": 93.3
       },
       {
@@ -1668,8 +1679,8 @@
         "outputTokens": 98944,
         "freshPlusOutput": 1179151,
         "totalTokens": 19963517,
-        "totalPct": 4.8,
-        "freshPct": 3.8,
+        "totalPct": 4.7,
+        "freshPct": 3.7,
         "cacheHitPct": 94.6
       },
       {
@@ -1684,7 +1695,7 @@
         "outputTokens": 105845,
         "freshPlusOutput": 872086,
         "totalTokens": 17911806,
-        "totalPct": 4.3,
+        "totalPct": 4.2,
         "freshPct": 2.8,
         "cacheHitPct": 95.7
       },
@@ -1700,7 +1711,7 @@
         "outputTokens": 200371,
         "freshPlusOutput": 1095985,
         "totalTokens": 14966199,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 3.5,
         "cacheHitPct": 93.9
       },
@@ -1732,8 +1743,8 @@
         "outputTokens": 98766,
         "freshPlusOutput": 611033,
         "totalTokens": 7393402,
-        "totalPct": 1.8,
-        "freshPct": 2,
+        "totalPct": 1.7,
+        "freshPct": 1.9,
         "cacheHitPct": 93
       },
       {
@@ -1927,6 +1938,22 @@
         "totalPct": 0.2,
         "freshPct": 0.4,
         "cacheHitPct": 86.7
+      },
+      {
+        "id": "agent-18",
+        "codename": "OClockMargin",
+        "role": "Principal AI Economics, Prompt Caching & Margin Architect",
+        "avatar": "margin",
+        "sessions": 1,
+        "turns": 15,
+        "inputTokens": 93110,
+        "cacheReadTokens": 694212,
+        "outputTokens": 20399,
+        "freshPlusOutput": 113509,
+        "totalTokens": 807721,
+        "totalPct": 0.2,
+        "freshPct": 0.4,
+        "cacheHitPct": 88.2
       },
       {
         "id": "agent-14",
