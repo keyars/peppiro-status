@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:33:39+05:30",
+  "updatedAt": "2026-12-15T23:36:10+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -18,16 +18,16 @@
       ],
       "pending": [],
       "codename": "OClockArchie",
-      "role": "Architect & Contract Lead",
+      "role": "Architect & Main Coordinator",
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 210916630,
-        "freshPlusOutput": 15426968,
-        "totalPct": 71.1,
-        "freshPct": 63.8,
-        "cacheHitPct": 93.1,
-        "turns": 747
+        "totalTokens": 211901307,
+        "freshPlusOutput": 15643671,
+        "totalPct": 70.9,
+        "freshPct": 63.9,
+        "cacheHitPct": 93,
+        "turns": 753
       }
     },
     {
@@ -52,7 +52,7 @@
         "totalTokens": 3250662,
         "freshPlusOutput": 404187,
         "totalPct": 1.1,
-        "freshPct": 1.7,
+        "freshPct": 1.6,
         "cacheHitPct": 90.2,
         "turns": 30
       }
@@ -78,8 +78,8 @@
       "tokenStats": {
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
-        "totalPct": 1.1,
-        "freshPct": 2.1,
+        "totalPct": 1,
+        "freshPct": 2,
         "cacheHitPct": 86.4,
         "turns": 44
       }
@@ -109,7 +109,7 @@
         "totalTokens": 12188848,
         "freshPlusOutput": 1404358,
         "totalPct": 4.1,
-        "freshPct": 5.8,
+        "freshPct": 5.7,
         "cacheHitPct": 89.4,
         "turns": 61
       }
@@ -164,12 +164,12 @@
       "avatar": "qa",
       "currentTask": "Running 40-prompt, 50-genuine & Cloud Run load tests",
       "tokenStats": {
-        "totalTokens": 4890198,
-        "freshPlusOutput": 556537,
+        "totalTokens": 5156526,
+        "freshPlusOutput": 562081,
         "totalPct": 1.7,
         "freshPct": 2.3,
-        "cacheHitPct": 90.2,
-        "turns": 59
+        "cacheHitPct": 90.6,
+        "turns": 61
       }
     },
     {
@@ -192,12 +192,12 @@
       "avatar": "admin",
       "currentTask": "Building 100% dynamic Admin v2 (5 sections + Today/Week/Month/Overall) & deploying",
       "tokenStats": {
-        "totalTokens": 7802457,
-        "freshPlusOutput": 1093754,
-        "totalPct": 2.6,
+        "totalTokens": 8385768,
+        "freshPlusOutput": 1101816,
+        "totalPct": 2.8,
         "freshPct": 4.5,
-        "cacheHitPct": 87.7,
-        "turns": 58
+        "cacheHitPct": 88.5,
+        "turns": 60
       }
     },
     {
@@ -243,7 +243,7 @@
         "totalTokens": 18699208,
         "freshPlusOutput": 1062952,
         "totalPct": 6.3,
-        "freshPct": 4.4,
+        "freshPct": 4.3,
         "cacheHitPct": 94.8,
         "turns": 151
       }
@@ -272,7 +272,7 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 3.8,
+        "totalPct": 3.7,
         "freshPct": 2.3,
         "cacheHitPct": 95.3,
         "turns": 59
@@ -298,12 +298,12 @@
       "avatar": "ai_voice",
       "currentTask": "Tuning Iro calm vs curious emotion accuracy (>75% target) within static cache budget",
       "tokenStats": {
-        "totalTokens": 6212046,
-        "freshPlusOutput": 555202,
-        "totalPct": 2.1,
-        "freshPct": 2.3,
-        "cacheHitPct": 92.4,
-        "turns": 57
+        "totalTokens": 6788565,
+        "freshPlusOutput": 596671,
+        "totalPct": 2.3,
+        "freshPct": 2.4,
+        "cacheHitPct": 92.5,
+        "turns": 61
       }
     },
     {
@@ -396,7 +396,7 @@
         "totalTokens": 855336,
         "freshPlusOutput": 133644,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 86.7,
         "turns": 12
       }
@@ -423,6 +423,32 @@
         "freshPct": 1.1,
         "cacheHitPct": 89.6,
         "turns": 16
+      }
+    },
+    {
+      "id": "agent-23",
+      "name": "Agent 23 · Status Dashboard & Telemetry",
+      "codename": "OClockBoard",
+      "role": "Status Dashboard & Telemetry Engineer",
+      "avatar": "board",
+      "folder": "docs/status/",
+      "status": "done",
+      "percent": 100,
+      "badge": "LIVE · Dedicated Board Owner",
+      "highlights": [
+        "Took over sole ownership of Peppiro live Status Dashboard (keyars.github.io/peppiro-status/) from OClockArchie",
+        "Owns real-time In Progress vs Idle tracking, Waiting Spotlight UX, Work Timeline & Per-Agent Token Telemetry",
+        "Publishes verified zero-PII snapshots via sync-agent-tokens.mjs & publish.sh"
+      ],
+      "pending": [],
+      "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
+      "tokenStats": {
+        "totalTokens": 247227,
+        "freshPlusOutput": 72900,
+        "totalPct": 0.1,
+        "freshPct": 0.3,
+        "cacheHitPct": 71.7,
+        "turns": 5
       }
     }
   ],
@@ -667,7 +693,7 @@
       "tokenStats": {
         "totalTokens": 740461,
         "freshPlusOutput": 123049,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 88.3,
         "turns": 15
@@ -1048,31 +1074,31 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:33 PM IST",
-    "grandTotalTokens": 295995688,
-    "grandFreshPlusOutput": 24163174,
-    "grandInputTokens": 21882325,
-    "grandCacheReadTokens": 271832514,
-    "grandOutputTokens": 2280849,
+    "asOf": "11:35 PM IST",
+    "grandTotalTokens": 298653750,
+    "grandFreshPlusOutput": 24507852,
+    "grandInputTokens": 22213551,
+    "grandCacheReadTokens": 274145898,
+    "grandOutputTokens": 2294301,
     "overallCacheHitPct": 92.5,
-    "totalTurns": 1479,
-    "totalSessions": 32,
+    "totalTurns": 1498,
+    "totalSessions": 33,
     "byAgent": [
       {
         "id": "agent-1",
         "codename": "OClockArchie",
-        "role": "Architect & Contract Lead",
+        "role": "Architect & Main Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 747,
-        "inputTokens": 14468307,
-        "cacheReadTokens": 195489662,
-        "outputTokens": 958661,
-        "freshPlusOutput": 15426968,
-        "totalTokens": 210916630,
-        "totalPct": 71.1,
-        "freshPct": 63.8,
-        "cacheHitPct": 93.1
+        "turns": 753,
+        "inputTokens": 14679498,
+        "cacheReadTokens": 196257636,
+        "outputTokens": 964173,
+        "freshPlusOutput": 15643671,
+        "totalTokens": 211901307,
+        "totalPct": 70.9,
+        "freshPct": 63.9,
+        "cacheHitPct": 93
       },
       {
         "id": "agent-9",
@@ -1087,7 +1113,7 @@
         "freshPlusOutput": 1062952,
         "totalTokens": 18699208,
         "totalPct": 6.3,
-        "freshPct": 4.4,
+        "freshPct": 4.3,
         "cacheHitPct": 94.8
       },
       {
@@ -1103,7 +1129,7 @@
         "freshPlusOutput": 1404358,
         "totalTokens": 12188848,
         "totalPct": 4.1,
-        "freshPct": 5.8,
+        "freshPct": 5.7,
         "cacheHitPct": 89.4
       },
       {
@@ -1118,7 +1144,7 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 3.8,
+        "totalPct": 3.7,
         "freshPct": 2.3,
         "cacheHitPct": 95.3
       },
@@ -1128,15 +1154,31 @@
         "role": "Web Admin Developer",
         "avatar": "admin",
         "sessions": 2,
-        "turns": 58,
-        "inputTokens": 940443,
-        "cacheReadTokens": 6708703,
-        "outputTokens": 153311,
-        "freshPlusOutput": 1093754,
-        "totalTokens": 7802457,
-        "totalPct": 2.6,
+        "turns": 60,
+        "inputTokens": 947207,
+        "cacheReadTokens": 7283952,
+        "outputTokens": 154609,
+        "freshPlusOutput": 1101816,
+        "totalTokens": 8385768,
+        "totalPct": 2.8,
         "freshPct": 4.5,
-        "cacheHitPct": 87.7
+        "cacheHitPct": 88.5
+      },
+      {
+        "id": "agent-11",
+        "codename": "OClockEcho",
+        "role": "Iro Emotion & Voice AI Trainer",
+        "avatar": "ai_voice",
+        "sessions": 2,
+        "turns": 61,
+        "inputTokens": 502613,
+        "cacheReadTokens": 6191894,
+        "outputTokens": 94058,
+        "freshPlusOutput": 596671,
+        "totalTokens": 6788565,
+        "totalPct": 2.3,
+        "freshPct": 2.4,
+        "cacheHitPct": 92.5
       },
       {
         "id": "agent-5",
@@ -1155,36 +1197,20 @@
         "cacheHitPct": 90.9
       },
       {
-        "id": "agent-11",
-        "codename": "OClockEcho",
-        "role": "Iro Emotion & Voice AI Trainer",
-        "avatar": "ai_voice",
-        "sessions": 2,
-        "turns": 57,
-        "inputTokens": 463191,
-        "cacheReadTokens": 5656844,
-        "outputTokens": 92011,
-        "freshPlusOutput": 555202,
-        "totalTokens": 6212046,
-        "totalPct": 2.1,
-        "freshPct": 2.3,
-        "cacheHitPct": 92.4
-      },
-      {
         "id": "agent-6",
         "codename": "OClockScout",
         "role": "QA, GPX Sim & Store Assets",
         "avatar": "qa",
         "sessions": 2,
-        "turns": 59,
-        "inputTokens": 469749,
-        "cacheReadTokens": 4333661,
-        "outputTokens": 86788,
-        "freshPlusOutput": 556537,
-        "totalTokens": 4890198,
+        "turns": 61,
+        "inputTokens": 474832,
+        "cacheReadTokens": 4594445,
+        "outputTokens": 87249,
+        "freshPlusOutput": 562081,
+        "totalTokens": 5156526,
         "totalPct": 1.7,
         "freshPct": 2.3,
-        "cacheHitPct": 90.2
+        "cacheHitPct": 90.6
       },
       {
         "id": "agent-2",
@@ -1199,7 +1225,7 @@
         "freshPlusOutput": 404187,
         "totalTokens": 3250662,
         "totalPct": 1.1,
-        "freshPct": 1.7,
+        "freshPct": 1.6,
         "cacheHitPct": 90.2
       },
       {
@@ -1230,8 +1256,8 @@
         "outputTokens": 85203,
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
-        "totalPct": 1.1,
-        "freshPct": 2.1,
+        "totalPct": 1,
+        "freshPct": 2,
         "cacheHitPct": 86.4
       },
       {
@@ -1311,7 +1337,7 @@
         "freshPlusOutput": 133644,
         "totalTokens": 855336,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 86.7
       },
       {
@@ -1342,7 +1368,7 @@
         "outputTokens": 41268,
         "freshPlusOutput": 123049,
         "totalTokens": 740461,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.5,
         "cacheHitPct": 88.3
       },
@@ -1361,6 +1387,22 @@
         "totalPct": 0.1,
         "freshPct": 0.6,
         "cacheHitPct": 70.6
+      },
+      {
+        "id": "agent-23",
+        "codename": "OClockBoard",
+        "role": "Status Dashboard & Telemetry Engineer",
+        "avatar": "board",
+        "sessions": 1,
+        "turns": 5,
+        "inputTokens": 68766,
+        "cacheReadTokens": 174327,
+        "outputTokens": 4134,
+        "freshPlusOutput": 72900,
+        "totalTokens": 247227,
+        "totalPct": 0.1,
+        "freshPct": 0.3,
+        "cacheHitPct": 71.7
       },
       {
         "id": "unknown-agent",
