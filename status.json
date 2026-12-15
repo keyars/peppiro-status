@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T19:33:00+05:30",
+  "updatedAt": "2026-12-15T20:11:30+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -66,22 +66,21 @@
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
       "status": "in_progress",
-      "percent": 67,
-      "badge": "9/9 Xcode Tests · Signed Firebase Build Ready",
+      "percent": 80,
+      "badge": "9/9 Xcode Tests · Installed on iPhone",
       "highlights": [
         "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off",
         "Migrated AuthService, AppConfig, String UIDs, Info.plist & Config.xcconfig to Firebase Auth REST + live Cloud Run URL",
         "Added ITSAppUsesNonExemptEncryption=false to Info.plist & fixed <44pt touch targets",
-        "Passed 9/9 Xcode unit tests & compiled signed arm64 Peppiro.app (Debug-iphoneos)"
+        "Passed 9/9 Xcode unit tests, compiled signed Peppiro.app & installed onto test iPhone 15 Pro Max"
       ],
       "pending": [
-        "Unlock test iPhone so devicectl can install latest Firebase build",
         "Archive & upload TestFlight Build 1 (0.1.0)"
       ],
       "codename": "OClockSwift",
       "role": "iOS & CarPlay Engineer",
       "avatar": "ios",
-      "currentTask": "9/9 Xcode tests pass · signed Firebase build ready for iPhone unlock"
+      "currentTask": "Installed Firebase + Cloud Run build on iPhone · ready for TestFlight"
     },
     {
       "id": "agent-5",
@@ -274,20 +273,19 @@
     {
       "id": "ms-iphone",
       "name": "iPhone Physical Device Install",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "Signed Firebase Build Ready · Unlock iPhone",
+      "status": "done",
+      "percent": 100,
+      "badge": "100% Installed on Test iPhone",
       "highlights": [
         "Created & imported Apple Development certificate + test iPhone provisioning profile",
-        "Compiled & validated signed Firebase + live Cloud Run Peppiro.app (Debug-iphoneos)"
+        "Compiled & validated signed Firebase + live Cloud Run Peppiro.app (Debug-iphoneos)",
+        "Installed & verified Firebase Auth + live Cloud Run (asia-south1) Peppiro.app on test iPhone 15 Pro Max"
       ],
-      "pending": [
-        "Unlock test iPhone & run devicectl install for latest Firebase build"
-      ],
+      "pending": [],
       "codename": "iPhone Pilot Device",
       "role": "Physical Hardware Install",
       "avatar": "iphone",
-      "currentTask": "Signed Firebase build compiled · waiting for iPhone unlock to install"
+      "currentTask": "Live Firebase + Cloud Run build installed on iPhone"
     },
     {
       "id": "ms-cloud",
@@ -456,15 +454,15 @@
       "currentTask": "SLO crash digest & store auto-reply ready"
     }
   ],
-  "leadStatus": "🚀 100% Firebase + Cloud Run LIVE (asia-south1) — website, admin console, Firestore & mobile Firebase REST builds verified.",
+  "leadStatus": "🟢 Firebase + Cloud Run LIVE, App Store Privacy Published & Peppiro installed on test iPhone — ready to test Sign in with Apple.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "07:33 PM IST",
-    "elapsedMinutes": 594,
-    "actualWorkingMinutes": 223,
-    "combinedAgentMinutes": 370,
-    "onHoldMinutes": 272,
+    "asOf": "08:11 PM IST",
+    "elapsedMinutes": 632,
+    "actualWorkingMinutes": 250,
+    "combinedAgentMinutes": 400,
+    "onHoldMinutes": 283,
     "notWorkingMinutes": 99,
     "hours": [
       {
@@ -613,11 +611,10 @@
         "hour": 19,
         "label": "07–08 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 33,
-        "holdMin": 0,
+        "workingMin": 50,
+        "holdMin": 10,
         "idleMin": 0,
-        "summary": "Current hour (live) · Completed 100% Firebase + Cloud Run migration (peppiro-prod.web.app, peppiro-admin.web.app & peppiro-api Cloud Run all LIVE HTTP 200; iOS 9/9 + Android 35/35 + Backend 37/37 + Admin 17/17 pass; ASC Privacy Labels done)",
+        "summary": "Completed hour · Deployed 100% Firebase + Cloud Run stack (peppiro-prod.web.app, peppiro-admin.web.app & peppiro-api all LIVE HTTP 200; Backend 37/37 + Admin 17/17 + iOS 9/9 + Android 35/35 pass)",
         "activeAgents": [
           "agent-1",
           "agent-2",
@@ -628,6 +625,21 @@
           "agent-8",
           "agent-11",
           "agent-12",
+          "agent-17"
+        ]
+      },
+      {
+        "hour": 20,
+        "label": "08–09 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 11,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live) · App Store Connect App Privacy published & signed Firebase + Cloud Run Peppiro.app installed onto unlocked test iPhone 15 Pro Max",
+        "activeAgents": [
+          "agent-1",
+          "agent-4",
           "agent-17"
         ]
       }
