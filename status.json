@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T13:41:00+05:30",
+  "updatedAt": "2026-12-15T16:52:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -136,7 +136,7 @@
       "id": "agent-7",
       "name": "Agent 7 · Web Admin Builder",
       "folder": "admin/",
-      "badge": "17/17 Tests · Netlify Logged In",
+      "badge": "17/17 Tests · Firebase Confirmed",
       "highlights": [
         "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture",
         "Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions",
@@ -147,11 +147,10 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Confirm Firebase Hosting target (peppiro-admin.web.app) + live Cloud Run URL.",
       "codename": "OClockNova",
       "role": "Web Admin Builder",
       "avatar": "admin",
-      "currentTask": "Built & tested · switching target to Firebase Hosting"
+      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
     },
     {
       "id": "agent-8",
@@ -242,23 +241,24 @@
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "5/5 Script Tests · gcloud Logged In",
+      "badge": "Project peppiro Created · Waiting Billing",
       "highlights": [
         "Verified gcloud SDK 595.0.0 installed & completed browser login",
         "Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)",
-        "Passed 5/5 verify-scripts.test.mjs tests"
+        "Passed 5/5 verify-scripts.test.mjs tests",
+        "Created standalone GCP project peppiro under dedicated Peppiro GCP profile"
       ],
       "pending": [
-        "Pick active GCP billing account to create peppiro-prod & run 01-bootstrap-gcp.sh",
+        "Link new dedicated Peppiro Billing Account to peppiro & run 01-bootstrap-gcp.sh",
         "Add Supabase backend secret key to .env, deploy Cloud Run & Firebase Hosting"
       ],
-      "waitingForUser": "Pick which active GCP billing account to link to peppiro-prod & paste Supabase backend secret key into .env.",
-      "percent": 60,
+      "waitingForUser": "Create new dedicated 'Peppiro Billing' account at console.cloud.google.com/billing/create so we can link it to peppiro.",
+      "percent": 67,
       "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "GCP scripts ready · waiting for billing pick"
+      "currentTask": "Project peppiro created · awaiting billing account"
     }
   ],
   "milestones": [
@@ -311,28 +311,29 @@
       "id": "ms-cloud",
       "name": "Supabase & Cloud Run Live Deploy",
       "status": "in_progress",
-      "percent": 75,
+      "percent": 80,
       "badge": "Supabase Live · Needs Backend Keys",
       "highlights": [
         "Connected official Supabase MCP to Pro organization",
         "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
-        "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"
+        "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes",
+        "Created standalone GCP project peppiro"
       ],
       "pending": [
         "Add Supabase backend secret key, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
       ],
-      "waitingForUser": "Pick active GCP billing account for peppiro-prod & add Supabase backend secret key to .env to deploy Cloud Run.",
+      "waitingForUser": "Create new dedicated 'Peppiro Billing' account to link to peppiro, then add Supabase backend secret key.",
       "codename": "Cloud & APIs Deploy",
       "role": "Supabase + GCP Cloud Run",
       "avatar": "cloud",
-      "currentTask": "Supabase live · awaiting GCP billing pick"
+      "currentTask": "Project peppiro created · awaiting billing account"
     },
     {
       "id": "ms-admin",
       "name": "Admin Web Minimum",
       "status": "in_progress",
       "percent": 67,
-      "badge": "Built & Audited · Firebase Next",
+      "badge": "Built & Audited · Firebase Confirmed",
       "highlights": [
         "Next.js admin app built & 17/17 Vitest/RTL tests pass",
         "Compiled .next chunk security & zero-PII audit passed (36 files)"
@@ -340,11 +341,10 @@
       "pending": [
         "Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"
       ],
-      "waitingForUser": "Confirm switching hosting to Firebase Hosting (peppiro.web.app & peppiro-admin.web.app).",
       "codename": "Admin Web Console",
       "role": "Firebase Hosting (peppiro-admin.web.app)",
       "avatar": "admin",
-      "currentTask": "Ready for Firebase Hosting setup"
+      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
     },
     {
       "id": "ms-play",
@@ -387,7 +387,7 @@
       "id": "agent-12",
       "name": "Agent 12 · Marketing Website",
       "folder": "marketing/website/",
-      "badge": "9/9 Tests · Netlify Logged In",
+      "badge": "9/9 Tests · Firebase Confirmed",
       "highlights": [
         "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
         "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config",
@@ -398,11 +398,10 @@
       ],
       "percent": 75,
       "status": "in_progress",
-      "waitingForUser": "Confirm Firebase Hosting target (peppiro.web.app) to publish site + privacy/terms.",
       "codename": "OClockAura",
       "role": "Marketing Website Builder",
       "avatar": "website",
-      "currentTask": "Built & tested · switching target to Firebase Hosting"
+      "currentTask": "Firebase Hosting confirmed · queued behind GCP billing"
     },
     {
       "id": "agent-13",
