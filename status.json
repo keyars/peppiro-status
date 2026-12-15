@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T22:01:38+05:30",
+  "updatedAt": "2026-12-15T22:11:25+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -440,17 +440,18 @@
       "folder": "marketing/website/",
       "badge": "LIVE at peppiro-prod.web.app · 9/9 Tests",
       "highlights": [
-        "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
-        "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms (9/9 tests pass)",
-        "Deployed live to Firebase Hosting at https://peppiro-prod.web.app (/, /privacy, /terms all HTTP 200)"
+        "Built responsive Playful Pastel Peppiro marketing landing page + privacy.html + terms.html & deployed live to https://peppiro-prod.web.app",
+        "Queued to implement OClockRank full SEO, AEO, GEO & AI-searchability plan (robots.txt, sitemap.xml, llms.txt, JSON-LD, og-card.png & answer blocks)"
       ],
-      "pending": [],
+      "pending": [
+        "Implement OClockRank SEO, AEO, GEO & AI-searchability upgrades & redeploy peppiro-prod.web.app"
+      ],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockAura",
       "role": "Marketing Website Builder",
       "avatar": "website",
-      "currentTask": "Live at https://peppiro-prod.web.app"
+      "currentTask": "Ready to execute OClockRank SEO, AEO, GEO & AI-search upgrades on marketing/website/"
     },
     {
       "id": "agent-13",
@@ -528,13 +529,29 @@
       "role": "Crash Ops & Review Responder",
       "avatar": "ops",
       "currentTask": "SLO crash digest & store auto-reply ready"
+    },
+    {
+      "id": "agent-22",
+      "name": "Agent 22 · SEO, AEO & GEO Search Analyst",
+      "codename": "OClockRank",
+      "role": "SEO, AEO & GEO Search Strategist",
+      "avatar": "rank",
+      "folder": "docs/seo-aeo-geo-plan.md · marketing/website/",
+      "status": "in_progress",
+      "highlights": [
+        "Auditing Peppiro Marketing App (peppiro-prod.web.app) for Google SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO) & AI Crawler readiness"
+      ],
+      "pending": [
+        "Deliver complete SEO, AEO, GEO & AI-searchability plan (docs/seo-aeo-geo-plan.md) for OClockAura"
+      ],
+      "currentTask": "Auditing marketing/website/ & writing full SEO/AEO/GEO/AI-searchability blueprint"
     }
   ],
   "leadStatus": "🟢 Firebase + Cloud Run LIVE, App Store Privacy Published & Peppiro installed on test iPhone — ready to test Sign in with Apple.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "10:01 PM IST",
+    "asOf": "10:11 PM IST",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -724,8 +741,8 @@
         "hour": 21,
         "label": "09–10 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 58,
+        "isCurrent": false,
+        "workingMin": 60,
         "holdMin": 0,
         "idleMin": 0,
         "summary": "Current hour (live) · OClockCanvas completed spacious 5-section Admin v2 redesign + Today/Week/Month/Overall toggle (verified in Chromium, 0 JS errors)",
@@ -737,6 +754,20 @@
           "agent-19",
           "agent-20",
           "agent-21"
+        ]
+      },
+      {
+        "hour": 22,
+        "label": "10–11 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 11,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live) · OClockRank (Agent 22) analyzing Peppiro Marketing App for SEO, AEO, GEO & AI searchability; OClockAura queued to implement",
+        "activeAgents": [
+          "agent-12",
+          "agent-22"
         ]
       }
     ],
