@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T22:21:29+05:30",
+  "updatedAt": "2026-12-15T22:27:07+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 206430891,
-        "freshPlusOutput": 14684617,
-        "totalPct": 73.9,
-        "freshPct": 67.5,
+        "totalTokens": 207417767,
+        "freshPlusOutput": 14851641,
+        "totalPct": 74,
+        "freshPct": 68,
         "cacheHitPct": 93.3,
-        "turns": 705
+        "turns": 719
       }
     },
     {
@@ -52,7 +52,7 @@
         "totalTokens": 3250662,
         "freshPlusOutput": 404187,
         "totalPct": 1.2,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 90.2,
         "turns": 30
       }
@@ -88,7 +88,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 80,
       "badge": "9/9 Xcode Tests · Installed on iPhone",
       "highlights": [
@@ -109,7 +109,7 @@
         "totalTokens": 12188848,
         "freshPlusOutput": 1404358,
         "totalPct": 4.4,
-        "freshPct": 6.5,
+        "freshPct": 6.4,
         "cacheHitPct": 89.4,
         "turns": 61
       }
@@ -118,7 +118,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 75,
       "badge": "35/35 Gradle Tests · Firebase Auth & Live URL Wired",
       "highlights": [
@@ -137,7 +137,7 @@
         "totalTokens": 6742259,
         "freshPlusOutput": 730471,
         "totalPct": 2.4,
-        "freshPct": 3.4,
+        "freshPct": 3.3,
         "cacheHitPct": 90.9,
         "turns": 44
       }
@@ -146,7 +146,7 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 67,
       "badge": "Local QA & Assets Pass",
       "highlights": [
@@ -185,8 +185,8 @@
       "pending": [
         "Build Admin Platform Manager v1.0 (100% dynamic) from OClockStrat PRD & OClockCanvas Designs"
       ],
-      "percent": 100,
-      "status": "in_progress",
+      "percent": 75,
+      "status": "idle",
       "codename": "OClockNova",
       "role": "Web Admin Developer",
       "avatar": "admin",
@@ -213,7 +213,7 @@
         "QA & security-test Admin Platform Manager v1.0 after OClockNova builds it"
       ],
       "percent": 75,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockAegis",
       "role": "Admin Security & Browser QA",
       "avatar": "security",
@@ -235,7 +235,7 @@
         "Re-run XCUITests against live Cloud Run URL"
       ],
       "percent": 83,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockPixel",
       "role": "iOS QA & Screenshot Specialist",
       "avatar": "ios_qa",
@@ -265,7 +265,7 @@
         "Sign release AAB with production keystore"
       ],
       "percent": 67,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockSpark",
       "role": "Android QA & Bug Hunter",
       "avatar": "android_qa",
@@ -293,7 +293,7 @@
         "Optional: fine-tune strict calm vs curious emotion matching for >75% overall pass rate"
       ],
       "percent": 75,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
@@ -302,7 +302,7 @@
         "totalTokens": 3450062,
         "freshPlusOutput": 249980,
         "totalPct": 1.2,
-        "freshPct": 1.2,
+        "freshPct": 1.1,
         "cacheHitPct": 94.4,
         "turns": 32
       }
@@ -322,7 +322,7 @@
         "Toggle Google Sign-In ON in Firebase Console (1 click)"
       ],
       "percent": 80,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
@@ -362,7 +362,7 @@
       "role": "Release Readiness & Blocker Auditor",
       "avatar": "beacon",
       "folder": "docs/status/",
-      "status": "in_progress",
+      "status": "idle",
       "highlights": [
         "Audited entire Peppiro stack (iOS, CarPlay, Android, Firebase Auth, Cloud Run, App Store, Play Store, RevenueCat & Pilot)",
         "Surfaced every founder-blocked approval on Status Dashboard so zero waiting items are hidden"
@@ -432,7 +432,7 @@
     {
       "id": "ms-asc",
       "name": "App Store Connect Setup",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 60,
       "badge": "Privacy Labels + Paid Apps DONE · 20 Shots LIVE",
       "highlights": [
@@ -560,7 +560,7 @@
       "tokenStats": {
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
-        "totalPct": 1.2,
+        "totalPct": 1.1,
         "freshPct": 2.1,
         "cacheHitPct": 88,
         "turns": 36
@@ -633,7 +633,7 @@
         "Activate weekly post-deployment schedule once Cloud Run is live"
       ],
       "percent": 75,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockRadar",
       "role": "Market & Trend Analyst",
       "avatar": "intel",
@@ -661,7 +661,7 @@
         "Connect live store/admin env vars & activate hourly/daily schedule post-deploy"
       ],
       "percent": 75,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockPulse",
       "role": "Crash Ops & Review Responder",
       "avatar": "ops",
@@ -694,13 +694,13 @@
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
         "totalPct": 0.4,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 87.3,
         "turns": 12
       }
     }
   ],
-  "leadStatus": "🟢 Firebase + Cloud Run LIVE, App Store Privacy Published & Peppiro installed on test iPhone — ready to test Sign in with Apple.",
+  "leadStatus": "🟢 0 Agents Currently Running (All Idle) · Firebase + Cloud Run, Token Optimization & Marketing SEO are LIVE — ready for your next go-ahead.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1050,14 +1050,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "10:23 PM IST",
-    "grandTotalTokens": 279048638,
-    "grandFreshPlusOutput": 21717646,
-    "grandInputTokens": 19665450,
-    "grandCacheReadTokens": 257330992,
-    "grandOutputTokens": 2052196,
+    "asOf": "10:27 PM IST",
+    "grandTotalTokens": 280035514,
+    "grandFreshPlusOutput": 21884670,
+    "grandInputTokens": 19814632,
+    "grandCacheReadTokens": 258150844,
+    "grandOutputTokens": 2070038,
     "overallCacheHitPct": 92.9,
-    "totalTurns": 1322,
+    "totalTurns": 1336,
     "totalSessions": 28,
     "byAgent": [
       {
@@ -1066,14 +1066,14 @@
         "role": "Architect & Contract Lead",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 705,
-        "inputTokens": 13774893,
-        "cacheReadTokens": 191746274,
-        "outputTokens": 909724,
-        "freshPlusOutput": 14684617,
-        "totalTokens": 206430891,
-        "totalPct": 73.9,
-        "freshPct": 67.5,
+        "turns": 719,
+        "inputTokens": 13924075,
+        "cacheReadTokens": 192566126,
+        "outputTokens": 927566,
+        "freshPlusOutput": 14851641,
+        "totalTokens": 207417767,
+        "totalPct": 74,
+        "freshPct": 68,
         "cacheHitPct": 93.3
       },
       {
@@ -1105,7 +1105,7 @@
         "freshPlusOutput": 1404358,
         "totalTokens": 12188848,
         "totalPct": 4.4,
-        "freshPct": 6.5,
+        "freshPct": 6.4,
         "cacheHitPct": 89.4
       },
       {
@@ -1137,7 +1137,7 @@
         "freshPlusOutput": 730471,
         "totalTokens": 6742259,
         "totalPct": 2.4,
-        "freshPct": 3.4,
+        "freshPct": 3.3,
         "cacheHitPct": 90.9
       },
       {
@@ -1153,7 +1153,7 @@
         "freshPlusOutput": 249980,
         "totalTokens": 3450062,
         "totalPct": 1.2,
-        "freshPct": 1.2,
+        "freshPct": 1.1,
         "cacheHitPct": 94.4
       },
       {
@@ -1169,7 +1169,7 @@
         "freshPlusOutput": 404187,
         "totalTokens": 3250662,
         "totalPct": 1.2,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 90.2
       },
       {
@@ -1184,7 +1184,7 @@
         "outputTokens": 92583,
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
-        "totalPct": 1.2,
+        "totalPct": 1.1,
         "freshPct": 2.1,
         "cacheHitPct": 88
       },
@@ -1281,7 +1281,7 @@
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
         "totalPct": 0.4,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 87.3
       },
       {
