@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:38:30+05:30",
+  "updatedAt": "2026-12-15T23:39:45+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 212945774,
-        "freshPlusOutput": 15681623,
-        "totalPct": 69.9,
-        "freshPct": 63.1,
+        "totalTokens": 213737960,
+        "freshPlusOutput": 15730587,
+        "totalPct": 69.7,
+        "freshPct": 63.3,
         "cacheHitPct": 93.1,
-        "turns": 759
+        "turns": 763
       }
     },
     {
@@ -109,7 +109,7 @@
         "totalTokens": 12188848,
         "freshPlusOutput": 1404358,
         "totalPct": 4,
-        "freshPct": 5.7,
+        "freshPct": 5.6,
         "cacheHitPct": 89.4,
         "turns": 61
       }
@@ -165,7 +165,7 @@
         "totalTokens": 5724960,
         "freshPlusOutput": 584471,
         "totalPct": 1.9,
-        "freshPct": 2.4,
+        "freshPct": 2.3,
         "cacheHitPct": 91.3,
         "turns": 65
       }
@@ -192,7 +192,7 @@
         "totalTokens": 11084890,
         "freshPlusOutput": 1131904,
         "totalPct": 3.6,
-        "freshPct": 4.6,
+        "freshPct": 4.5,
         "cacheHitPct": 91.1,
         "turns": 69
       }
@@ -216,12 +216,12 @@
       "avatar": "security",
       "currentTask": "Running Vitest, security headers & live Chromium QA across all 5 Admin v2 sections",
       "tokenStats": {
-        "totalTokens": 36358,
-        "freshPlusOutput": 20138,
-        "totalPct": 0,
-        "freshPct": 0.1,
-        "cacheHitPct": 45.5,
-        "turns": 2
+        "totalTokens": 289121,
+        "freshPlusOutput": 109182,
+        "totalPct": 0.1,
+        "freshPct": 0.4,
+        "cacheHitPct": 62.9,
+        "turns": 8
       }
     },
     {
@@ -305,7 +305,7 @@
         "totalTokens": 7393402,
         "freshPlusOutput": 611033,
         "totalPct": 2.4,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 93,
         "turns": 65
       }
@@ -325,19 +325,19 @@
         "Toggle Google Sign-In ON in Firebase Console (1 click)"
       ],
       "percent": 80,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "All Firebase + Cloud Run services LIVE · 1-click Google Sign-In toggle remaining",
+      "currentTask": "Opening Firebase Console peppiro-prod to enable & save Google Sign-In",
       "waitingForUser": "Enable & save Google Sign-In in Firebase Console (peppiro-prod → Authentication → Sign-in method → Google).",
       "tokenStats": {
-        "totalTokens": 411711,
-        "freshPlusOutput": 138553,
+        "totalTokens": 423817,
+        "freshPlusOutput": 150659,
         "totalPct": 0.1,
         "freshPct": 0.6,
-        "cacheHitPct": 70.6,
-        "turns": 18
+        "cacheHitPct": 68.4,
+        "turns": 19
       }
     },
     {
@@ -447,12 +447,12 @@
       "pending": [],
       "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
       "tokenStats": {
-        "totalTokens": 1770086,
-        "freshPlusOutput": 214967,
-        "totalPct": 0.6,
+        "totalTokens": 2437165,
+        "freshPlusOutput": 235727,
+        "totalPct": 0.8,
         "freshPct": 0.9,
-        "cacheHitPct": 88.5,
-        "turns": 24
+        "cacheHitPct": 90.9,
+        "turns": 31
       }
     }
   ],
@@ -588,7 +588,7 @@
       "tokenStats": {
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
-        "totalPct": 1.1,
+        "totalPct": 1,
         "freshPct": 1.9,
         "cacheHitPct": 88,
         "turns": 36
@@ -642,7 +642,7 @@
         "totalTokens": 785679,
         "freshPlusOutput": 186121,
         "totalPct": 0.3,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 79.7,
         "turns": 15
       }
@@ -728,7 +728,7 @@
       }
     }
   ],
-  "leadStatus": "🟢 Keyar is back · 1 Agent Running",
+  "leadStatus": "🟢 Keyar is back · 2 Agents Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1078,15 +1078,15 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:38 PM IST",
-    "grandTotalTokens": 305129827,
-    "grandFreshPlusOutput": 24774849,
-    "grandInputTokens": 22443305,
-    "grandCacheReadTokens": 280354978,
-    "grandOutputTokens": 2331544,
+    "asOf": "11:39 PM IST",
+    "grandTotalTokens": 306853961,
+    "grandFreshPlusOutput": 24945723,
+    "grandInputTokens": 22605245,
+    "grandCacheReadTokens": 281908238,
+    "grandOutputTokens": 2340478,
     "overallCacheHitPct": 92.6,
-    "totalTurns": 1542,
-    "totalSessions": 34,
+    "totalTurns": 1560,
+    "totalSessions": 35,
     "byAgent": [
       {
         "id": "agent-1",
@@ -1094,14 +1094,14 @@
         "role": "Architect & Main Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 759,
-        "inputTokens": 14709876,
-        "cacheReadTokens": 197264151,
-        "outputTokens": 971747,
-        "freshPlusOutput": 15681623,
-        "totalTokens": 212945774,
-        "totalPct": 69.9,
-        "freshPct": 63.1,
+        "turns": 763,
+        "inputTokens": 14755166,
+        "cacheReadTokens": 198007373,
+        "outputTokens": 975421,
+        "freshPlusOutput": 15730587,
+        "totalTokens": 213737960,
+        "totalPct": 69.7,
+        "freshPct": 63.3,
         "cacheHitPct": 93.1
       },
       {
@@ -1133,7 +1133,7 @@
         "freshPlusOutput": 1404358,
         "totalTokens": 12188848,
         "totalPct": 4,
-        "freshPct": 5.7,
+        "freshPct": 5.6,
         "cacheHitPct": 89.4
       },
       {
@@ -1165,7 +1165,7 @@
         "freshPlusOutput": 1131904,
         "totalTokens": 11084890,
         "totalPct": 3.6,
-        "freshPct": 4.6,
+        "freshPct": 4.5,
         "cacheHitPct": 91.1
       },
       {
@@ -1181,7 +1181,7 @@
         "freshPlusOutput": 611033,
         "totalTokens": 7393402,
         "totalPct": 2.4,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 93
       },
       {
@@ -1213,7 +1213,7 @@
         "freshPlusOutput": 584471,
         "totalTokens": 5724960,
         "totalPct": 1.9,
-        "freshPct": 2.4,
+        "freshPct": 2.3,
         "cacheHitPct": 91.3
       },
       {
@@ -1244,7 +1244,7 @@
         "outputTokens": 92583,
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
-        "totalPct": 1.1,
+        "totalPct": 1,
         "freshPct": 1.9,
         "cacheHitPct": 88
       },
@@ -1270,15 +1270,15 @@
         "role": "Status Dashboard & Telemetry Engineer",
         "avatar": "board",
         "sessions": 1,
-        "turns": 24,
-        "inputTokens": 201382,
-        "cacheReadTokens": 1555119,
-        "outputTokens": 13585,
-        "freshPlusOutput": 214967,
-        "totalTokens": 1770086,
-        "totalPct": 0.6,
+        "turns": 31,
+        "inputTokens": 219375,
+        "cacheReadTokens": 2201438,
+        "outputTokens": 16352,
+        "freshPlusOutput": 235727,
+        "totalTokens": 2437165,
+        "totalPct": 0.8,
         "freshPct": 0.9,
-        "cacheHitPct": 88.5
+        "cacheHitPct": 90.9
       },
       {
         "id": "agent-21",
@@ -1373,7 +1373,7 @@
         "freshPlusOutput": 186121,
         "totalTokens": 785679,
         "totalPct": 0.3,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 79.7
       },
       {
@@ -1397,16 +1397,32 @@
         "codename": "OClockStratos",
         "role": "Google Cloud & Firebase DevOps",
         "avatar": "cloud",
-        "sessions": 3,
-        "turns": 18,
-        "inputTokens": 113919,
+        "sessions": 4,
+        "turns": 19,
+        "inputTokens": 125944,
         "cacheReadTokens": 273158,
-        "outputTokens": 24634,
-        "freshPlusOutput": 138553,
-        "totalTokens": 411711,
+        "outputTokens": 24715,
+        "freshPlusOutput": 150659,
+        "totalTokens": 423817,
         "totalPct": 0.1,
         "freshPct": 0.6,
-        "cacheHitPct": 70.6
+        "cacheHitPct": 68.4
+      },
+      {
+        "id": "agent-8",
+        "codename": "OClockAegis",
+        "role": "Admin Security & Browser QA",
+        "avatar": "security",
+        "sessions": 1,
+        "turns": 8,
+        "inputTokens": 106089,
+        "cacheReadTokens": 179939,
+        "outputTokens": 3093,
+        "freshPlusOutput": 109182,
+        "totalTokens": 289121,
+        "totalPct": 0.1,
+        "freshPct": 0.4,
+        "cacheHitPct": 62.9
       },
       {
         "id": "unknown-agent",
@@ -1423,22 +1439,6 @@
         "totalPct": 0,
         "freshPct": 0.2,
         "cacheHitPct": 28.8
-      },
-      {
-        "id": "agent-8",
-        "codename": "OClockAegis",
-        "role": "Admin Security & Browser QA",
-        "avatar": "security",
-        "sessions": 1,
-        "turns": 2,
-        "inputTokens": 19457,
-        "cacheReadTokens": 16220,
-        "outputTokens": 681,
-        "freshPlusOutput": 20138,
-        "totalTokens": 36358,
-        "totalPct": 0,
-        "freshPct": 0.1,
-        "cacheHitPct": 45.5
       }
     ]
   }
