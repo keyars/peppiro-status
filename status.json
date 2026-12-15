@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T22:27:07+05:30",
+  "updatedAt": "2026-12-15T22:31:52+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 207417767,
-        "freshPlusOutput": 14851641,
-        "totalPct": 74,
-        "freshPct": 68,
-        "cacheHitPct": 93.3,
-        "turns": 719
+        "totalTokens": 208694715,
+        "freshPlusOutput": 15180548,
+        "totalPct": 74.1,
+        "freshPct": 67.8,
+        "cacheHitPct": 93.1,
+        "turns": 731
       }
     },
     {
@@ -79,7 +79,7 @@
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
         "totalPct": 1.1,
-        "freshPct": 2.3,
+        "freshPct": 2.2,
         "cacheHitPct": 86.4,
         "turns": 44
       }
@@ -108,8 +108,8 @@
       "tokenStats": {
         "totalTokens": 12188848,
         "freshPlusOutput": 1404358,
-        "totalPct": 4.4,
-        "freshPct": 6.4,
+        "totalPct": 4.3,
+        "freshPct": 6.3,
         "cacheHitPct": 89.4,
         "turns": 61
       }
@@ -146,7 +146,7 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 67,
       "badge": "Local QA & Assets Pass",
       "highlights": [
@@ -162,14 +162,14 @@
       "codename": "OClockScout",
       "role": "QA, GPX Sim & Store Assets",
       "avatar": "qa",
-      "currentTask": "Waiting for live backend to run 40-prompt & k6",
+      "currentTask": "Running 40-prompt, 50-genuine & Cloud Run load tests",
       "tokenStats": {
-        "totalTokens": 1891841,
-        "freshPlusOutput": 249247,
+        "totalTokens": 1957925,
+        "freshPlusOutput": 279515,
         "totalPct": 0.7,
-        "freshPct": 1.1,
-        "cacheHitPct": 89.6,
-        "turns": 24
+        "freshPct": 1.2,
+        "cacheHitPct": 88.4,
+        "turns": 27
       }
     },
     {
@@ -186,18 +186,18 @@
         "Build Admin Platform Manager v1.0 (100% dynamic) from OClockStrat PRD & OClockCanvas Designs"
       ],
       "percent": 75,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockNova",
       "role": "Web Admin Developer",
       "avatar": "admin",
-      "currentTask": "Ready to build 100% dynamic 5-section Admin v2 with Today/Week/Month/Overall toggle",
+      "currentTask": "Building 100% dynamic Admin v2 (5 sections + Today/Week/Month/Overall) & deploying",
       "tokenStats": {
-        "totalTokens": 2512106,
-        "freshPlusOutput": 187107,
+        "totalTokens": 2628388,
+        "freshPlusOutput": 247452,
         "totalPct": 0.9,
-        "freshPct": 0.9,
-        "cacheHitPct": 94.3,
-        "turns": 30
+        "freshPct": 1.1,
+        "cacheHitPct": 92.3,
+        "turns": 33
       }
     },
     {
@@ -235,18 +235,18 @@
         "Re-run XCUITests against live Cloud Run URL"
       ],
       "percent": 83,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockPixel",
       "role": "iOS QA & Screenshot Specialist",
       "avatar": "ios_qa",
-      "currentTask": "iPhone, iPad, Duo & Header assets ready",
+      "currentTask": "Running iOS XCUITests & PeppiroTests on iPhone 16 Pro Simulator vs live Cloud Run",
       "tokenStats": {
-        "totalTokens": 17288589,
-        "freshPlusOutput": 878934,
+        "totalTokens": 17381355,
+        "freshPlusOutput": 909965,
         "totalPct": 6.2,
-        "freshPct": 4,
-        "cacheHitPct": 95.3,
-        "turns": 124
+        "freshPct": 4.1,
+        "cacheHitPct": 95.2,
+        "turns": 128
       }
     },
     {
@@ -273,8 +273,8 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 4,
-        "freshPct": 2.6,
+        "totalPct": 3.9,
+        "freshPct": 2.5,
         "cacheHitPct": 95.3,
         "turns": 59
       }
@@ -293,18 +293,18 @@
         "Optional: fine-tune strict calm vs curious emotion matching for >75% overall pass rate"
       ],
       "percent": 75,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockEcho",
       "role": "Iro Emotion & Voice AI Trainer",
       "avatar": "ai_voice",
-      "currentTask": "0 JSON errors · 80/80 safe & under 25 words on Gemini 3.5",
+      "currentTask": "Tuning Iro calm vs curious emotion accuracy (>75% target) within static cache budget",
       "tokenStats": {
-        "totalTokens": 3450062,
-        "freshPlusOutput": 249980,
-        "totalPct": 1.2,
-        "freshPct": 1.1,
-        "cacheHitPct": 94.4,
-        "turns": 32
+        "totalTokens": 3579178,
+        "freshPlusOutput": 320673,
+        "totalPct": 1.3,
+        "freshPct": 1.4,
+        "cacheHitPct": 92.6,
+        "turns": 35
       }
     },
     {
@@ -614,7 +614,7 @@
         "totalTokens": 785679,
         "freshPlusOutput": 186121,
         "totalPct": 0.3,
-        "freshPct": 0.9,
+        "freshPct": 0.8,
         "cacheHitPct": 79.7,
         "turns": 15
       }
@@ -670,7 +670,7 @@
         "totalTokens": 740461,
         "freshPlusOutput": 123049,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 88.3,
         "turns": 15
       }
@@ -700,7 +700,7 @@
       }
     }
   ],
-  "leadStatus": "🟢 0 Agents Currently Running (All Idle) · Firebase + Cloud Run, Token Optimization & Marketing SEO are LIVE — ready for your next go-ahead.",
+  "leadStatus": "🚗 Keyar is driving home · 4 Agents Actively Running (OClockNova, OClockScout, OClockPixel, OClockEcho) · OClockAegis queued for Admin QA.",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1050,15 +1050,15 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "10:27 PM IST",
-    "grandTotalTokens": 280035514,
-    "grandFreshPlusOutput": 21884670,
-    "grandInputTokens": 19814632,
-    "grandCacheReadTokens": 258150844,
-    "grandOutputTokens": 2070038,
-    "overallCacheHitPct": 92.9,
-    "totalTurns": 1336,
-    "totalSessions": 28,
+    "asOf": "10:31 PM IST",
+    "grandTotalTokens": 281716710,
+    "grandFreshPlusOutput": 22405914,
+    "grandInputTokens": 20314970,
+    "grandCacheReadTokens": 259310796,
+    "grandOutputTokens": 2090944,
+    "overallCacheHitPct": 92.7,
+    "totalTurns": 1361,
+    "totalSessions": 32,
     "byAgent": [
       {
         "id": "agent-1",
@@ -1066,31 +1066,31 @@
         "role": "Architect & Contract Lead",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 719,
-        "inputTokens": 13924075,
-        "cacheReadTokens": 192566126,
-        "outputTokens": 927566,
-        "freshPlusOutput": 14851641,
-        "totalTokens": 207417767,
-        "totalPct": 74,
-        "freshPct": 68,
-        "cacheHitPct": 93.3
+        "turns": 731,
+        "inputTokens": 14235615,
+        "cacheReadTokens": 193514167,
+        "outputTokens": 944933,
+        "freshPlusOutput": 15180548,
+        "totalTokens": 208694715,
+        "totalPct": 74.1,
+        "freshPct": 67.8,
+        "cacheHitPct": 93.1
       },
       {
         "id": "agent-9",
         "codename": "OClockPixel",
         "role": "iOS QA & Screenshot Specialist",
         "avatar": "ios_qa",
-        "sessions": 2,
-        "turns": 124,
-        "inputTokens": 805241,
-        "cacheReadTokens": 16409655,
-        "outputTokens": 73693,
-        "freshPlusOutput": 878934,
-        "totalTokens": 17288589,
+        "sessions": 3,
+        "turns": 128,
+        "inputTokens": 835349,
+        "cacheReadTokens": 16471390,
+        "outputTokens": 74616,
+        "freshPlusOutput": 909965,
+        "totalTokens": 17381355,
         "totalPct": 6.2,
-        "freshPct": 4,
-        "cacheHitPct": 95.3
+        "freshPct": 4.1,
+        "cacheHitPct": 95.2
       },
       {
         "id": "agent-4",
@@ -1104,8 +1104,8 @@
         "outputTokens": 121892,
         "freshPlusOutput": 1404358,
         "totalTokens": 12188848,
-        "totalPct": 4.4,
-        "freshPct": 6.4,
+        "totalPct": 4.3,
+        "freshPct": 6.3,
         "cacheHitPct": 89.4
       },
       {
@@ -1120,8 +1120,8 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 4,
-        "freshPct": 2.6,
+        "totalPct": 3.9,
+        "freshPct": 2.5,
         "cacheHitPct": 95.3
       },
       {
@@ -1145,16 +1145,16 @@
         "codename": "OClockEcho",
         "role": "Iro Emotion & Voice AI Trainer",
         "avatar": "ai_voice",
-        "sessions": 1,
-        "turns": 32,
-        "inputTokens": 190612,
-        "cacheReadTokens": 3200082,
-        "outputTokens": 59368,
-        "freshPlusOutput": 249980,
-        "totalTokens": 3450062,
-        "totalPct": 1.2,
-        "freshPct": 1.1,
-        "cacheHitPct": 94.4
+        "sessions": 2,
+        "turns": 35,
+        "inputTokens": 260508,
+        "cacheReadTokens": 3258505,
+        "outputTokens": 60165,
+        "freshPlusOutput": 320673,
+        "totalTokens": 3579178,
+        "totalPct": 1.3,
+        "freshPct": 1.4,
+        "cacheHitPct": 92.6
       },
       {
         "id": "agent-2",
@@ -1201,7 +1201,7 @@
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
         "totalPct": 1.1,
-        "freshPct": 2.3,
+        "freshPct": 2.2,
         "cacheHitPct": 86.4
       },
       {
@@ -1209,32 +1209,32 @@
         "codename": "OClockNova",
         "role": "Web Admin Developer",
         "avatar": "admin",
-        "sessions": 1,
-        "turns": 30,
-        "inputTokens": 140549,
-        "cacheReadTokens": 2324999,
-        "outputTokens": 46558,
-        "freshPlusOutput": 187107,
-        "totalTokens": 2512106,
+        "sessions": 2,
+        "turns": 33,
+        "inputTokens": 199756,
+        "cacheReadTokens": 2380936,
+        "outputTokens": 47696,
+        "freshPlusOutput": 247452,
+        "totalTokens": 2628388,
         "totalPct": 0.9,
-        "freshPct": 0.9,
-        "cacheHitPct": 94.3
+        "freshPct": 1.1,
+        "cacheHitPct": 92.3
       },
       {
         "id": "agent-6",
         "codename": "OClockScout",
         "role": "QA, GPX Sim & Store Assets",
         "avatar": "qa",
-        "sessions": 1,
-        "turns": 24,
-        "inputTokens": 189747,
-        "cacheReadTokens": 1642594,
-        "outputTokens": 59500,
-        "freshPlusOutput": 249247,
-        "totalTokens": 1891841,
+        "sessions": 2,
+        "turns": 27,
+        "inputTokens": 219334,
+        "cacheReadTokens": 1678410,
+        "outputTokens": 60181,
+        "freshPlusOutput": 279515,
+        "totalTokens": 1957925,
         "totalPct": 0.7,
-        "freshPct": 1.1,
-        "cacheHitPct": 89.6
+        "freshPct": 1.2,
+        "cacheHitPct": 88.4
       },
       {
         "id": "agent-21",
@@ -1329,7 +1329,7 @@
         "freshPlusOutput": 186121,
         "totalTokens": 785679,
         "totalPct": 0.3,
-        "freshPct": 0.9,
+        "freshPct": 0.8,
         "cacheHitPct": 79.7
       },
       {
@@ -1345,7 +1345,7 @@
         "freshPlusOutput": 123049,
         "totalTokens": 740461,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 88.3
       },
       {
