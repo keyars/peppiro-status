@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T17:21:00+05:30",
+  "updatedAt": "2026-12-15T18:00:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -180,22 +180,23 @@
       "id": "agent-9",
       "name": "Agent 9 · iOS Deep QA & Shots",
       "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
-      "badge": "16/16 Tests · 5 App Store Shots",
+      "badge": "16/16 Tests · 21 Store Assets Ready",
       "highlights": [
         "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
         "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
         "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
-        "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"
+        "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md",
+        "Generated & verified iPad 13-inch (2064x2752), iPhone Duo Outer/Inner & 5244x2950 Header/Search banner"
       ],
       "pending": [
         "Re-run XCUITests against live Cloud Run URL"
       ],
-      "percent": 80,
+      "percent": 83,
       "status": "in_progress",
       "codename": "OClockPixel",
       "role": "iOS QA & Screenshot Specialist",
       "avatar": "ios_qa",
-      "currentTask": "16/16 tests pass · 5 App Store shots ready"
+      "currentTask": "iPhone, iPad, Duo & Header assets ready"
     },
     {
       "id": "agent-10",
@@ -270,15 +271,17 @@
       "id": "ms-asc",
       "name": "App Store Connect Setup",
       "status": "in_progress",
-      "percent": 60,
-      "badge": "5 Shots COMPLETE · Needs Labels & Build",
+      "percent": 67,
+      "badge": "20 Shots + Header LIVE · Needs Labels",
       "highlights": [
         "Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities",
         "Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes",
         "Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR",
         "Created TestFlight internal testing group (Peppiro Pilot Internal)",
         "Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots",
-        "Uploaded all 5 verified 1320x2868 6.9-inch screenshots to App Store Connect (COMPLETE)"
+        "Uploaded all 5 verified 1320x2868 6.9-inch screenshots to App Store Connect (COMPLETE)",
+        "Uploaded all 5 iPad 13-inch + 10 iPhone Duo (Outer & Inner) screenshots (COMPLETE)",
+        "Uploaded & activated 5244x2950 Product Page Header & Search Results banner (ACTIVE)"
       ],
       "pending": [
         "Complete App Privacy Nutrition Labels (7 data types in web UI)",
@@ -290,7 +293,7 @@
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "5 App Store shots COMPLETE · needs Privacy labels"
+      "currentTask": "iPhone/iPad/Duo shots & Header ACTIVE · needs Privacy labels"
     },
     {
       "id": "ms-iphone",
@@ -490,11 +493,11 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:21 PM IST",
-    "elapsedMinutes": 462,
-    "actualWorkingMinutes": 155,
-    "combinedAgentMinutes": 275,
-    "onHoldMinutes": 244,
+    "asOf": "06:00 PM IST",
+    "elapsedMinutes": 501,
+    "actualWorkingMinutes": 167,
+    "combinedAgentMinutes": 293,
+    "onHoldMinutes": 274,
     "notWorkingMinutes": 99,
     "hours": [
       {
@@ -612,15 +615,16 @@
         "label": "05–06 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 18,
-        "holdMin": 0,
+        "workingMin": 30,
+        "holdMin": 30,
         "idleMin": 0,
-        "summary": "Current hour (live) · Hourly timeline added, 5 App Store shots uploaded COMPLETE, Routes/iOS/Android QA fixed & 35/35 + 34/34 + 9/9 tests pass; caught AI Studio 402",
+        "summary": "Live hour · Added Hourly Timeline, fixed Routes/iOS/Android QA, uploaded 20 iPhone/iPad/Duo screenshots (COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
         "activeAgents": [
           "agent-1",
           "agent-2",
           "agent-4",
           "agent-5",
+          "agent-9",
           "agent-11"
         ]
       }
@@ -628,72 +632,72 @@
     "agentHours": [
       {
         "id": "agent-1",
-        "window": "09:39–17:21",
-        "workingMin": 127,
+        "window": "09:39–18:00",
+        "workingMin": 133,
         "holdMin": 0,
-        "idleMin": 335
+        "idleMin": 368
       },
       {
         "id": "agent-4",
         "window": "10:06–11:35 & 17:17–17:20",
         "workingMin": 22,
-        "holdMin": 413,
+        "holdMin": 452,
         "idleMin": 27
       },
       {
         "id": "agent-9",
-        "window": "11:10–11:41",
-        "workingMin": 19,
-        "holdMin": 352,
+        "window": "11:10–11:41 & 17:25–17:55",
+        "workingMin": 31,
+        "holdMin": 379,
         "idleMin": 91
       },
       {
         "id": "agent-10",
         "window": "11:10–11:38",
         "workingMin": 19,
-        "holdMin": 352,
+        "holdMin": 391,
         "idleMin": 91
       },
       {
         "id": "agent-7",
         "window": "11:10–11:24",
         "workingMin": 14,
-        "holdMin": 357,
+        "holdMin": 396,
         "idleMin": 91
       },
       {
         "id": "agent-5",
         "window": "10:06–10:29 & 17:17–17:20",
         "workingMin": 16,
-        "holdMin": 419,
+        "holdMin": 458,
         "idleMin": 27
       },
       {
         "id": "agent-11",
         "window": "11:10–11:19 & 17:17–17:20",
         "workingMin": 11,
-        "holdMin": 360,
+        "holdMin": 399,
         "idleMin": 91
       },
       {
         "id": "agent-2",
         "window": "10:06–10:14 & 17:17–17:20",
         "workingMin": 10,
-        "holdMin": 425,
+        "holdMin": 464,
         "idleMin": 27
       },
       {
         "id": "agent-6",
         "window": "10:06–10:12",
         "workingMin": 6,
-        "holdMin": 429,
+        "holdMin": 468,
         "idleMin": 27
       },
       {
         "id": "agent-17",
         "window": "11:34–11:36 & 16:54–16:56",
         "workingMin": 5,
-        "holdMin": 342,
+        "holdMin": 381,
         "idleMin": 115
       },
       {
@@ -701,20 +705,20 @@
         "window": "10:06–10:10",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 458
+        "idleMin": 497
       },
       {
         "id": "agent-8",
         "window": "11:10–11:14",
         "workingMin": 4,
-        "holdMin": 367,
+        "holdMin": 406,
         "idleMin": 91
       },
       {
         "id": "agent-12",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 359,
+        "holdMin": 398,
         "idleMin": 99
       },
       {
@@ -722,13 +726,13 @@
         "window": "11:18–11:23",
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 458
+        "idleMin": 497
       },
       {
         "id": "agent-15",
         "window": "11:18–11:22",
         "workingMin": 4,
-        "holdMin": 359,
+        "holdMin": 398,
         "idleMin": 99
       },
       {
@@ -736,13 +740,13 @@
         "window": "11:18–11:21",
         "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 459
+        "idleMin": 498
       },
       {
         "id": "agent-16",
         "window": "11:18–11:22",
         "workingMin": 3,
-        "holdMin": 360,
+        "holdMin": 399,
         "idleMin": 99
       }
     ]
