@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T01:01:41+05:30",
+  "updatedAt": "2026-12-16T01:06:46+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 261274270,
-        "freshPlusOutput": 18132131,
-        "totalPct": 63.8,
-        "freshPct": 59.6,
+        "totalTokens": 261522380,
+        "freshPlusOutput": 18141709,
+        "totalPct": 63.6,
+        "freshPct": 59.3,
         "cacheHitPct": 93.5,
-        "turns": 926
+        "turns": 928
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -81,7 +81,7 @@
       "tokenStats": {
         "totalTokens": 5967784,
         "freshPlusOutput": 671207,
-        "totalPct": 1.5,
+        "totalPct": 1.4,
         "freshPct": 2.2,
         "cacheHitPct": 90.6,
         "turns": 62
@@ -134,7 +134,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 80,
       "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
@@ -161,16 +161,16 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Fixing 5 CarPlay & Hands-Free QA findings caught by OClockPixel (22/22 unit + 7/7 UI tests) before TestFlight archive",
+      "currentTask": "Final independent verification of OClockSwift's 5 iOS & CarPlay QA fixes (29/29 tests + CarPlay build) before TestFlight archive",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
-        "totalTokens": 22407598,
-        "freshPlusOutput": 1852667,
-        "totalPct": 5.5,
-        "freshPct": 6,
-        "cacheHitPct": 92.6,
-        "turns": 159
+        "totalTokens": 24945434,
+        "freshPlusOutput": 1919881,
+        "totalPct": 6.1,
+        "freshPct": 6.3,
+        "cacheHitPct": 93.1,
+        "turns": 171
       },
       "trustScore": 86,
       "trustEvidence": "Verified 16/16 Xcode tests + physical iPhone install + TestFlight Build 1 (0.1.0) archived & uploaded to ASC (EXPORT SUCCEEDED). Honest gap: CarPlay entitlement & 45-min car pilot pending."
@@ -210,7 +210,7 @@
       "tokenStats": {
         "totalTokens": 14966199,
         "freshPlusOutput": 1095985,
-        "totalPct": 3.7,
+        "totalPct": 3.6,
         "freshPct": 3.6,
         "cacheHitPct": 93.9,
         "turns": 94
@@ -382,11 +382,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Fixing 5 CarPlay & Hands-Free QA findings caught by OClockPixel (22/22 unit + 7/7 UI tests) before TestFlight archive",
+      "currentTask": "Final independent verification of OClockSwift's 5 iOS & CarPlay QA fixes (29/29 tests + CarPlay build) before TestFlight archive",
       "tokenStats": {
         "totalTokens": 24162045,
         "freshPlusOutput": 1481537,
@@ -434,7 +434,7 @@
       "tokenStats": {
         "totalTokens": 17911806,
         "freshPlusOutput": 872086,
-        "totalPct": 4.4,
+        "totalPct": 4.3,
         "freshPct": 2.8,
         "cacheHitPct": 95.7,
         "turns": 107
@@ -695,7 +695,7 @@
       "tokenStats": {
         "totalTokens": 19963517,
         "freshPlusOutput": 1179151,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 3.8,
         "cacheHitPct": 94.6,
         "turns": 119
@@ -1145,11 +1145,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockSwift)",
+  "leadStatus": "🟢 1 Agent Running (OClockPixel)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "01:01 AM IST (Dec 16)",
+    "asOf": "01:06 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1453,7 +1453,8 @@
         "idleMin": 0,
         "summary": "Current hour (live · Dec 16) · Running: OClockSwift",
         "activeAgents": [
-          "agent-4"
+          "agent-4",
+          "agent-9"
         ]
       }
     ],
@@ -1582,14 +1583,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "01:01 AM IST",
-    "grandTotalTokens": 409100761,
-    "grandFreshPlusOutput": 30628760,
-    "grandInputTokens": 27649418,
-    "grandCacheReadTokens": 378472001,
-    "grandOutputTokens": 2979342,
+    "asOf": "01:06 AM IST",
+    "grandTotalTokens": 411886707,
+    "grandFreshPlusOutput": 30705552,
+    "grandInputTokens": 27710527,
+    "grandCacheReadTokens": 381181155,
+    "grandOutputTokens": 2995025,
     "overallCacheHitPct": 93.2,
-    "totalTurns": 2150,
+    "totalTurns": 2164,
     "totalSessions": 44,
     "byAgent": [
       {
@@ -1598,15 +1599,31 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 926,
-        "inputTokens": 16977161,
-        "cacheReadTokens": 243142139,
-        "outputTokens": 1154970,
-        "freshPlusOutput": 18132131,
-        "totalTokens": 261274270,
-        "totalPct": 63.8,
-        "freshPct": 59.6,
+        "turns": 928,
+        "inputTokens": 16985220,
+        "cacheReadTokens": 243380671,
+        "outputTokens": 1156489,
+        "freshPlusOutput": 18141709,
+        "totalTokens": 261522380,
+        "totalPct": 63.6,
+        "freshPct": 59.3,
         "cacheHitPct": 93.5
+      },
+      {
+        "id": "agent-4",
+        "codename": "OClockSwift",
+        "role": "Principal iOS & CarPlay Staff Engineer",
+        "avatar": "ios",
+        "sessions": 3,
+        "turns": 171,
+        "inputTokens": 1706582,
+        "cacheReadTokens": 23025553,
+        "outputTokens": 213299,
+        "freshPlusOutput": 1919881,
+        "totalTokens": 24945434,
+        "totalPct": 6.1,
+        "freshPct": 6.3,
+        "cacheHitPct": 93.1
       },
       {
         "id": "agent-9",
@@ -1625,22 +1642,6 @@
         "cacheHitPct": 94.4
       },
       {
-        "id": "agent-4",
-        "codename": "OClockSwift",
-        "role": "Principal iOS & CarPlay Staff Engineer",
-        "avatar": "ios",
-        "sessions": 3,
-        "turns": 159,
-        "inputTokens": 1653532,
-        "cacheReadTokens": 20554931,
-        "outputTokens": 199135,
-        "freshPlusOutput": 1852667,
-        "totalTokens": 22407598,
-        "totalPct": 5.5,
-        "freshPct": 6,
-        "cacheHitPct": 92.6
-      },
-      {
         "id": "agent-23",
         "codename": "OClockBoard",
         "role": "Principal Telemetry & Status Engineering Lead",
@@ -1652,7 +1653,7 @@
         "outputTokens": 98944,
         "freshPlusOutput": 1179151,
         "totalTokens": 19963517,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 3.8,
         "cacheHitPct": 94.6
       },
@@ -1668,7 +1669,7 @@
         "outputTokens": 105845,
         "freshPlusOutput": 872086,
         "totalTokens": 17911806,
-        "totalPct": 4.4,
+        "totalPct": 4.3,
         "freshPct": 2.8,
         "cacheHitPct": 95.7
       },
@@ -1684,7 +1685,7 @@
         "outputTokens": 200371,
         "freshPlusOutput": 1095985,
         "totalTokens": 14966199,
-        "totalPct": 3.7,
+        "totalPct": 3.6,
         "freshPct": 3.6,
         "cacheHitPct": 93.9
       },
@@ -1732,7 +1733,7 @@
         "outputTokens": 119248,
         "freshPlusOutput": 671207,
         "totalTokens": 5967784,
-        "totalPct": 1.5,
+        "totalPct": 1.4,
         "freshPct": 2.2,
         "cacheHitPct": 90.6
       },
