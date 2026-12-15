@@ -352,7 +352,7 @@
     const FALLBACK_DATA = {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T10:46:00+05:30",
+  "updatedAt": "2026-12-15T10:50:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -407,17 +407,18 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
-      "percent": 95,
-      "badge": "11/11 Sim Tests Pass",
+      "status": "done",
+      "percent": 100,
+      "badge": "Installed on iPhone",
       "highlights": [
         "Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens",
         "Drew animated 6-mood cartoon Iro synced to speech loudness",
         "Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off",
-        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 2 UI tests pass on Simulator"
+        "Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 2 UI tests pass on Simulator",
+        "Signed and installed Peppiro.app directly onto iPhone 15 Pro Max; 11/11 simulator tests re-verified"
       ],
       "pending": [
-        "Signing & installing build onto test iPhone 15 Pro Max now"
+        "Populate live Supabase/Cloud Run URLs in Config.xcconfig when backend is deployed"
       ]
     },
     {
@@ -475,16 +476,15 @@
     {
       "id": "ms-iphone",
       "name": "iPhone Physical Device Install",
-      "status": "in_progress",
-      "percent": 70,
-      "badge": "Installing Now",
+      "status": "done",
+      "percent": 100,
+      "badge": "Installed on Device",
       "highlights": [
         "Created & imported Apple Development signing certificate into Keychain",
-        "Created & installed development provisioning profile for test iPhone 15 Pro Max"
+        "Created & installed development provisioning profile for test iPhone 15 Pro Max",
+        "Agent 4 built, signed, and installed app.peppiro.ios on iPhone 15 Pro Max via devicectl"
       ],
-      "pending": [
-        "Agent 4 completing signed device build & devicectl installation"
-      ]
+      "pending": []
     },
     {
       "id": "ms-admin",
