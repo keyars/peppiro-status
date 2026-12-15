@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:42:05+05:30",
+  "updatedAt": "2026-12-15T23:43:05+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 216249729,
-        "freshPlusOutput": 15808518,
-        "totalPct": 69.7,
-        "freshPct": 62.9,
+        "totalTokens": 217175488,
+        "freshPlusOutput": 15837347,
+        "totalPct": 69.6,
+        "freshPct": 63,
         "cacheHitPct": 93.1,
-        "turns": 775
+        "turns": 779
       }
     },
     {
@@ -191,7 +191,7 @@
       "tokenStats": {
         "totalTokens": 11084890,
         "freshPlusOutput": 1131904,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 4.5,
         "cacheHitPct": 91.1,
         "turns": 69
@@ -201,20 +201,19 @@
       "id": "agent-8",
       "name": "Agent 8 · Admin Security QA",
       "folder": "admin/__tests__/",
-      "badge": "Live Hosting Headers & 401 Verified",
+      "badge": "Admin v2 QA PASS · 17/17 + 12/12 Live 200",
       "highlights": [
         "Audited CSP headers, X-Frame-Options DENY & 403 unauthorized non-admin auto-signout",
-        "Verified live Chromium QA on peppiro-admin.web.app/login: 0 Google buttons, Show/Hide password toggle, friendly wrong-password banner, live /admin/v1/metrics HTTP 200 & sign-out"
+        "Verified live Chromium QA on peppiro-admin.web.app/login: 0 Google buttons, Show/Hide password toggle, friendly wrong-password banner, live /admin/v1/metrics HTTP 200 & sign-out",
+        "Verified Admin v2 live on peppiro-admin.web.app: 17/17 Vitest, strict CSP/HSTS/DENY headers, 5/5 401 & non-admin 403 auto-signout, 12/12 live HTTP 200 across all 5 sections + 4 time toggles (0 JS errors, clean cleanup)"
       ],
-      "pending": [
-        "QA & security-test Admin Platform Manager v1.0 after OClockNova builds it"
-      ],
-      "percent": 75,
-      "status": "in_progress",
+      "pending": [],
+      "percent": 100,
+      "status": "done",
       "codename": "OClockAegis",
       "role": "Admin Security & Browser QA",
       "avatar": "security",
-      "currentTask": "Running Vitest, security headers & live Chromium QA across all 5 Admin v2 sections",
+      "currentTask": "Admin v2 security, 401/403 & live Chromium QA 100% verified",
       "tokenStats": {
         "totalTokens": 960095,
         "freshPlusOutput": 161765,
@@ -277,7 +276,7 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 2.2,
         "cacheHitPct": 95.3,
         "turns": 59
@@ -314,23 +313,21 @@
       "id": "agent-17",
       "name": "Agent 17 · Google Cloud & APIs",
       "folder": "infra/gcp/",
-      "badge": "Cloud Run + Firebase Hosting LIVE",
+      "badge": "100% LIVE · Cloud Run + Auth + Hosting",
       "highlights": [
         "Bootstrapped personal peppiro-prod GCP project (INR billing, 12+ APIs, Secret Manager keys & ₹2,000 budget)",
         "Provisioned Firestore (asia-south1), deny-all rules, 768-dim vector index & Web API key",
         "Enabled Email/Password & Apple Sign-In (app.peppiro.ios) in Identity Toolkit & seeded owner admin",
-        "Deployed Cloud Run backend (asia-south1) + Marketing site (peppiro-prod.web.app) + Admin site (peppiro-admin.web.app)"
+        "Deployed Cloud Run backend (asia-south1) + Marketing site (peppiro-prod.web.app) + Admin site (peppiro-admin.web.app)",
+        "Verified Google Sign-In enabled=true via Firebase Identity Toolkit API on peppiro-prod alongside Apple & Email Sign-In"
       ],
-      "pending": [
-        "Toggle Google Sign-In ON in Firebase Console (1 click)"
-      ],
-      "percent": 80,
-      "status": "idle",
+      "pending": [],
+      "percent": 100,
+      "status": "done",
       "codename": "OClockStratos",
       "role": "Google Cloud & Firebase DevOps",
       "avatar": "cloud",
-      "currentTask": "Awaiting 1-click Google Sign-In Save in Firebase Console (Chrome DevTools blocked by macOS EPERM)",
-      "waitingForUser": "Enable & save Google Sign-In in Firebase Console (peppiro-prod → Authentication → Sign-in method → Google).",
+      "currentTask": "Firebase Auth (Apple + Google + Email), Firestore, Cloud Run & Hosting 100% LIVE",
       "tokenStats": {
         "totalTokens": 449540,
         "freshPlusOutput": 166773,
@@ -372,14 +369,13 @@
       ],
       "pending": [
         "1. Apple CarPlay entitlement (developer.apple.com/contact/carplay/)",
-        "2. Firebase Google Sign-In 1-click toggle (Authentication -> Google -> Enable -> Save)",
-        "3. RevenueCat live App Store / Play Store keys + IAP review screenshots",
-        "4. Approve TestFlight Build 1 upload for external/App Review",
-        "5. Google Play Console access & Android release keystore for signed AAB",
-        "6. Real-world 15-min walk test & 45-min Chennai car pilot",
-        "7. Optional: Sarvam API key for native Tamil voice + custom domain peppiro.app DNS"
+        "2. RevenueCat live App Store / Play Store keys + IAP review screenshots",
+        "3. Approve TestFlight Build 1 upload for external/App Review",
+        "4. Google Play Console access & Android release keystore for signed AAB",
+        "5. Real-world 15-min walk test & 45-min Chennai car pilot",
+        "6. Optional: Sarvam API key for native Tamil voice + custom domain peppiro.app DNS"
       ],
-      "currentTask": "Tracking 7 founder release blockers continuously on live status board"
+      "currentTask": "Tracking 6 remaining founder release gates on live status board"
     },
     {
       "id": "agent-20",
@@ -447,12 +443,12 @@
       "pending": [],
       "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
       "tokenStats": {
-        "totalTokens": 3499038,
-        "freshPlusOutput": 289766,
-        "totalPct": 1.1,
-        "freshPct": 1.2,
-        "cacheHitPct": 92.4,
-        "turns": 41
+        "totalTokens": 4470489,
+        "freshPlusOutput": 316924,
+        "totalPct": 1.4,
+        "freshPct": 1.3,
+        "cacheHitPct": 93.5,
+        "turns": 49
       }
     }
   ],
@@ -589,7 +585,7 @@
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
         "totalPct": 1,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 88,
         "turns": 36
       }
@@ -722,13 +718,13 @@
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
         "totalPct": 0.3,
-        "freshPct": 0.7,
+        "freshPct": 0.6,
         "cacheHitPct": 87.3,
         "turns": 12
       }
     }
   ],
-  "leadStatus": "🟢 Keyar is back · 1 Agent Running",
+  "leadStatus": "🏁 Sprint Complete · 0 Agents Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -961,16 +957,17 @@
         "label": "11 PM–12 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 10,
+        "workingMin": 12,
         "holdMin": 32,
         "idleMin": 0,
-        "summary": "Current hour (live) · Keyar returned; OClockPixel (16/16), OClockEcho (85%), OClockScout (50/50 & 75 RPS), OClockNova (Admin v2 LIVE) & OClockBoard completed; OClockAegis QA running",
+        "summary": "Current hour (live) · All 6 Night Sprint tasks Done: OClockPixel (16/16), OClockEcho (85%), OClockScout (50/50 & 75 RPS), OClockNova (Admin v2 LIVE), OClockAegis (12/12 Chromium QA) & OClockStratos (Google Sign-In LIVE)",
         "activeAgents": [
           "agent-6",
           "agent-7",
           "agent-8",
           "agent-9",
           "agent-11",
+          "agent-17",
           "agent-23"
         ]
       }
@@ -1100,14 +1097,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:42 PM IST",
-    "grandTotalTokens": 311124300,
-    "grandFreshPlusOutput": 25146390,
-    "grandInputTokens": 22772665,
-    "grandCacheReadTokens": 285977910,
-    "grandOutputTokens": 2373725,
-    "overallCacheHitPct": 92.6,
-    "totalTurns": 1593,
+    "asOf": "11:43 PM IST",
+    "grandTotalTokens": 313021510,
+    "grandFreshPlusOutput": 25202377,
+    "grandInputTokens": 22820250,
+    "grandCacheReadTokens": 287819133,
+    "grandOutputTokens": 2382127,
+    "overallCacheHitPct": 92.7,
+    "totalTurns": 1605,
     "totalSessions": 35,
     "byAgent": [
       {
@@ -1116,14 +1113,14 @@
         "role": "Architect & Main Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 775,
-        "inputTokens": 14823287,
-        "cacheReadTokens": 200441211,
-        "outputTokens": 985231,
-        "freshPlusOutput": 15808518,
-        "totalTokens": 216249729,
-        "totalPct": 69.7,
-        "freshPct": 62.9,
+        "turns": 779,
+        "inputTokens": 14848617,
+        "cacheReadTokens": 201338141,
+        "outputTokens": 988730,
+        "freshPlusOutput": 15837347,
+        "totalTokens": 217175488,
+        "totalPct": 69.6,
+        "freshPct": 63,
         "cacheHitPct": 93.1
       },
       {
@@ -1170,7 +1167,7 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 2.2,
         "cacheHitPct": 95.3
       },
@@ -1186,7 +1183,7 @@
         "outputTokens": 160927,
         "freshPlusOutput": 1131904,
         "totalTokens": 11084890,
-        "totalPct": 3.6,
+        "totalPct": 3.5,
         "freshPct": 4.5,
         "cacheHitPct": 91.1
       },
@@ -1244,15 +1241,15 @@
         "role": "Status Dashboard & Telemetry Engineer",
         "avatar": "board",
         "sessions": 1,
-        "turns": 41,
-        "inputTokens": 265061,
-        "cacheReadTokens": 3209272,
-        "outputTokens": 24705,
-        "freshPlusOutput": 289766,
-        "totalTokens": 3499038,
-        "totalPct": 1.1,
-        "freshPct": 1.2,
-        "cacheHitPct": 92.4
+        "turns": 49,
+        "inputTokens": 287316,
+        "cacheReadTokens": 4153565,
+        "outputTokens": 29608,
+        "freshPlusOutput": 316924,
+        "totalTokens": 4470489,
+        "totalPct": 1.4,
+        "freshPct": 1.3,
+        "cacheHitPct": 93.5
       },
       {
         "id": "agent-2",
@@ -1283,7 +1280,7 @@
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
         "totalPct": 1,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 88
       },
       {
@@ -1347,7 +1344,7 @@
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
         "totalPct": 0.3,
-        "freshPct": 0.7,
+        "freshPct": 0.6,
         "cacheHitPct": 87.3
       },
       {
