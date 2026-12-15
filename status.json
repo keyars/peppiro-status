@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T20:11:30+05:30",
+  "updatedAt": "2026-12-15T20:26:28+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -32,9 +32,9 @@
       "highlights": [
         "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations",
         "Implemented Gemini 3.5 Flash-Lite, gemini-embedding-001 (768-dim), Places New & TRAFFIC_UNAWARE Routes",
-        "Replaced Supabase with firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 37/37 Vitest pass",
-        "Fixed Firebase UID non-UUID RevenueCat webhook schema & added /admin/v1/me",
-        "Deployed peppiro-api live to Cloud Run (asia-south1): /health HTTP 200 (db=ok) & 401 auth gates verified"
+        "Replaced Supabase with firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 38/38 Vitest pass",
+        "Fixed Firebase UID non-UUID RevenueCat webhook schema, added /admin/v1/me & idempotent 150-credit Free auto-grant on /v1/me",
+        "Deployed peppiro-api-00003-v82 live to Cloud Run (asia-south1): /health HTTP 200 (db=ok) & 401 auth gates verified"
       ],
       "pending": [],
       "codename": "OClockBolt",
@@ -70,9 +70,9 @@
       "badge": "9/9 Xcode Tests · Installed on iPhone",
       "highlights": [
         "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off",
-        "Migrated AuthService, AppConfig, String UIDs, Info.plist & Config.xcconfig to Firebase Auth REST + live Cloud Run URL",
-        "Added ITSAppUsesNonExemptEncryption=false to Info.plist & fixed <44pt touch targets",
-        "Passed 9/9 Xcode unit tests, compiled signed Peppiro.app & installed onto test iPhone 15 Pro Max"
+        "Migrated AuthService, AppConfig, String UIDs, Info.plist & Config.xcconfig (via Base.xcconfig) to Firebase Auth REST + live Cloud Run URL",
+        "Fixed honest top-up balance refresh + OutOfCreditsView daily-cap vs empty-balance copy & added ITSAppUsesNonExemptEncryption=false",
+        "Passed 9/9 Xcode unit tests, compiled signed Peppiro.app & reinstalled onto unlocked test iPhone 15 Pro Max"
       ],
       "pending": [
         "Archive & upload TestFlight Build 1 (0.1.0)"
@@ -110,13 +110,13 @@
       "percent": 67,
       "badge": "Local QA & Assets Pass",
       "highlights": [
+        "Executed 10-step live Firebase + Cloud Run E2E QA suite (real Chennai Porur Geocode, Places gas station, Maps yes, location-off chat & /v1/account/delete)",
         "Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script",
-        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)",
-        "Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics",
+        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park) & App Store / Play graphics",
         "Drafted App Store & Play listings, privacy labels & privacy/terms web pages"
       ],
       "pending": [
-        "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
+        "Run 40-prompt & 50-genuine suite against Cloud Run",
         "Install k6 & run 20-VU 5-minute load test"
       ],
       "codename": "OClockScout",
@@ -458,10 +458,10 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:11 PM IST",
-    "elapsedMinutes": 632,
-    "actualWorkingMinutes": 250,
-    "combinedAgentMinutes": 400,
+    "asOf": "08:26 PM IST",
+    "elapsedMinutes": 647,
+    "actualWorkingMinutes": 265,
+    "combinedAgentMinutes": 430,
     "onHoldMinutes": 283,
     "notWorkingMinutes": 99,
     "hours": [
@@ -633,13 +633,15 @@
         "label": "08–09 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 11,
+        "workingMin": 26,
         "holdMin": 0,
         "idleMin": 0,
-        "summary": "Current hour (live) · App Store Connect App Privacy published & signed Firebase + Cloud Run Peppiro.app installed onto unlocked test iPhone 15 Pro Max",
+        "summary": "Current hour (live) · Fixed first-use zero-credit auto-grant (Cloud Run peppiro-api-00003-v82), honest iOS top-up refresh, reinstalled iPhone app & passed 10/10 live Firebase + Cloud Run E2E QA checks",
         "activeAgents": [
           "agent-1",
+          "agent-2",
           "agent-4",
+          "agent-6",
           "agent-17"
         ]
       }
