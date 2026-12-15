@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:51:31+05:30",
+  "updatedAt": "2026-12-15T23:57:35+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -22,12 +22,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 222131130,
-        "freshPlusOutput": 16344757,
-        "totalPct": 69.5,
-        "freshPct": 62.5,
+        "totalTokens": 224446237,
+        "freshPlusOutput": 16471133,
+        "totalPct": 68.7,
+        "freshPct": 62,
         "cacheHitPct": 93.1,
-        "turns": 798
+        "turns": 806
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -36,30 +36,31 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
-      "badge": "LIVE on Cloud Run · 37/37 Tests",
+      "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
         "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations on Cloud Run (asia-south1)",
         "Migrated 100% from Supabase to firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 44/44 Vitest pass",
         "Shipped OClockMargin optimizations: 0.1-credit chat/where_am_i, 0-credit trip_context follow-ups, Maps TTL caches & static prompt caching",
-        "Deployed peppiro-api-00004-r7v live: /health HTTP 200 (db=ok) & 10/10 live E2E checks PASS"
+        "Deployed peppiro-api-00004-r7v live: /health HTTP 200 (db=ok) & 10/10 live E2E checks PASS",
+        "Fixed isPlaceFollowUpQuestion regex & EN/HI/TA memoryAction (iroPersona/gemini/ask.ts), verified 52/52 Vitest, Call 1=280 / Call 2=245 static tokens, deployed peppiro-api-00006-8pg & passed 7/7 live prompts"
       ],
       "pending": [],
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Fixing ask.ts follow-up regex & memoryAction + running Option B 7-prompt live QA",
+      "currentTask": "Cloud Run peppiro-api-00006-8pg LIVE · ask.ts follow-up & memoryAction bugs fixed (52/52 tests + 7/7 live)",
       "tokenStats": {
-        "totalTokens": 3720520,
-        "freshPlusOutput": 544077,
-        "totalPct": 1.2,
-        "freshPct": 2.1,
-        "cacheHitPct": 87.6,
-        "turns": 39
+        "totalTokens": 5967784,
+        "freshPlusOutput": 671207,
+        "totalPct": 1.8,
+        "freshPct": 2.5,
+        "cacheHitPct": 90.6,
+        "turns": 62
       },
-      "trustScore": 86,
-      "trustEvidence": "Live Cloud Run API (asia-south1), 0 errors on 50/50 Genuine & 5,646 Load; docked for 2 live ask.ts/Call-1 bugs caught by OClockScout (#16 follow-up regex + memoryAction=null)."
+      "trustScore": 91,
+      "trustEvidence": "Verified Cloud Run peppiro-api-00006-8pg (52/52 Vitest, 50/50 Genuine, 5,646 Load, 7/7 targeted live fix PASS for follow-up regex & EN/HI/TA memoryAction; 0 5xx). Honest gap: full 40-prompt rerun deferred (~42m) to save Maps spend; write-load k6 pending."
     },
     {
       "id": "agent-3",
@@ -111,11 +112,12 @@
       "avatar": "ios",
       "currentTask": "Installed on iPhone (0.1 credit + verified cap copy); CarPlay gated behind Apple entitlement",
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) & approve TestFlight Build 1.",
+      "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
         "totalTokens": 12188848,
         "freshPlusOutput": 1404358,
-        "totalPct": 3.8,
-        "freshPct": 5.4,
+        "totalPct": 3.7,
+        "freshPct": 5.3,
         "cacheHitPct": 89.4,
         "turns": 61
       },
@@ -203,7 +205,7 @@
       "tokenStats": {
         "totalTokens": 11084890,
         "freshPlusOutput": 1131904,
-        "totalPct": 3.5,
+        "totalPct": 3.4,
         "freshPct": 4.3,
         "cacheHitPct": 91.1,
         "turns": 69
@@ -243,32 +245,33 @@
       "id": "agent-9",
       "name": "Agent 9 · iOS Deep QA & Shots",
       "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
-      "badge": "16/16 Tests · Live Cloud Run Verified",
+      "badge": "16/16 Tests · 21 Store + 8/8 IAP Shots COMPLETE",
       "highlights": [
         "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
         "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
         "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
         "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md",
         "Generated & verified iPad 13-inch (2064x2752), iPhone Duo Outer/Inner & 5244x2950 Header/Search banner",
-        "Re-ran full PeppiroTests (9/9) + PeppiroUITests (7/7) on iPhone 16 Pro Simulator vs live Cloud Run — 16/16 PASS"
+        "Re-ran full PeppiroTests (9/9) + PeppiroUITests (7/7) on iPhone 16 Pro Simulator vs live Cloud Run — 16/16 PASS",
+        "Uploaded, committed & verified 8/8 IAP/Subscription review screenshots (6 plans + 2 top-ups COMPLETE via ASC API; both top-ups now READY_TO_SUBMIT)"
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "done",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Uploading 8 IAP review screenshots (6 plans + 2 top-ups) via App Store Connect API",
+      "currentTask": "16/16 iOS tests + 8/8 App Store IAP/Subscription review screenshots COMPLETE",
       "tokenStats": {
-        "totalTokens": 18838732,
-        "freshPlusOutput": 1123452,
-        "totalPct": 5.9,
+        "totalTokens": 18970617,
+        "freshPlusOutput": 1143614,
+        "totalPct": 5.8,
         "freshPct": 4.3,
-        "cacheHitPct": 94.5,
-        "turns": 157
+        "cacheHitPct": 94.4,
+        "turns": 161
       },
-      "trustScore": 90,
-      "trustEvidence": "Re-verified 16/16 tests (iPhone 16 Pro vs live Cloud Run), verified Info.plist ATS/When-In-Use GPS/no-secrets, shipped 20+ exact sips-verified creatives; docked slightly for -UITEST_MODE mocking OTP/GPS."
+      "trustScore": 92,
+      "trustEvidence": "Verified 16/16 Xcode tests vs live Cloud Run + 21 App Store assets + all 8/8 IAP & Subscription review screenshots COMPLETE via ASC API. Honest gap: UI tests run under -UITEST_MODE and 6 subscriptions need remaining group metadata."
     },
     {
       "id": "agent-10",
@@ -294,8 +297,8 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 3.5,
-        "freshPct": 2.2,
+        "totalPct": 3.4,
+        "freshPct": 2.1,
         "cacheHitPct": 95.3,
         "turns": 59
       },
@@ -475,12 +478,12 @@
       "pending": [],
       "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
       "tokenStats": {
-        "totalTokens": 5580394,
-        "freshPlusOutput": 403025,
-        "totalPct": 1.7,
-        "freshPct": 1.5,
-        "cacheHitPct": 93.5,
-        "turns": 57
+        "totalTokens": 7591870,
+        "freshPlusOutput": 477861,
+        "totalPct": 2.3,
+        "freshPct": 1.8,
+        "cacheHitPct": 94.3,
+        "turns": 69
       },
       "trustScore": 85,
       "trustEvidence": "Owns live dashboard & token telemetry reliably; docked for spending 4.47M tokens across 49 micro-update turns and leaving agent-18/19 unmapped & Unknown Agent unattributed in the 11:43 PM snapshot."
@@ -520,21 +523,23 @@
       "name": "App Store Connect Setup",
       "status": "idle",
       "percent": 60,
-      "badge": "Privacy Labels + Paid Apps DONE · 20 Shots LIVE",
+      "badge": "Privacy + Paid Apps + 20 Shots + 8/8 IAP Shots DONE",
       "highlights": [
         "Registered Bundle ID (Apple Sign-In, Push, IAP), v0.1.0 listing copy, 6 plans + 2 top-ups & TestFlight group",
         "Uploaded 20 screenshots (5 iPhone 6.9\", 5 iPad 13\", 10 iPhone Duo = COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
-        "Completed 7 App Privacy Nutrition Labels & Paid Apps Compliance in App Store Connect web UI"
+        "Completed 7 App Privacy Nutrition Labels & Paid Apps Compliance in App Store Connect web UI",
+        "Uploaded & verified 8/8 IAP & Subscription review screenshots via ASC API (COMPLETE; peppiro_topup_100 & peppiro_topup_300 READY_TO_SUBMIT)"
       ],
       "pending": [
-        "Attach review screenshots for the 6 subscriptions & 2 top-ups",
+        "Connect live RevenueCat App Store key & finish remaining subscription metadata",
         "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
       ],
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "Privacy & Paid Apps DONE · ready for TestFlight Build 1",
-      "waitingForUser": "Attach IAP review screenshots (6 plans + 2 top-ups) & connect live RevenueCat App Store key."
+      "currentTask": "8/8 IAP screenshots COMPLETE · ready for RevenueCat key & TestFlight Build 1",
+      "waitingForUser": "Connect live RevenueCat App Store key/webhook, finish remaining subscription metadata & approve TestFlight Build 1.",
+      "waitingAgent": "OClockSwift (Agent 4) & OClockPixel (Agent 9)"
     },
     {
       "id": "ms-iphone",
@@ -600,6 +605,7 @@
         "Upload signed AAB to Play Internal Testing track"
       ],
       "waitingForUser": "Share Play Console access & Android release keystore to sign and upload the release AAB.",
+      "waitingAgent": "OClockDroid (Agent 5) & OClockSpark (Agent 10)",
       "codename": "Google Play Console",
       "role": "Android Internal Track",
       "avatar": "store_play",
@@ -621,7 +627,8 @@
       "role": "Chennai Route Validation",
       "avatar": "car",
       "currentTask": "Queued behind live Cloud Run deploy",
-      "waitingForUser": "Run the 15-min walk test & 45-min Chennai car drive test on your phone."
+      "waitingForUser": "Run the 15-min walk test & 45-min Chennai car drive test on your phone.",
+      "waitingAgent": "OClockScout (Agent 6) & OClockSwift (Agent 4)"
     }
   ],
   "postDeployment": [
@@ -798,7 +805,7 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockPixel)",
+  "leadStatus": "🏁 All Tasks Complete · 0 Agents Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
@@ -1031,18 +1038,20 @@
         "label": "11 PM–12 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 12,
+        "workingMin": 25,
         "holdMin": 32,
         "idleMin": 0,
-        "summary": "Current hour (live) · All 6 Night Sprint tasks Done: OClockPixel (16/16), OClockEcho (85%), OClockScout (50/50 & 75 RPS), OClockNova (Admin v2 LIVE), OClockAegis (12/12 Chromium QA) & OClockStratos (Google Sign-In LIVE)",
+        "summary": "Current hour (live) · Night Sprint + Option B ask.ts fix (peppiro-api-00006-8pg, 52/52 + 7/7 PASS), 8/8 App Store IAP review screenshots COMPLETE, 24-agent Charter & Trust UI live & Google Sign-In LIVE",
         "activeAgents": [
+          "agent-2",
           "agent-6",
           "agent-7",
           "agent-8",
           "agent-9",
           "agent-11",
           "agent-17",
-          "agent-23"
+          "agent-23",
+          "agent-24"
         ]
       }
     ],
@@ -1171,14 +1180,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:51 PM IST",
-    "grandTotalTokens": 320108248,
-    "grandFreshPlusOutput": 26163828,
-    "grandInputTokens": 23708185,
-    "grandCacheReadTokens": 293944420,
-    "grandOutputTokens": 2455643,
-    "overallCacheHitPct": 92.5,
-    "totalTurns": 1655,
+    "asOf": "11:57 PM IST",
+    "grandTotalTokens": 326813980,
+    "grandFreshPlusOutput": 26512332,
+    "grandInputTokens": 24016702,
+    "grandCacheReadTokens": 300301648,
+    "grandOutputTokens": 2495630,
+    "overallCacheHitPct": 92.6,
+    "totalTurns": 1702,
     "totalSessions": 38,
     "byAgent": [
       {
@@ -1187,14 +1196,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 798,
-        "inputTokens": 15326849,
-        "cacheReadTokens": 205786373,
-        "outputTokens": 1017908,
-        "freshPlusOutput": 16344757,
-        "totalTokens": 222131130,
-        "totalPct": 69.5,
-        "freshPct": 62.5,
+        "turns": 806,
+        "inputTokens": 15446256,
+        "cacheReadTokens": 207975104,
+        "outputTokens": 1024877,
+        "freshPlusOutput": 16471133,
+        "totalTokens": 224446237,
+        "totalPct": 68.7,
+        "freshPct": 62,
         "cacheHitPct": 93.1
       },
       {
@@ -1203,15 +1212,15 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 4,
-        "turns": 157,
-        "inputTokens": 1029804,
-        "cacheReadTokens": 17715280,
-        "outputTokens": 93648,
-        "freshPlusOutput": 1123452,
-        "totalTokens": 18838732,
-        "totalPct": 5.9,
+        "turns": 161,
+        "inputTokens": 1048188,
+        "cacheReadTokens": 17827003,
+        "outputTokens": 95426,
+        "freshPlusOutput": 1143614,
+        "totalTokens": 18970617,
+        "totalPct": 5.8,
         "freshPct": 4.3,
-        "cacheHitPct": 94.5
+        "cacheHitPct": 94.4
       },
       {
         "id": "agent-4",
@@ -1225,8 +1234,8 @@
         "outputTokens": 121892,
         "freshPlusOutput": 1404358,
         "totalTokens": 12188848,
-        "totalPct": 3.8,
-        "freshPct": 5.4,
+        "totalPct": 3.7,
+        "freshPct": 5.3,
         "cacheHitPct": 89.4
       },
       {
@@ -1241,8 +1250,8 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 3.5,
-        "freshPct": 2.2,
+        "totalPct": 3.4,
+        "freshPct": 2.1,
         "cacheHitPct": 95.3
       },
       {
@@ -1257,9 +1266,25 @@
         "outputTokens": 160927,
         "freshPlusOutput": 1131904,
         "totalTokens": 11084890,
-        "totalPct": 3.5,
+        "totalPct": 3.4,
         "freshPct": 4.3,
         "cacheHitPct": 91.1
+      },
+      {
+        "id": "agent-23",
+        "codename": "OClockBoard",
+        "role": "Principal Telemetry & Status Engineering Lead",
+        "avatar": "board",
+        "sessions": 1,
+        "turns": 69,
+        "inputTokens": 426873,
+        "cacheReadTokens": 7114009,
+        "outputTokens": 50988,
+        "freshPlusOutput": 477861,
+        "totalTokens": 7591870,
+        "totalPct": 2.3,
+        "freshPct": 1.8,
+        "cacheHitPct": 94.3
       },
       {
         "id": "agent-11",
@@ -1294,6 +1319,22 @@
         "cacheHitPct": 90.9
       },
       {
+        "id": "agent-2",
+        "codename": "OClockBolt",
+        "role": "Principal Backend & Distributed Systems Engineer",
+        "avatar": "backend",
+        "sessions": 2,
+        "turns": 62,
+        "inputTokens": 551959,
+        "cacheReadTokens": 5296577,
+        "outputTokens": 119248,
+        "freshPlusOutput": 671207,
+        "totalTokens": 5967784,
+        "totalPct": 1.8,
+        "freshPct": 2.5,
+        "cacheHitPct": 90.6
+      },
+      {
         "id": "agent-6",
         "codename": "OClockScout",
         "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
@@ -1308,38 +1349,6 @@
         "totalPct": 1.8,
         "freshPct": 2.2,
         "cacheHitPct": 91.3
-      },
-      {
-        "id": "agent-23",
-        "codename": "OClockBoard",
-        "role": "Principal Telemetry & Status Engineering Lead",
-        "avatar": "board",
-        "sessions": 1,
-        "turns": 57,
-        "inputTokens": 360459,
-        "cacheReadTokens": 5177369,
-        "outputTokens": 42566,
-        "freshPlusOutput": 403025,
-        "totalTokens": 5580394,
-        "totalPct": 1.7,
-        "freshPct": 1.5,
-        "cacheHitPct": 93.5
-      },
-      {
-        "id": "agent-2",
-        "codename": "OClockBolt",
-        "role": "Principal Backend & Distributed Systems Engineer",
-        "avatar": "backend",
-        "sessions": 2,
-        "turns": 39,
-        "inputTokens": 447647,
-        "cacheReadTokens": 3176443,
-        "outputTokens": 96430,
-        "freshPlusOutput": 544077,
-        "totalTokens": 3720520,
-        "totalPct": 1.2,
-        "freshPct": 2.1,
-        "cacheHitPct": 87.6
       },
       {
         "id": "agent-12",
