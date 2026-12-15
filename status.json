@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T16:57:00+05:30",
+  "updatedAt": "2026-12-15T17:02:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -482,5 +482,261 @@
       "currentTask": "SLO crash digest & store auto-reply ready"
     }
   ],
-  "leadStatus": "🟢 Keyar is back at the office — clearing action items one by one."
+  "leadStatus": "🟢 Keyar is back at the office — clearing action items one by one.",
+  "workTimeline": {
+    "dateLabel": "Tue, 15 Dec 2026 (IST)",
+    "workStart": "09:39 AM IST",
+    "asOf": "05:02 PM IST",
+    "elapsedMinutes": 442,
+    "actualWorkingMinutes": 141,
+    "combinedAgentMinutes": 259,
+    "onHoldMinutes": 244,
+    "notWorkingMinutes": 99,
+    "hours": [
+      {
+        "hour": 9,
+        "label": "09–10 AM",
+        "status": "working",
+        "workingMin": 8,
+        "holdMin": 13,
+        "idleMin": 39,
+        "summary": "Work started 09:39 AM · OClockArchie locked architecture, OpenAPI 3.1 contract & 10-table schema",
+        "activeAgents": [
+          "agent-1"
+        ]
+      },
+      {
+        "hour": 10,
+        "label": "10–11 AM",
+        "status": "working",
+        "workingMin": 57,
+        "holdMin": 3,
+        "idleMin": 0,
+        "summary": "Wave 1 parallel sprint · Backend, Supabase migrations, iOS, Android, QA & App Store setup",
+        "activeAgents": [
+          "agent-1",
+          "agent-2",
+          "agent-3",
+          "agent-4",
+          "agent-5",
+          "agent-6"
+        ]
+      },
+      {
+        "hour": 11,
+        "label": "11–12 PM",
+        "status": "working",
+        "workingMin": 52,
+        "holdMin": 8,
+        "idleMin": 0,
+        "summary": "Waves 2 & 3 parallel sprint · Admin, QA, Iro AI, Marketing/Sales/Ops, GCP scripts, Mumbai Supabase & iPhone install",
+        "activeAgents": [
+          "agent-1",
+          "agent-4",
+          "agent-7",
+          "agent-8",
+          "agent-9",
+          "agent-10",
+          "agent-11",
+          "agent-12",
+          "agent-13",
+          "agent-14",
+          "agent-15",
+          "agent-16",
+          "agent-17"
+        ]
+      },
+      {
+        "hour": 12,
+        "label": "12–01 PM",
+        "status": "hold",
+        "workingMin": 0,
+        "holdMin": 60,
+        "idleMin": 0,
+        "summary": "On hold · Keyar driving to office; agents paused awaiting instructions",
+        "activeAgents": []
+      },
+      {
+        "hour": 13,
+        "label": "01–02 PM",
+        "status": "hold",
+        "workingMin": 6,
+        "holdMin": 54,
+        "idleMin": 0,
+        "summary": "Keyar returned to office · Status synced & started Item 1 (GCP billing review)",
+        "activeAgents": [
+          "agent-1"
+        ]
+      },
+      {
+        "hour": 14,
+        "label": "02–03 PM",
+        "status": "idle",
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Not working · Afternoon break / no active agent tasks",
+        "activeAgents": []
+      },
+      {
+        "hour": 15,
+        "label": "03–04 PM",
+        "status": "hold",
+        "workingMin": 1,
+        "holdMin": 59,
+        "idleMin": 0,
+        "summary": "Inspected GCP billing accounts & linked projects; waiting for standalone project decision",
+        "activeAgents": [
+          "agent-1"
+        ]
+      },
+      {
+        "hour": 16,
+        "label": "04–05 PM",
+        "status": "working",
+        "workingMin": 13,
+        "holdMin": 47,
+        "idleMin": 0,
+        "summary": "Created standalone GCP project 'peppiro', linked INR billing, enabled 12 APIs, provisioned Maps & Gemini keys + ₹2,000 budget",
+        "activeAgents": [
+          "agent-1",
+          "agent-17"
+        ]
+      },
+      {
+        "hour": 17,
+        "label": "05–06 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 4,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live) · Adding hourly timeline & per-agent work hours split to dashboard",
+        "activeAgents": [
+          "agent-1"
+        ]
+      }
+    ],
+    "agentHours": [
+      {
+        "id": "agent-1",
+        "window": "09:39–17:02",
+        "workingMin": 121,
+        "holdMin": 0,
+        "idleMin": 321
+      },
+      {
+        "id": "agent-4",
+        "window": "10:06–11:35",
+        "workingMin": 19,
+        "holdMin": 396,
+        "idleMin": 27
+      },
+      {
+        "id": "agent-9",
+        "window": "11:10–11:41",
+        "workingMin": 19,
+        "holdMin": 332,
+        "idleMin": 91
+      },
+      {
+        "id": "agent-10",
+        "window": "11:10–11:38",
+        "workingMin": 19,
+        "holdMin": 332,
+        "idleMin": 91
+      },
+      {
+        "id": "agent-7",
+        "window": "11:10–11:24",
+        "workingMin": 14,
+        "holdMin": 337,
+        "idleMin": 91
+      },
+      {
+        "id": "agent-5",
+        "window": "10:06–10:29",
+        "workingMin": 13,
+        "holdMin": 402,
+        "idleMin": 27
+      },
+      {
+        "id": "agent-11",
+        "window": "11:10–11:19",
+        "workingMin": 9,
+        "holdMin": 342,
+        "idleMin": 91
+      },
+      {
+        "id": "agent-2",
+        "window": "10:06–10:14",
+        "workingMin": 8,
+        "holdMin": 407,
+        "idleMin": 27
+      },
+      {
+        "id": "agent-6",
+        "window": "10:06–10:12",
+        "workingMin": 6,
+        "holdMin": 409,
+        "idleMin": 27
+      },
+      {
+        "id": "agent-17",
+        "window": "11:34–11:36 & 16:54–16:56",
+        "workingMin": 5,
+        "holdMin": 322,
+        "idleMin": 115
+      },
+      {
+        "id": "agent-3",
+        "window": "10:06–10:10",
+        "workingMin": 4,
+        "holdMin": 0,
+        "idleMin": 438
+      },
+      {
+        "id": "agent-8",
+        "window": "11:10–11:14",
+        "workingMin": 4,
+        "holdMin": 347,
+        "idleMin": 91
+      },
+      {
+        "id": "agent-12",
+        "window": "11:18–11:22",
+        "workingMin": 4,
+        "holdMin": 339,
+        "idleMin": 99
+      },
+      {
+        "id": "agent-13",
+        "window": "11:18–11:23",
+        "workingMin": 4,
+        "holdMin": 0,
+        "idleMin": 438
+      },
+      {
+        "id": "agent-15",
+        "window": "11:18–11:22",
+        "workingMin": 4,
+        "holdMin": 339,
+        "idleMin": 99
+      },
+      {
+        "id": "agent-14",
+        "window": "11:18–11:21",
+        "workingMin": 3,
+        "holdMin": 0,
+        "idleMin": 439
+      },
+      {
+        "id": "agent-16",
+        "window": "11:18–11:22",
+        "workingMin": 3,
+        "holdMin": 340,
+        "idleMin": 99
+      }
+    ]
+  }
 }

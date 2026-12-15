@@ -23,6 +23,12 @@
       --soft: #EDE7FF;
       --muted: #D6CCF2;
       --danger: #FFB4C4;
+      --work-green: #38D39F;
+      --work-green-bg: rgba(56, 211, 159, 0.16);
+      --hold-orange: #FFA94D;
+      --hold-orange-bg: rgba(255, 169, 77, 0.16);
+      --idle-grey: #7C7496;
+      --idle-grey-bg: rgba(124, 116, 150, 0.20);
     }
     * { box-sizing: border-box; }
     body {
@@ -435,6 +441,276 @@
       transition: opacity .2s ease, transform .2s ease;
     }
     .toast.show { opacity: 1; transform: translateY(0); }
+    .timeline-card {
+      background: var(--surface);
+      border-radius: 30px;
+      padding: 22px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border: 1px solid rgba(201,184,255,0.12);
+    }
+    .timeline-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .timeline-head h2 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+    }
+    .timeline-sub {
+      margin: 3px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .timeline-toggle-btn {
+      min-height: 40px;
+      padding: 0 16px;
+      font-size: 14px;
+      border: 1px solid var(--mint);
+      background: rgba(142,240,200,0.14);
+      color: var(--mint);
+    }
+    .timeline-toggle-btn[aria-expanded="true"] {
+      background: var(--mint);
+      color: var(--on-mint);
+    }
+    .timeline-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .kpi-work { background: var(--work-green-bg); color: var(--work-green); border: 1px solid rgba(56,211,159,0.35); }
+    .kpi-hold { background: var(--hold-orange-bg); color: var(--hold-orange); border: 1px solid rgba(255,169,77,0.35); }
+    .kpi-idle { background: var(--idle-grey-bg); color: var(--muted); border: 1px solid rgba(124,116,150,0.45); }
+    .timeline-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      align-items: center;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .dot.work { background: var(--work-green); }
+    .dot.hold { background: var(--hold-orange); }
+    .dot.idle { background: var(--idle-grey); }
+    .hourly-grid {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 960px) {
+      .hourly-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .hourly-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .hour-tile {
+      min-height: auto;
+      border-radius: 18px;
+      padding: 11px 10px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      border: 1.5px solid var(--border);
+      background: rgba(42,36,64,0.68);
+      color: var(--white);
+      transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+    }
+    .hour-tile:hover { transform: translateY(-2px); }
+    .hour-tile.working {
+      background: linear-gradient(180deg, rgba(56,211,159,0.16), rgba(42,36,64,0.8));
+      border-color: rgba(56,211,159,0.55);
+    }
+    .hour-tile.hold {
+      background: linear-gradient(180deg, rgba(255,169,77,0.16), rgba(42,36,64,0.8));
+      border-color: rgba(255,169,77,0.55);
+    }
+    .hour-tile.idle {
+      background: linear-gradient(180deg, rgba(124,116,150,0.20), rgba(42,36,64,0.8));
+      border-color: rgba(124,116,150,0.55);
+    }
+    .hour-tile.selected {
+      box-shadow: 0 0 0 3px rgba(201,184,255,0.55);
+      border-color: var(--white);
+    }
+    .hour-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--soft);
+    }
+    .hour-status {
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .hour-tile.working .hour-status { color: var(--work-green); }
+    .hour-tile.hold .hour-status { color: var(--hold-orange); }
+    .hour-tile.idle .hour-status { color: var(--muted); }
+    .hour-mins {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .live-badge {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: var(--work-green);
+      color: #0D2D21;
+      text-transform: uppercase;
+    }
+    .split-bar {
+      height: 7px;
+      width: 100%;
+      border-radius: 999px;
+      background: var(--raised);
+      overflow: hidden;
+      display: flex;
+    }
+    .seg-work { background: var(--work-green); height: 100%; }
+    .seg-hold { background: var(--hold-orange); height: 100%; }
+    .seg-idle { background: var(--idle-grey); height: 100%; }
+    .hour-detail {
+      background: rgba(42,36,64,0.72);
+      border: 1px solid rgba(201,184,255,0.28);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--soft);
+    }
+    .hour-detail.visible { display: flex; }
+    .clear-hour-btn {
+      min-height: 32px;
+      padding: 0 12px;
+      font-size: 12px;
+      border: 1px solid var(--border);
+      background: var(--raised);
+      color: var(--white);
+    }
+    .agent-hours-panel {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(201,184,255,0.16);
+    }
+    .agent-hours-panel.open { display: flex; }
+    .agent-hours-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .agent-hours-head h3 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--soft);
+    }
+    .agent-hours-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 780px) {
+      .agent-hours-grid { grid-template-columns: 1fr; }
+    }
+    .agent-hour-row {
+      background: rgba(42,36,64,0.76);
+      border: 1px solid rgba(201,184,255,0.16);
+      border-radius: 18px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .agent-hour-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .agent-hour-id {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+    .mini-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+    }
+    .mini-avatar svg { width: 22px; height: 22px; }
+    .agent-hour-name {
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 15.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .agent-hour-role {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .agent-hour-dur {
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--work-green);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .agent-hour-meta {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
     footer {
       text-align: center;
       color: var(--muted);
@@ -477,6 +753,31 @@
       <div class="meta-row" id="updated-row"></div>
     </section>
 
+    <section class="timeline-card" id="timeline-card">
+      <div class="timeline-head">
+        <div>
+          <h2>🕒 Today’s Work Timeline (IST)</h2>
+          <p class="timeline-sub" id="timeline-sub">Started 09:39 AM IST · Hourly status &amp; click any block or button for per-agent hours split</p>
+        </div>
+        <button class="timeline-toggle-btn" id="timeline-toggle-btn" type="button" aria-expanded="false">View Agent Hours &amp; Split</button>
+      </div>
+      <div class="timeline-kpis" id="timeline-kpis"></div>
+      <div class="timeline-legend">
+        <span class="legend-item"><span class="dot work"></span> Agents Working</span>
+        <span class="legend-item"><span class="dot hold"></span> On Hold (Waiting Instruction / Break)</span>
+        <span class="legend-item"><span class="dot idle"></span> Not Working</span>
+      </div>
+      <div class="hourly-grid" id="hourly-grid"></div>
+      <div class="hour-detail" id="hour-detail"></div>
+      <div class="agent-hours-panel" id="agent-hours-panel">
+        <div class="agent-hours-head">
+          <h3 id="agent-hours-title">Agent Work Hours &amp; Progress Split (All 17 Agents)</h3>
+          <span class="pill lavender" id="agent-hours-badge"></span>
+        </div>
+        <div class="agent-hours-grid" id="agent-hours-grid"></div>
+      </div>
+    </section>
+
     <section class="waiting-spotlight" id="waiting-spotlight" aria-live="polite">
       <div class="waiting-spotlight-head">
         <h2>⏳ Waiting for Your Instruction (<span id="waiting-count">0</span>)</h2>
@@ -516,11 +817,27 @@
 
   <script>
     /* FALLBACK_DATA_START */
-    const FALLBACK_DATA = {"project":"Peppiro v0.1","tagline":"Voice-first driving buddy · One-day multi-agent build tracker","updatedAt":"2026-12-15T16:57:00+05:30","agents":[{"id":"agent-1","name":"Agent 1 · Architect","folder":"PROJECT_BRIEF.md · docs/ · shared/","status":"done","percent":100,"badge":"Approved & Locked","highlights":["Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens","Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)","Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)","Created cross-agent change request log (docs/requests.md)"],"pending":[],"codename":"OClockArchie","role":"Architect & Contract Lead","avatar":"architect","currentTask":"API contract & schema locked"},{"id":"agent-2","name":"Agent 2 · Backend","folder":"backend/","status":"in_progress","percent":67,"badge":"24/24 Unit Tests Pass","highlights":["Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations","Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services","Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund","Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"],"pending":["Configure Google Secret Manager & .env keys","Deploy Fastify backend to Cloud Run (asia-south1)"],"codename":"OClockBolt","role":"Backend API Engineer","avatar":"backend","currentTask":"Ready for Cloud Run deploy"},{"id":"agent-3","name":"Agent 3 · Database & Security","folder":"supabase/","status":"done","percent":100,"badge":"Live in Mumbai · Verified","highlights":["Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index","Configured strict RLS policies & append-only immutability triggers","Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs","Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)","Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed","Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"],"pending":[],"codename":"OClockVault","role":"Database & Security Guardian","avatar":"database","currentTask":"Mumbai Supabase live & verified"},{"id":"agent-4","name":"Agent 4 · iOS App & CarPlay","folder":"ios/","status":"in_progress","percent":71,"badge":"16/16 Tests · Live Supabase on iPhone","highlights":["Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens","Drew animated 6-mood cartoon Iro synced to speech loudness","Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off","Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass","Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"],"pending":["Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish","Archive & upload TestFlight Build 1 (0.1.0)"],"codename":"OClockSwift","role":"iOS & CarPlay Engineer","avatar":"ios","currentTask":"Installed on iPhone · ready for final API URL"},{"id":"agent-5","name":"Agent 5 · Android App","folder":"android/","status":"in_progress","percent":67,"badge":"17/17 Unit Tests Pass","highlights":["Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)","Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences","Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService","Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"],"pending":["Wire live Supabase + Cloud Run URLs & run device instrumented tests","Sign release APK & AAB with production keystore"],"codename":"OClockDroid","role":"Android Drive-Mode Engineer","avatar":"android","currentTask":"Ready for spoken-Yes fix & live URL"},{"id":"agent-6","name":"Agent 6 · QA, Simulation & Store","folder":"tests/ · simulation/ · store/","status":"in_progress","percent":67,"badge":"Local QA & Assets Pass","highlights":["Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script","Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)","Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics","Drafted App Store & Play listings, privacy labels & privacy/terms web pages"],"pending":["Run live API, 40-prompt & 50-genuine suite against Cloud Run","Install k6 & run 20-VU 5-minute load test"],"codename":"OClockScout","role":"QA, GPX Sim & Store Assets","avatar":"qa","currentTask":"Waiting for live backend to run 40-prompt & k6"},{"id":"agent-7","name":"Agent 7 · Web Admin Builder","folder":"admin/","badge":"17/17 Tests · Firebase Confirmed","highlights":["Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture","Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions","Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"],"pending":["Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"],"percent":75,"status":"in_progress","codename":"OClockNova","role":"Web Admin Builder","avatar":"admin","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"agent-8","name":"Agent 8 · Admin Security QA","folder":"tests/admin-qa/","badge":"7/7 API · 36 Files Audited","highlights":["Built admin-api-security.test.mjs & audit-admin-web.mjs","Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)","Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)","Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"],"pending":["Run admin-api-security.test.mjs against live Cloud Run URL"],"percent":80,"status":"in_progress","codename":"OClockAegis","role":"Admin Security Auditor","avatar":"security","currentTask":"36 files audited · ready for live endpoint test"},{"id":"agent-9","name":"Agent 9 · iOS Deep QA & Shots","folder":"ios/PeppiroUITests/ · tests/ios-qa/","badge":"16/16 Tests · 5 App Store Shots","highlights":["Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)","Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator","Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)","Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"],"pending":["Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"],"percent":80,"status":"in_progress","codename":"OClockPixel","role":"iOS QA & Screenshot Specialist","avatar":"ios_qa","currentTask":"16/16 tests pass · 5 App Store shots ready"},{"id":"agent-10","name":"Agent 10 · Android Deep QA","folder":"android/.../qa/ · tests/android-qa/","badge":"34/34 Tests · 13/13 Security Pass","highlights":["Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI","Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)","Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)","Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"],"pending":["Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL","Run instrumented tests on emulator/device & sign release AAB"],"percent":67,"status":"in_progress","codename":"OClockSpark","role":"Android QA & Bug Hunter","avatar":"android_qa","currentTask":"34/34 tests pass · flagged spoken-Yes bug"},{"id":"agent-11","name":"Agent 11 · Iro Human-Emotion AI","folder":"backend/src/prompts/ · tests/conversation/","badge":"34/34 Tests · Gemini Key Ready","highlights":["Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)","Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards","Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"],"pending":["Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"],"percent":75,"status":"in_progress","codename":"OClockEcho","role":"Iro Emotion & Voice AI Trainer","avatar":"ai_voice","currentTask":"Gemini key provisioned · ready for live 80-scenario run"},{"id":"agent-17","name":"Agent 17 · Google Cloud & APIs","folder":"infra/gcp/","badge":"APIs & Keys Live · Ready for Cloud Run","highlights":["Verified gcloud SDK 595.0.0 installed & completed browser login","Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)","Passed 5/5 verify-scripts.test.mjs tests","Created standalone GCP project peppiro under dedicated Peppiro GCP profile","Linked dedicated INR billing account to peppiro & enabled 12 GCP + Firebase APIs","Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert"],"pending":["Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"],"waitingForUser":"Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.","percent":86,"status":"in_progress","codename":"OClockStratos","role":"Google Cloud & Firebase DevOps","avatar":"cloud","currentTask":"Maps + Gemini keys live · awaiting Supabase secret key"}],"milestones":[{"id":"ms-asc","name":"App Store Connect Setup","status":"in_progress","percent":50,"badge":"Drafts Saved · Needs Assets","highlights":["Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities","Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes","Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR","Created TestFlight internal testing group (Peppiro Pilot Internal)","Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"],"pending":["Upload the 5 captured 6.9-inch screenshots to App Store Connect","Complete App Privacy Nutrition Labels (7 data types in web UI)","Complete Export / App Compliance & Paid Apps / Tax compliance setup","Attach review screenshots for the 6 subscriptions & 2 top-ups","Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"],"waitingForUser":"App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).","codename":"App Store Connect","role":"Apple Store & TestFlight","avatar":"store_apple","currentTask":"Uploading 6.9\" shots & completing labels"},{"id":"ms-iphone","name":"iPhone Physical Device Install","status":"in_progress","percent":75,"badge":"Live Supabase on Device","highlights":["Created & imported Apple Development signing certificate into Keychain","Created & installed development provisioning profile for test iPhone 15 Pro Max","Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"],"pending":["Reinstall final build once Cloud Run API_BASE_URL is deployed"],"codename":"iPhone Pilot Device","role":"Physical Hardware Install","avatar":"iphone","currentTask":"Live Supabase on device · awaiting Cloud Run URL"},{"id":"ms-cloud","name":"Supabase & Cloud Run Live Deploy","status":"in_progress","percent":83,"badge":"GCP & Keys Ready · Needs Supabase Key","highlights":["Connected official Supabase MCP to Pro organization","Provisioned Mumbai (ap-south-1) Supabase project & initialized .env","Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes","Created standalone GCP project peppiro","Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager"],"pending":["Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"],"waitingForUser":"Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).","codename":"Cloud & APIs Deploy","role":"Supabase + GCP Cloud Run","avatar":"cloud","currentTask":"Maps + Gemini keys live · awaiting Supabase secret key"},{"id":"ms-admin","name":"Admin Web Minimum","status":"in_progress","percent":67,"badge":"Built & Audited · Firebase Confirmed","highlights":["Next.js admin app built & 17/17 Vitest/RTL tests pass","Compiled .next chunk security & zero-PII audit passed (36 files)"],"pending":["Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"],"codename":"Admin Web Console","role":"Firebase Hosting (peppiro-admin.web.app)","avatar":"admin","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"ms-play","name":"Google Play Console Setup","status":"pending","percent":0,"badge":"Queued","highlights":[],"pending":["Create Play Console app listing & upload icons/feature graphic","Complete Data Safety & AI-generated content forms","Upload signed AAB to Play Internal Testing track"],"waitingForUser":"Google Play Console: provide Play Console access or release keystore for signed Android AAB.","codename":"Google Play Console","role":"Android Internal Track","avatar":"store_play","currentTask":"Awaiting Play Console access / keystore"},{"id":"ms-pilot","name":"Desk Simulation, Walk Test & 7 PM Car Pilot","status":"pending","percent":0,"badge":"7:00 PM IST Gate","highlights":[],"pending":["Run 3 Chennai GPX routes in iOS Simulator / Android Emulator","Complete 15-minute real-phone walk test","Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"],"codename":"Desk Sim & 7 PM Pilot","role":"Chennai Route Validation","avatar":"car","currentTask":"Queued behind live Cloud Run deploy"}],"postDeployment":[{"id":"agent-12","name":"Agent 12 · Marketing Website","folder":"marketing/website/","badge":"9/9 Tests · Firebase Confirmed","highlights":["Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator","Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config","Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"],"pending":["Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"],"percent":75,"status":"in_progress","codename":"OClockAura","role":"Marketing Website Builder","avatar":"website","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"agent-13","name":"Agent 13 · Content & Social Studio","folder":"marketing/content/ · marketing/social/","badge":"100% Kit Ready","highlights":["Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)","Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags","Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts","Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"],"pending":[],"percent":100,"status":"done","codename":"OClockQuill","role":"Content & Social Studio","avatar":"content","currentTask":"Articles, scripts & PNG card studio ready"},{"id":"agent-14","name":"Agent 14 · Sales & Fleet Outreach","folder":"sales/","badge":"100% Playbook Ready","highlights":["Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks","Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard","Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"],"pending":[],"percent":100,"status":"done","codename":"OClockApex","role":"Sales & Fleet Strategist","avatar":"sales","currentTask":"Fleet pitch deck, outreach & ROI calc ready"},{"id":"agent-15","name":"Agent 15 · Market & Trend Intel","folder":"intel/","badge":"7/7 Tests · Briefing Ready","highlights":["Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization","Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing","Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"],"pending":["Activate weekly post-deployment schedule once Cloud Run is live"],"percent":75,"status":"in_progress","codename":"OClockRadar","role":"Market & Trend Analyst","avatar":"intel","currentTask":"Trend briefing & weekly watcher ready"},{"id":"agent-16","name":"Agent 16 · Crash & Store Auto-Reply","folder":"ops/","badge":"14/14 Tests · Mock Verified","highlights":["Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker","Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)","Passed 14/14 ops tests & mock crash/review CLI runs"],"pending":["Connect live store/admin env vars & activate hourly/daily schedule post-deploy"],"percent":75,"status":"in_progress","codename":"OClockPulse","role":"Crash Ops & Review Responder","avatar":"ops","currentTask":"SLO crash digest & store auto-reply ready"}],"leadStatus":"🟢 Keyar is back at the office — clearing action items one by one."};
+    const FALLBACK_DATA = {"project":"Peppiro v0.1","tagline":"Voice-first driving buddy · One-day multi-agent build tracker","updatedAt":"2026-12-15T17:02:00+05:30","agents":[{"id":"agent-1","name":"Agent 1 · Architect","folder":"PROJECT_BRIEF.md · docs/ · shared/","status":"done","percent":100,"badge":"Approved & Locked","highlights":["Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens","Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)","Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)","Created cross-agent change request log (docs/requests.md)"],"pending":[],"codename":"OClockArchie","role":"Architect & Contract Lead","avatar":"architect","currentTask":"API contract & schema locked"},{"id":"agent-2","name":"Agent 2 · Backend","folder":"backend/","status":"in_progress","percent":67,"badge":"24/24 Unit Tests Pass","highlights":["Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations","Implemented Gemini 2.5 Flash-Lite, Places New (IDs-only), Routes, Geocode & Ledger services","Enforced timeouts (4s/3s/2s), rate limits, zero Google calls when location off & auto-refund","Added Dockerfile & Cloud Run deploy script; 24/24 Vitest tests pass"],"pending":["Configure Google Secret Manager & .env keys","Deploy Fastify backend to Cloud Run (asia-south1)"],"codename":"OClockBolt","role":"Backend API Engineer","avatar":"backend","currentTask":"Ready for Cloud Run deploy"},{"id":"agent-3","name":"Agent 3 · Database & Security","folder":"supabase/","status":"done","percent":100,"badge":"Live in Mumbai · Verified","highlights":["Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index","Configured strict RLS policies & append-only immutability triggers","Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs","Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)","Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed","Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"],"pending":[],"codename":"OClockVault","role":"Database & Security Guardian","avatar":"database","currentTask":"Mumbai Supabase live & verified"},{"id":"agent-4","name":"Agent 4 · iOS App & CarPlay","folder":"ios/","status":"in_progress","percent":71,"badge":"16/16 Tests · Live Supabase on iPhone","highlights":["Built SwiftUI iOS 17+ app with all v0.1 onboarding, voice, credits, memory & error screens","Drew animated 6-mood cartoon Iro synced to speech loudness","Integrated on-device Speech + AVSpeechSynthesizer + Bluetooth + Google Maps hand-off","Built gated CarPlay scene (CARPLAY_ENABLED off); 9 unit + 7 UI tests pass","Wired live Mumbai Supabase into Config.xcconfig & installed on test iPhone 15 Pro Max"],"pending":["Wire live Cloud Run API_BASE_URL & fix 44pt touch-target/OfflineView QA polish","Archive & upload TestFlight Build 1 (0.1.0)"],"codename":"OClockSwift","role":"iOS & CarPlay Engineer","avatar":"ios","currentTask":"Installed on iPhone · ready for final API URL"},{"id":"agent-5","name":"Agent 5 · Android App","folder":"android/","status":"in_progress","percent":67,"badge":"17/17 Unit Tests Pass","highlights":["Built Kotlin + Jetpack Compose drive-mode app (minSdk 29, targetSdk 35)","Added Credential Manager Google sign-in, SMS Retriever OTP & EncryptedSharedPreferences","Implemented SpeechRecognizer + TextToSpeech + foreground microphone DriveModeService","Bundled Baloo 2 & Nunito fonts; 17/17 tests pass; built debug APK & release AAB"],"pending":["Wire live Supabase + Cloud Run URLs & run device instrumented tests","Sign release APK & AAB with production keystore"],"codename":"OClockDroid","role":"Android Drive-Mode Engineer","avatar":"android","currentTask":"Ready for spoken-Yes fix & live URL"},{"id":"agent-6","name":"Agent 6 · QA, Simulation & Store","folder":"tests/ · simulation/ · store/","status":"in_progress","percent":67,"badge":"Local QA & Assets Pass","highlights":["Created API contract suite, 40 EN/HI/TA prompts, 50-run genuine-answers test & k6 load script","Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park)","Generated no-alpha 1024x1024 iOS icon, Android adaptive/monochrome icons & Play graphics","Drafted App Store & Play listings, privacy labels & privacy/terms web pages"],"pending":["Run live API, 40-prompt & 50-genuine suite against Cloud Run","Install k6 & run 20-VU 5-minute load test"],"codename":"OClockScout","role":"QA, GPX Sim & Store Assets","avatar":"qa","currentTask":"Waiting for live backend to run 40-prompt & k6"},{"id":"agent-7","name":"Agent 7 · Web Admin Builder","folder":"admin/","badge":"17/17 Tests · Firebase Confirmed","highlights":["Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture","Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions","Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"],"pending":["Configure Firebase Hosting (peppiro-admin.web.app) & live Cloud Run API URL"],"percent":75,"status":"in_progress","codename":"OClockNova","role":"Web Admin Builder","avatar":"admin","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"agent-8","name":"Agent 8 · Admin Security QA","folder":"tests/admin-qa/","badge":"7/7 API · 36 Files Audited","highlights":["Built admin-api-security.test.mjs & audit-admin-web.mjs","Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)","Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)","Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"],"pending":["Run admin-api-security.test.mjs against live Cloud Run URL"],"percent":80,"status":"in_progress","codename":"OClockAegis","role":"Admin Security Auditor","avatar":"security","currentTask":"36 files audited · ready for live endpoint test"},{"id":"agent-9","name":"Agent 9 · iOS Deep QA & Shots","folder":"ios/PeppiroUITests/ · tests/ios-qa/","badge":"16/16 Tests · 5 App Store Shots","highlights":["Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)","Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator","Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)","Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md"],"pending":["Re-run against live Cloud Run & verify fix for two <44pt buttons / OfflineView scroll"],"percent":80,"status":"in_progress","codename":"OClockPixel","role":"iOS QA & Screenshot Specialist","avatar":"ios_qa","currentTask":"16/16 tests pass · 5 App Store shots ready"},{"id":"agent-10","name":"Agent 10 · Android Deep QA","folder":"android/.../qa/ · tests/android-qa/","badge":"34/34 Tests · 13/13 Security Pass","highlights":["Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI","Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)","Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)","Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"],"pending":["Fix spoken 'yes' direct Maps launch bug & wire live Cloud Run URL","Run instrumented tests on emulator/device & sign release AAB"],"percent":67,"status":"in_progress","codename":"OClockSpark","role":"Android QA & Bug Hunter","avatar":"android_qa","currentTask":"34/34 tests pass · flagged spoken-Yes bug"},{"id":"agent-11","name":"Agent 11 · Iro Human-Emotion AI","folder":"backend/src/prompts/ · tests/conversation/","badge":"34/34 Tests · Gemini Key Ready","highlights":["Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)","Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards","Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"],"pending":["Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"],"percent":75,"status":"in_progress","codename":"OClockEcho","role":"Iro Emotion & Voice AI Trainer","avatar":"ai_voice","currentTask":"Gemini key provisioned · ready for live 80-scenario run"},{"id":"agent-17","name":"Agent 17 · Google Cloud & APIs","folder":"infra/gcp/","badge":"APIs & Keys Live · Ready for Cloud Run","highlights":["Verified gcloud SDK 595.0.0 installed & completed browser login","Built 01-bootstrap-gcp.sh & 02-sync-secrets-and-deploy.sh (APIs, restricted keys, INR 2,000 budget, Secret Manager, Cloud Run)","Passed 5/5 verify-scripts.test.mjs tests","Created standalone GCP project peppiro under dedicated Peppiro GCP profile","Linked dedicated INR billing account to peppiro & enabled 12 GCP + Firebase APIs","Provisioned restricted Google Maps & Gemini API keys into Secret Manager + .env & set INR 2,000 budget alert"],"pending":["Add Supabase backend secret key to .env, deploy Cloud Run (asia-south1) & Firebase Hosting"],"waitingForUser":"Paste SUPABASE_SERVICE_ROLE_KEY into local .env so we can deploy Cloud Run (asia-south1) & Firebase Hosting.","percent":86,"status":"in_progress","codename":"OClockStratos","role":"Google Cloud & Firebase DevOps","avatar":"cloud","currentTask":"Maps + Gemini keys live · awaiting Supabase secret key"}],"milestones":[{"id":"ms-asc","name":"App Store Connect Setup","status":"in_progress","percent":50,"badge":"Drafts Saved · Needs Assets","highlights":["Registered Bundle ID with Sign in with Apple, Push & In-App Purchase capabilities","Saved v0.1.0 listing copy, Navigation/Travel categories, Manual Release & Review Notes","Created Peppiro Plans subscription group (6 plans) + 2 top-up IAPs priced in INR","Created TestFlight internal testing group (Peppiro Pilot Internal)","Captured 5 clean 1320x2868 6.9-inch iPhone App Store screenshots"],"pending":["Upload the 5 captured 6.9-inch screenshots to App Store Connect","Complete App Privacy Nutrition Labels (7 data types in web UI)","Complete Export / App Compliance & Paid Apps / Tax compliance setup","Attach review screenshots for the 6 subscriptions & 2 top-ups","Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"],"waitingForUser":"App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API).","codename":"App Store Connect","role":"Apple Store & TestFlight","avatar":"store_apple","currentTask":"Uploading 6.9\" shots & completing labels"},{"id":"ms-iphone","name":"iPhone Physical Device Install","status":"in_progress","percent":75,"badge":"Live Supabase on Device","highlights":["Created & imported Apple Development signing certificate into Keychain","Created & installed development provisioning profile for test iPhone 15 Pro Max","Installed & verified live Mumbai Supabase-connected Peppiro.app on iPhone 15 Pro Max"],"pending":["Reinstall final build once Cloud Run API_BASE_URL is deployed"],"codename":"iPhone Pilot Device","role":"Physical Hardware Install","avatar":"iphone","currentTask":"Live Supabase on device · awaiting Cloud Run URL"},{"id":"ms-cloud","name":"Supabase & Cloud Run Live Deploy","status":"in_progress","percent":83,"badge":"GCP & Keys Ready · Needs Supabase Key","highlights":["Connected official Supabase MCP to Pro organization","Provisioned Mumbai (ap-south-1) Supabase project & initialized .env","Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes","Created standalone GCP project peppiro","Linked billing to peppiro, enabled GCP/Firebase APIs & synced Maps + Gemini keys to Secret Manager"],"pending":["Add Supabase backend secret key to .env & deploy Cloud Run (asia-south1)"],"waitingForUser":"Paste SUPABASE_SERVICE_ROLE_KEY into local .env to deploy Cloud Run (asia-south1).","codename":"Cloud & APIs Deploy","role":"Supabase + GCP Cloud Run","avatar":"cloud","currentTask":"Maps + Gemini keys live · awaiting Supabase secret key"},{"id":"ms-admin","name":"Admin Web Minimum","status":"in_progress","percent":67,"badge":"Built & Audited · Firebase Confirmed","highlights":["Next.js admin app built & 17/17 Vitest/RTL tests pass","Compiled .next chunk security & zero-PII audit passed (36 files)"],"pending":["Configure Firebase Hosting & deploy admin console (peppiro-admin.web.app)"],"codename":"Admin Web Console","role":"Firebase Hosting (peppiro-admin.web.app)","avatar":"admin","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"ms-play","name":"Google Play Console Setup","status":"pending","percent":0,"badge":"Queued","highlights":[],"pending":["Create Play Console app listing & upload icons/feature graphic","Complete Data Safety & AI-generated content forms","Upload signed AAB to Play Internal Testing track"],"waitingForUser":"Google Play Console: provide Play Console access or release keystore for signed Android AAB.","codename":"Google Play Console","role":"Android Internal Track","avatar":"store_play","currentTask":"Awaiting Play Console access / keystore"},{"id":"ms-pilot","name":"Desk Simulation, Walk Test & 7 PM Car Pilot","status":"pending","percent":0,"badge":"7:00 PM IST Gate","highlights":[],"pending":["Run 3 Chennai GPX routes in iOS Simulator / Android Emulator","Complete 15-minute real-phone walk test","Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"],"codename":"Desk Sim & 7 PM Pilot","role":"Chennai Route Validation","avatar":"car","currentTask":"Queued behind live Cloud Run deploy"}],"postDeployment":[{"id":"agent-12","name":"Agent 12 · Marketing Website","folder":"marketing/website/","badge":"9/9 Tests · Firebase Confirmed","highlights":["Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator","Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config","Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"],"pending":["Configure Firebase Hosting (peppiro.web.app) & deploy marketing/website/"],"percent":75,"status":"in_progress","codename":"OClockAura","role":"Marketing Website Builder","avatar":"website","currentTask":"Firebase Hosting confirmed · queued behind GCP billing"},{"id":"agent-13","name":"Agent 13 · Content & Social Studio","folder":"marketing/content/ · marketing/social/","badge":"100% Kit Ready","highlights":["Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)","Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags","Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts","Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"],"pending":[],"percent":100,"status":"done","codename":"OClockQuill","role":"Content & Social Studio","avatar":"content","currentTask":"Articles, scripts & PNG card studio ready"},{"id":"agent-14","name":"Agent 14 · Sales & Fleet Outreach","folder":"sales/","badge":"100% Playbook Ready","highlights":["Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks","Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard","Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"],"pending":[],"percent":100,"status":"done","codename":"OClockApex","role":"Sales & Fleet Strategist","avatar":"sales","currentTask":"Fleet pitch deck, outreach & ROI calc ready"},{"id":"agent-15","name":"Agent 15 · Market & Trend Intel","folder":"intel/","badge":"7/7 Tests · Briefing Ready","highlights":["Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization","Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing","Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"],"pending":["Activate weekly post-deployment schedule once Cloud Run is live"],"percent":75,"status":"in_progress","codename":"OClockRadar","role":"Market & Trend Analyst","avatar":"intel","currentTask":"Trend briefing & weekly watcher ready"},{"id":"agent-16","name":"Agent 16 · Crash & Store Auto-Reply","folder":"ops/","badge":"14/14 Tests · Mock Verified","highlights":["Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker","Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)","Passed 14/14 ops tests & mock crash/review CLI runs"],"pending":["Connect live store/admin env vars & activate hourly/daily schedule post-deploy"],"percent":75,"status":"in_progress","codename":"OClockPulse","role":"Crash Ops & Review Responder","avatar":"ops","currentTask":"SLO crash digest & store auto-reply ready"}],"leadStatus":"🟢 Keyar is back at the office — clearing action items one by one.","workTimeline":{"dateLabel":"Tue, 15 Dec 2026 (IST)","workStart":"09:39 AM IST","asOf":"05:02 PM IST","elapsedMinutes":442,"actualWorkingMinutes":141,"combinedAgentMinutes":259,"onHoldMinutes":244,"notWorkingMinutes":99,"hours":[{"hour":9,"label":"09–10 AM","status":"working","workingMin":8,"holdMin":13,"idleMin":39,"summary":"Work started 09:39 AM · OClockArchie locked architecture, OpenAPI 3.1 contract & 10-table schema","activeAgents":["agent-1"]},{"hour":10,"label":"10–11 AM","status":"working","workingMin":57,"holdMin":3,"idleMin":0,"summary":"Wave 1 parallel sprint · Backend, Supabase migrations, iOS, Android, QA & App Store setup","activeAgents":["agent-1","agent-2","agent-3","agent-4","agent-5","agent-6"]},{"hour":11,"label":"11–12 PM","status":"working","workingMin":52,"holdMin":8,"idleMin":0,"summary":"Waves 2 & 3 parallel sprint · Admin, QA, Iro AI, Marketing/Sales/Ops, GCP scripts, Mumbai Supabase & iPhone install","activeAgents":["agent-1","agent-4","agent-7","agent-8","agent-9","agent-10","agent-11","agent-12","agent-13","agent-14","agent-15","agent-16","agent-17"]},{"hour":12,"label":"12–01 PM","status":"hold","workingMin":0,"holdMin":60,"idleMin":0,"summary":"On hold · Keyar driving to office; agents paused awaiting instructions","activeAgents":[]},{"hour":13,"label":"01–02 PM","status":"hold","workingMin":6,"holdMin":54,"idleMin":0,"summary":"Keyar returned to office · Status synced & started Item 1 (GCP billing review)","activeAgents":["agent-1"]},{"hour":14,"label":"02–03 PM","status":"idle","workingMin":0,"holdMin":0,"idleMin":60,"summary":"Not working · Afternoon break / no active agent tasks","activeAgents":[]},{"hour":15,"label":"03–04 PM","status":"hold","workingMin":1,"holdMin":59,"idleMin":0,"summary":"Inspected GCP billing accounts & linked projects; waiting for standalone project decision","activeAgents":["agent-1"]},{"hour":16,"label":"04–05 PM","status":"working","workingMin":13,"holdMin":47,"idleMin":0,"summary":"Created standalone GCP project 'peppiro', linked INR billing, enabled 12 APIs, provisioned Maps & Gemini keys + ₹2,000 budget","activeAgents":["agent-1","agent-17"]},{"hour":17,"label":"05–06 PM","status":"working","isCurrent":true,"workingMin":4,"holdMin":0,"idleMin":0,"summary":"Current hour (live) · Adding hourly timeline & per-agent work hours split to dashboard","activeAgents":["agent-1"]}],"agentHours":[{"id":"agent-1","window":"09:39–17:02","workingMin":121,"holdMin":0,"idleMin":321},{"id":"agent-4","window":"10:06–11:35","workingMin":19,"holdMin":396,"idleMin":27},{"id":"agent-9","window":"11:10–11:41","workingMin":19,"holdMin":332,"idleMin":91},{"id":"agent-10","window":"11:10–11:38","workingMin":19,"holdMin":332,"idleMin":91},{"id":"agent-7","window":"11:10–11:24","workingMin":14,"holdMin":337,"idleMin":91},{"id":"agent-5","window":"10:06–10:29","workingMin":13,"holdMin":402,"idleMin":27},{"id":"agent-11","window":"11:10–11:19","workingMin":9,"holdMin":342,"idleMin":91},{"id":"agent-2","window":"10:06–10:14","workingMin":8,"holdMin":407,"idleMin":27},{"id":"agent-6","window":"10:06–10:12","workingMin":6,"holdMin":409,"idleMin":27},{"id":"agent-17","window":"11:34–11:36 & 16:54–16:56","workingMin":5,"holdMin":322,"idleMin":115},{"id":"agent-3","window":"10:06–10:10","workingMin":4,"holdMin":0,"idleMin":438},{"id":"agent-8","window":"11:10–11:14","workingMin":4,"holdMin":347,"idleMin":91},{"id":"agent-12","window":"11:18–11:22","workingMin":4,"holdMin":339,"idleMin":99},{"id":"agent-13","window":"11:18–11:23","workingMin":4,"holdMin":0,"idleMin":438},{"id":"agent-15","window":"11:18–11:22","workingMin":4,"holdMin":339,"idleMin":99},{"id":"agent-14","window":"11:18–11:21","workingMin":3,"holdMin":0,"idleMin":439},{"id":"agent-16","window":"11:18–11:22","workingMin":3,"holdMin":340,"idleMin":99}]}};
     /* FALLBACK_DATA_END */
 
     let currentFilter = 'all';
     let lastData = FALLBACK_DATA;
+    let selectedHour = null;
+    let agentHoursOpen = false;
+
+    function formatMins(mins) {
+      const m = Math.max(0, Math.round(mins || 0));
+      if (m < 60) return `${m}m`;
+      const h = Math.floor(m / 60);
+      const rem = m % 60;
+      return `${h}h ${String(rem).padStart(2, '0')}m`;
+    }
+
+    function hourStatusLabel(status) {
+      if (status === 'working') return 'Working';
+      if (status === 'hold') return 'On Hold';
+      return 'Not Working';
+    }
 
     // Progress and status are strictly derived from completed (highlights) vs remaining (pending) items.
     function computeItem(item) {
@@ -682,9 +999,148 @@
         <span class="pill">Last updated: ${dt}</span>
       `;
 
+      renderTimeline(data);
       renderCards(data.agents || [], 'agents-grid');
       renderCards(data.milestones || [], 'milestones-grid');
       renderCards(data.postDeployment || [], 'postdeploy-grid');
+    }
+
+    function renderTimeline(data) {
+      const tl = data.workTimeline;
+      const card = document.getElementById('timeline-card');
+      if (!tl || !card) {
+        if (card) card.style.display = 'none';
+        return;
+      }
+      card.style.display = 'flex';
+      document.getElementById('timeline-sub').textContent =
+        `${tl.dateLabel} · Work Start: ${tl.workStart} → Now (${tl.asOf}) · Click any hour or the button to inspect agent hours`;
+
+      document.getElementById('timeline-kpis').innerHTML = `
+        <span class="pill kpi-work">🟢 Total Actual Working: ${formatMins(tl.actualWorkingMinutes)}</span>
+        <span class="pill mint">⚡ Combined Agent Effort: ${formatMins(tl.combinedAgentMinutes)} (17 agents)</span>
+        <span class="pill kpi-hold">🟠 On Hold: ${formatMins(tl.onHoldMinutes)}</span>
+        <span class="pill kpi-idle">⚪ Not Working: ${formatMins(tl.notWorkingMinutes)}</span>
+      `;
+
+      const grid = document.getElementById('hourly-grid');
+      grid.innerHTML = (tl.hours || []).map(h => {
+        const tot = Math.max(1, (h.workingMin || 0) + (h.holdMin || 0) + (h.idleMin || 0));
+        const wPct = Math.round(((h.workingMin || 0) / tot) * 100);
+        const hPct = Math.round(((h.holdMin || 0) / tot) * 100);
+        const iPct = Math.max(0, 100 - wPct - hPct);
+        const isSel = selectedHour === h.hour;
+        const activeCount = (h.activeAgents || []).length;
+        return `
+        <button type="button" class="hour-tile ${h.status}${isSel ? ' selected' : ''}" data-hour="${h.hour}" title="${h.summary}">
+          <div class="hour-top">
+            <span>${h.label}</span>
+            ${h.isCurrent ? '<span class="live-badge">Live</span>' : ''}
+          </div>
+          <div class="hour-status">${hourStatusLabel(h.status)}</div>
+          <div class="split-bar" aria-hidden="true">
+            ${wPct ? `<div class="seg-work" style="width:${wPct}%"></div>` : ''}
+            ${hPct ? `<div class="seg-hold" style="width:${hPct}%"></div>` : ''}
+            ${iPct ? `<div class="seg-idle" style="width:${iPct}%"></div>` : ''}
+          </div>
+          <div class="hour-mins">${h.workingMin}m active · ${activeCount} agent${activeCount === 1 ? '' : 's'}</div>
+        </button>`;
+      }).join('');
+
+      grid.querySelectorAll('.hour-tile').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const hr = Number(btn.dataset.hour);
+          if (selectedHour === hr) {
+            selectedHour = null;
+          } else {
+            selectedHour = hr;
+            agentHoursOpen = true;
+          }
+          renderTimeline(lastData);
+        });
+      });
+
+      const hourDetail = document.getElementById('hour-detail');
+      const selObj = (tl.hours || []).find(x => x.hour === selectedHour);
+      if (selObj) {
+        hourDetail.classList.add('visible');
+        hourDetail.innerHTML = `
+          <div><strong>${selObj.label} (${hourStatusLabel(selObj.status)}):</strong> ${selObj.summary}</div>
+          <button type="button" class="clear-hour-btn" id="clear-hour-btn">Show all 17 agents</button>
+        `;
+        document.getElementById('clear-hour-btn').addEventListener('click', () => {
+          selectedHour = null;
+          renderTimeline(lastData);
+        });
+      } else {
+        hourDetail.classList.remove('visible');
+        hourDetail.innerHTML = '';
+      }
+
+      const toggleBtn = document.getElementById('timeline-toggle-btn');
+      const panel = document.getElementById('agent-hours-panel');
+      toggleBtn.setAttribute('aria-expanded', agentHoursOpen ? 'true' : 'false');
+      toggleBtn.textContent = agentHoursOpen ? 'Hide Agent Hours & Split' : 'View Agent Hours & Split';
+      panel.classList.toggle('open', agentHoursOpen);
+
+      if (!agentHoursOpen) return;
+
+      const allAgentsMap = new Map(
+        [...(data.agents || []), ...(data.postDeployment || [])].map(a => [a.id, computeItem(a)])
+      );
+      let rows = tl.agentHours || [];
+      if (selObj && (selObj.activeAgents || []).length) {
+        const allow = new Set(selObj.activeAgents);
+        rows = rows.filter(r => allow.has(r.id));
+        document.getElementById('agent-hours-title').textContent = `Agents Active in ${selObj.label}`;
+        document.getElementById('agent-hours-badge').textContent = `${rows.length} active agent${rows.length === 1 ? '' : 's'}`;
+      } else if (selObj) {
+        rows = [];
+        document.getElementById('agent-hours-title').textContent = `Agents Active in ${selObj.label}`;
+        document.getElementById('agent-hours-badge').textContent = `0 active (${hourStatusLabel(selObj.status)})`;
+      } else {
+        document.getElementById('agent-hours-title').textContent = `Total Hours & Progress Split by Agent (${rows.length} Agents)`;
+        document.getElementById('agent-hours-badge').textContent = `Combined Effort: ${formatMins(tl.combinedAgentMinutes)}`;
+      }
+
+      const hoursGrid = document.getElementById('agent-hours-grid');
+      if (!rows.length) {
+        hoursGrid.innerHTML = `<div class="agent-hour-row"><div class="agent-hour-role">No agents ran during ${selObj ? selObj.label : 'this window'} (${selObj ? selObj.summary : ''}).</div></div>`;
+        return;
+      }
+
+      const totalEffort = Math.max(1, tl.combinedAgentMinutes || 1);
+      hoursGrid.innerHTML = rows.map(r => {
+        const ag = allAgentsMap.get(r.id) || { codename: r.id, name: r.id, role: '', avatar: 'architect', done: 0, total: 0, percent: 0 };
+        const tot = Math.max(1, (r.workingMin || 0) + (r.holdMin || 0) + (r.idleMin || 0));
+        const wPct = Math.max(1, Math.round(((r.workingMin || 0) / tot) * 100));
+        const hPct = Math.round(((r.holdMin || 0) / tot) * 100);
+        const iPct = Math.max(0, 100 - wPct - hPct);
+        const sharePct = Math.max(1, Math.round(((r.workingMin || 0) / totalEffort) * 100));
+        const svg = AVATAR_SVGS[ag.avatar] || AVATAR_SVGS.architect;
+        return `
+        <div class="agent-hour-row">
+          <div class="agent-hour-top">
+            <div class="agent-hour-id">
+              <div class="mini-avatar" aria-hidden="true">${svg}</div>
+              <div style="min-width:0">
+                <div class="agent-hour-name">${ag.codename || ag.name}</div>
+                <div class="agent-hour-role">${ag.role || ag.name}</div>
+              </div>
+            </div>
+            <div class="agent-hour-dur">${formatMins(r.workingMin)}</div>
+          </div>
+          <div class="split-bar" aria-label="Working ${r.workingMin}m, On Hold ${r.holdMin}m, Not Working ${r.idleMin}m">
+            <div class="seg-work" style="width:${wPct}%"></div>
+            ${hPct ? `<div class="seg-hold" style="width:${hPct}%"></div>` : ''}
+            ${iPct ? `<div class="seg-idle" style="width:${iPct}%"></div>` : ''}
+          </div>
+          <div class="agent-hour-meta">
+            <span>🟢 ${formatMins(r.workingMin)} work · 🟠 ${formatMins(r.holdMin)} hold · ⚪ ${formatMins(r.idleMin)} idle</span>
+            <span>${r.window} · ${sharePct}% effort · Tasks ${ag.done}/${ag.total} (${ag.percent}%)</span>
+          </div>
+        </div>`;
+      }).join('');
     }
 
     async function loadStatus() {
@@ -723,6 +1179,10 @@
       setTimeout(() => t.classList.remove('show'), 2200);
     });
 
+    document.getElementById('timeline-toggle-btn').addEventListener('click', () => {
+      agentHoursOpen = !agentHoursOpen;
+      renderTimeline(lastData);
+    });
     document.getElementById('refresh-btn').addEventListener('click', loadStatus);
     loadStatus();
   </script>
