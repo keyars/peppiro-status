@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:00:00+05:30",
+  "updatedAt": "2026-12-15T11:12:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -40,19 +40,18 @@
       "id": "agent-3",
       "name": "Agent 3 · Database & Security",
       "folder": "supabase/",
-      "status": "in_progress",
-      "percent": 67,
-      "badge": "66 pgTAP Assertions Ready",
+      "status": "done",
+      "percent": 100,
+      "badge": "Live in Mumbai · Verified",
       "highlights": [
         "Wrote 3 SQL migrations for all 10 tables + pgvector HNSW index",
         "Configured strict RLS policies & append-only immutability triggers",
         "Implemented transactional spend_credits, refund_credits, grant_credits & match_memories RPCs",
-        "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)"
+        "Seeded plans table and wrote 66 pgTAP assertions (including concurrency race test)",
+        "Provisioned Mumbai (ap-south-1) Supabase project and applied all 3 migrations + plans seed",
+        "Verified 10 RLS tables, 5 seeded plans, live FIFO/refund RPC smoke test & security advisors"
       ],
-      "pending": [
-        "Apply migrations & plans seed to Mumbai Supabase project",
-        "Run live SQL/pgTAP & security advisors verification"
-      ]
+      "pending": []
     },
     {
       "id": "agent-4",
@@ -108,6 +107,81 @@
         "Run live API, 40-prompt & 50-genuine suite against Cloud Run",
         "Install k6 & run 20-VU 5-minute load test"
       ]
+    },
+    {
+      "id": "agent-7",
+      "name": "Agent 7 · Web Admin Builder",
+      "folder": "admin/",
+      "badge": "Building Now",
+      "highlights": [
+        "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture"
+      ],
+      "pending": [
+        "Build live /login & / dashboard matching AdminLogin & AdminDashboard designs",
+        "Configure CSP/security headers, Netlify deploy config & run Vitest suite"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-8",
+      "name": "Agent 8 · Admin Security QA",
+      "folder": "tests/admin-qa/",
+      "badge": "Auditing Now",
+      "highlights": [
+        "Defined 401/403/200 RBAC, zero-PII & bundle security audit plan"
+      ],
+      "pending": [
+        "Run backend /admin/v1/metrics security & privacy leak tests",
+        "Run static & bundle security audit on admin/ build"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-9",
+      "name": "Agent 9 · iOS Deep QA & Shots",
+      "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
+      "badge": "Testing Now",
+      "highlights": [
+        "Expanded UI journey & App Store 6.9-inch screenshot capture plan"
+      ],
+      "pending": [
+        "Run expanded XCUITests & Info.plist security/design audit",
+        "Capture 5 clean 1320x2868 App Store screenshots & write IOS_QA_REPORT.md"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-10",
+      "name": "Agent 10 · Android Deep QA",
+      "folder": "android/.../qa/ · tests/android-qa/",
+      "badge": "Testing Now",
+      "highlights": [
+        "Defined Android drive-mode, Rule 6, Maps URI & manifest security QA plan"
+      ],
+      "pending": [
+        "Run expanded Robolectric/Compose QA tests & lintDebug",
+        "Write ANDROID_QA_REPORT.md with findings & AVD status"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-11",
+      "name": "Agent 11 · Iro Human-Emotion AI",
+      "folder": "backend/src/prompts/ · tests/conversation/",
+      "badge": "Training & Simulating",
+      "highlights": [
+        "Designed 8 human emotion states, 6-mood mapping & EN/HI/TA code-switching persona"
+      ],
+      "pending": [
+        "Upgrade Gemini Call 1 & Call 2 prompts with natural passenger-seat warmth & brevity guards",
+        "Run 80-scenario human-emotion & multi-language simulation & write SIMULATION_REPORT.md"
+      ],
+      "percent": 33,
+      "status": "in_progress"
     }
   ],
   "milestones": [
@@ -150,26 +224,28 @@
       "id": "ms-cloud",
       "name": "Supabase & Cloud Run Live Deploy",
       "status": "in_progress",
-      "percent": 25,
-      "badge": "Upgrading Org",
+      "percent": 75,
+      "badge": "Supabase Live · Needs Backend Keys",
       "highlights": [
-        "Connected official Supabase MCP to organization"
+        "Connected official Supabase MCP to Pro organization",
+        "Provisioned Mumbai (ap-south-1) Supabase project & initialized .env",
+        "Applied all migrations, 5-plan seed, live RPC smoke test & security advisor fixes"
       ],
       "pending": [
-        "Upgrade Supabase org to Pro & create Mumbai (ap-south-1) project",
-        "Apply 3 migrations + plans seed & run security advisors",
-        "Deploy Cloud Run (asia-south1) with Secret Manager keys"
+        "Add SUPABASE_SERVICE_ROLE_KEY, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
       ]
     },
     {
       "id": "ms-admin",
       "name": "Admin Web Minimum",
-      "status": "pending",
-      "percent": 0,
-      "badge": "Queued",
-      "highlights": [],
+      "status": "in_progress",
+      "percent": 33,
+      "badge": "Building & Auditing",
+      "highlights": [
+        "Agent 7 & Agent 8 active in parallel on admin/ and tests/admin-qa/"
+      ],
       "pending": [
-        "Build Next.js sign-in + pilot dashboard (GET /admin/v1/metrics)",
+        "Finish Next.js build + security audit",
         "Deploy admin web to Netlify (admin.peppiro.app)"
       ]
     },
