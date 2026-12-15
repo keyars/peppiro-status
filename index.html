@@ -92,6 +92,59 @@
     .pill.mint { background: var(--open-bg); color: var(--mint); }
     .pill.peach { background: var(--peach-bg); color: var(--peach); }
     .pill.lavender { background: rgba(201,184,255,0.18); color: var(--lavender); }
+    .pill.danger { background: rgba(255,180,196,0.16); color: var(--danger); }
+    .waiting-spotlight {
+      background: linear-gradient(135deg, rgba(255,180,196,0.12), rgba(255,194,168,0.08));
+      border: 1.5px solid rgba(255,180,196,0.55);
+      border-radius: 30px;
+      padding: 20px 24px;
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .waiting-spotlight.visible { display: flex; }
+    .waiting-spotlight h2 {
+      margin: 0;
+      font-family: 'Baloo 2', system-ui, sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--danger);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .waiting-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .waiting-item {
+      background: rgba(42,36,64,0.72);
+      border: 1px solid rgba(255,180,196,0.28);
+      border-radius: 18px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      line-height: 1.4;
+      color: var(--soft);
+    }
+    .waiting-item strong {
+      display: block;
+      color: var(--danger);
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+    .waiting-banner {
+      background: rgba(255,180,196,0.12);
+      border: 1px solid rgba(255,180,196,0.45);
+      border-radius: 16px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #FFDCE4;
+    }
+    .waiting-banner strong {
+      color: var(--danger);
+    }
     .actions {
       display: flex;
       gap: 10px;
@@ -325,10 +378,16 @@
       <div class="meta-row" id="updated-row"></div>
     </section>
 
+    <section class="waiting-spotlight" id="waiting-spotlight" aria-live="polite">
+      <h2>⏳ Waiting for Your Instruction (<span id="waiting-count">0</span>)</h2>
+      <div class="waiting-list" id="waiting-list"></div>
+    </section>
+
     <div class="toolbar">
-      <h2 class="section-title">Engineering Agents (1–6)</h2>
+      <h2 class="section-title">Engineering &amp; QA Agents (1–11)</h2>
       <div class="filters" role="tablist" aria-label="Filter status">
         <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="waiting" type="button">Needs You</button>
         <button class="filter-btn" data-filter="done" type="button">Done</button>
         <button class="filter-btn" data-filter="in_progress" type="button">In Progress</button>
         <button class="filter-btn" data-filter="pending" type="button">Up Next</button>
@@ -341,6 +400,11 @@
     </div>
     <div class="grid" id="milestones-grid"></div>
 
+    <div class="toolbar">
+      <h2 class="section-title">Post-Deployment Growth, Sales &amp; Ops Agents (12–16)</h2>
+    </div>
+    <div class="grid" id="postdeploy-grid"></div>
+
     <footer>
       Peppiro · Playful Pastel Build Dashboard · Public-safe summary (zero credentials or user data)
     </footer>
@@ -352,7 +416,7 @@
     const FALLBACK_DATA = {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:12:00+05:30",
+  "updatedAt": "2026-12-15T11:22:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -478,15 +542,17 @@
       "id": "agent-8",
       "name": "Agent 8 · Admin Security QA",
       "folder": "tests/admin-qa/",
-      "badge": "Auditing Now",
+      "badge": "7/7 API Tests · Source Audited",
       "highlights": [
-        "Defined 401/403/200 RBAC, zero-PII & bundle security audit plan"
+        "Built admin-api-security.test.mjs & audit-admin-web.mjs",
+        "Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)",
+        "Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)"
       ],
       "pending": [
-        "Run backend /admin/v1/metrics security & privacy leak tests",
-        "Run static & bundle security audit on admin/ build"
+        "Scan compiled admin/.next/ client chunks once Agent 7 build completes",
+        "Run against live Cloud Run URL once deployed"
       ],
-      "percent": 33,
+      "percent": 60,
       "status": "in_progress"
     },
     {
@@ -523,16 +589,18 @@
       "id": "agent-11",
       "name": "Agent 11 · Iro Human-Emotion AI",
       "folder": "backend/src/prompts/ · tests/conversation/",
-      "badge": "Training & Simulating",
+      "badge": "34/34 Tests · 80/80 Sim Pass",
       "highlights": [
-        "Designed 8 human emotion states, 6-mood mapping & EN/HI/TA code-switching persona"
+        "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts)",
+        "Added authentic EN-IN, HI-IN & TA-IN conversational warmth & anti-cliché guards",
+        "Passed 34/34 backend tests + 80/80 human-emotion & multi-language mock simulation"
       ],
       "pending": [
-        "Upgrade Gemini Call 1 & Call 2 prompts with natural passenger-seat warmth & brevity guards",
-        "Run 80-scenario human-emotion & multi-language simulation & write SIMULATION_REPORT.md"
+        "Run 80-scenario simulation in --mode=live once GEMINI_API_KEY is added"
       ],
-      "percent": 33,
-      "status": "in_progress"
+      "percent": 75,
+      "status": "in_progress",
+      "waitingForUser": "Needs GEMINI_API_KEY in local .env to run the live 80-scenario Gemini 2.5 Flash-Lite benchmark."
     }
   ],
   "milestones": [
@@ -554,7 +622,8 @@
         "Complete Export / App Compliance & Paid Apps / Tax compliance setup",
         "Attach review screenshots for the 6 subscriptions & 2 top-ups",
         "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
-      ]
+      ],
+      "waitingForUser": "App Store Connect: complete 7 App Privacy Nutrition Labels & Export/Paid Apps Compliance in web UI (no Apple API)."
     },
     {
       "id": "ms-iphone",
@@ -584,7 +653,8 @@
       ],
       "pending": [
         "Add SUPABASE_SERVICE_ROLE_KEY, GOOGLE_MAPS_API_KEY & GEMINI_API_KEY and deploy Cloud Run (asia-south1)"
-      ]
+      ],
+      "waitingForUser": "Google Cloud & APIs: approve installing gcloud CLI + sign in (or add SUPABASE_SERVICE_ROLE_KEY, GOOGLE_MAPS_API_KEY, GEMINI_API_KEY to local .env) so Cloud Run deploys."
     },
     {
       "id": "ms-admin",
@@ -598,7 +668,8 @@
       "pending": [
         "Finish Next.js build + security audit",
         "Deploy admin web to Netlify (admin.peppiro.app)"
-      ]
+      ],
+      "waitingForUser": "Netlify: confirm Netlify access when ready to deploy admin.peppiro.app & peppiro.app."
     },
     {
       "id": "ms-play",
@@ -611,7 +682,8 @@
         "Create Play Console app listing & upload icons/feature graphic",
         "Complete Data Safety & AI-generated content forms",
         "Upload signed AAB to Play Internal Testing track"
-      ]
+      ],
+      "waitingForUser": "Google Play Console: provide Play Console access or release keystore for signed Android AAB."
     },
     {
       "id": "ms-pilot",
@@ -625,6 +697,83 @@
         "Complete 15-minute real-phone walk test",
         "Pass 7:00 PM IST go/no-go checklist & 45-minute car pilot"
       ]
+    }
+  ],
+  "postDeployment": [
+    {
+      "id": "agent-12",
+      "name": "Agent 12 · Marketing Website",
+      "folder": "marketing/website/",
+      "badge": "Building Now",
+      "highlights": [
+        "Scoped peppiro.app Playful Pastel site with interactive Iro voice demo & pricing toggle"
+      ],
+      "pending": [
+        "Build responsive pages, interactive EN/HI/TA demo & linked privacy/terms",
+        "Run link/SEO/security validation & prepare Netlify deploy"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-13",
+      "name": "Agent 13 · Content & Social Studio",
+      "folder": "marketing/content/ · marketing/social/",
+      "badge": "Writing Now",
+      "highlights": [
+        "Outlined 3 SEO articles, 2 case-study blueprints & 30-day multi-channel launch plan"
+      ],
+      "pending": [
+        "Write launch blog articles, case studies, X/LinkedIn/Reels/Shorts packs",
+        "Build interactive Social Media Toolkit (UTM + Canvas quote-card PNG exporter)"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-14",
+      "name": "Agent 14 · Sales & Fleet Outreach",
+      "folder": "sales/",
+      "badge": "Building Playbook",
+      "highlights": [
+        "Mapped B2B Fleet Plan (INR 349 / $7.99/driver) value prop & objection matrix"
+      ],
+      "pending": [
+        "Create 12-slide Fleet pitch deck, email/WhatsApp/LinkedIn outreach & demo script",
+        "Build interactive Playful Pastel Fleet ROI calculator"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-15",
+      "name": "Agent 15 · Market & Trend Intel",
+      "folder": "intel/",
+      "badge": "Analyzing Now",
+      "highlights": [
+        "Defined CarPlay/Android Auto policy, India voice-AI & Google/Gemini cost benchmarks"
+      ],
+      "pending": [
+        "Write MARKET_TRENDS.md, competitor matrix & generate-briefing.mjs",
+        "Configure weekly post-deployment trend monitoring schedule"
+      ],
+      "percent": 33,
+      "status": "in_progress"
+    },
+    {
+      "id": "agent-16",
+      "name": "Agent 16 · Crash & Store Auto-Reply",
+      "folder": "ops/",
+      "badge": "Building Ops",
+      "highlights": [
+        "Designed SLO crash digest & 4-5 star auto-reply / 1-3 star human-escalation policy"
+      ],
+      "pending": [
+        "Implement crash-digest.mjs & review-responder.mjs (App Store + Play Store)",
+        "Run ops unit tests & mock review triage simulation"
+      ],
+      "percent": 33,
+      "status": "in_progress"
     }
   ]
 };
@@ -657,7 +806,11 @@
     function renderCards(items, containerId) {
       const el = document.getElementById(containerId);
       const computed = items.map(computeItem);
-      const filtered = currentFilter === 'all' ? computed : computed.filter(i => i.status === currentFilter);
+      const filtered = currentFilter === 'all'
+        ? computed
+        : (currentFilter === 'waiting'
+          ? computed.filter(i => Boolean(i.waitingForUser))
+          : computed.filter(i => i.status === currentFilter));
       if (!filtered.length) {
         el.innerHTML = '<div class="card"><p style="margin:0;color:var(--muted)">No items match this filter.</p></div>';
         return;
@@ -670,10 +823,11 @@
               ${item.folder ? `<span class="folder">${item.folder}</span>` : ''}
             </div>
             <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
-              ${statusPill(item.status)}
+              ${item.waitingForUser ? '<span class="pill danger">⏳ Needs You</span>' : statusPill(item.status)}
               ${item.badge ? `<span class="pill" style="font-size:12px">${item.badge}</span>` : ''}
             </div>
           </div>
+          ${item.waitingForUser ? `<div class="waiting-banner"><strong>Waiting for your instruction:</strong> ${item.waitingForUser}</div>` : ''}
           <div class="progress-row">
             <div class="track"><div class="${barClass(item.status)}" style="width:${item.percent}%"></div></div>
             <span class="pct-label" style="min-width:86px">${item.done}/${item.total} · ${item.percent}%</span>
@@ -691,7 +845,11 @@
       document.getElementById('proj-title').textContent = data.project;
       document.getElementById('proj-sub').textContent = data.tagline;
 
-      const all = [...(data.agents || []), ...(data.milestones || [])].map(computeItem);
+      const all = [
+        ...(data.agents || []),
+        ...(data.milestones || []),
+        ...(data.postDeployment || [])
+      ].map(computeItem);
       const sumDone = all.reduce((s, x) => s + x.done, 0);
       const sumPend = all.reduce((s, x) => s + x.pend, 0);
       const sumTotal = sumDone + sumPend;
@@ -699,6 +857,7 @@
       const doneCount = all.filter(x => x.status === 'done').length;
       const progCount = all.filter(x => x.status === 'in_progress').length;
       const pendCount = all.filter(x => x.status === 'pending').length;
+      const waitingItems = all.filter(x => Boolean(x.waitingForUser));
 
       document.getElementById('overall-pct').textContent = `${pct}%`;
       document.getElementById('overall-fill').style.width = `${pct}%`;
@@ -707,7 +866,22 @@
         <span class="pill mint">✓ ${doneCount} Done</span>
         <span class="pill peach">● ${progCount} In Progress</span>
         <span class="pill lavender">○ ${pendCount} Queued</span>
+        ${waitingItems.length ? `<span class="pill danger">⏳ ${waitingItems.length} Needs You</span>` : ''}
       `;
+
+      const spotlight = document.getElementById('waiting-spotlight');
+      if (waitingItems.length) {
+        spotlight.classList.add('visible');
+        document.getElementById('waiting-count').textContent = String(waitingItems.length);
+        document.getElementById('waiting-list').innerHTML = waitingItems.map(w => `
+          <div class="waiting-item">
+            <strong>${w.name}</strong>
+            ${w.waitingForUser}
+          </div>
+        `).join('');
+      } else {
+        spotlight.classList.remove('visible');
+      }
 
       const dt = data.updatedAt ? new Date(data.updatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) : 'Just now';
       document.getElementById('updated-row').innerHTML = `
@@ -717,6 +891,7 @@
 
       renderCards(data.agents || [], 'agents-grid');
       renderCards(data.milestones || [], 'milestones-grid');
+      renderCards(data.postDeployment || [], 'postdeploy-grid');
     }
 
     async function loadStatus() {
@@ -737,6 +912,7 @@
         currentFilter = btn.dataset.filter;
         renderCards(lastData.agents || [], 'agents-grid');
         renderCards(lastData.milestones || [], 'milestones-grid');
+        renderCards(lastData.postDeployment || [], 'postdeploy-grid');
       });
     });
 
