@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T23:57:35+05:30",
+  "updatedAt": "2026-12-16T00:01:02+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -11,10 +11,22 @@
       "percent": 100,
       "badge": "Approved & Locked",
       "highlights": [
-        "Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens",
-        "Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)",
-        "Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)",
-        "Created cross-agent change request log (docs/requests.md)"
+        {
+          "text": "Extended PROJECT_BRIEF.md with scope, agent map, credit rules & Playful Pastel tokens",
+          "completedAt": "2026-12-15T09:42:00+05:30"
+        },
+        {
+          "text": "Wrote & validated OpenAPI 3.1 contract (shared/api-contract.yaml, 11 operations)",
+          "completedAt": "2026-12-15T09:48:00+05:30"
+        },
+        {
+          "text": "Designed 10-table Postgres + pgvector + RLS + FIFO ledger spec (docs/schema.md)",
+          "completedAt": "2026-12-15T09:54:00+05:30"
+        },
+        {
+          "text": "Created cross-agent change request log (docs/requests.md)",
+          "completedAt": "2026-12-15T09:58:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "OClockArchie",
@@ -22,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 224446237,
-        "freshPlusOutput": 16471133,
+        "totalTokens": 227182488,
+        "freshPlusOutput": 16545223,
         "totalPct": 68.7,
         "freshPct": 62,
         "cacheHitPct": 93.1,
-        "turns": 806
+        "turns": 815
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -40,11 +52,26 @@
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
-        "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations on Cloud Run (asia-south1)",
-        "Migrated 100% from Supabase to firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 44/44 Vitest pass",
-        "Shipped OClockMargin optimizations: 0.1-credit chat/where_am_i, 0-credit trip_context follow-ups, Maps TTL caches & static prompt caching",
-        "Deployed peppiro-api-00004-r7v live: /health HTTP 200 (db=ok) & 10/10 live E2E checks PASS",
-        "Fixed isPlaceFollowUpQuestion regex & EN/HI/TA memoryAction (iroPersona/gemini/ask.ts), verified 52/52 Vitest, Call 1=280 / Call 2=245 static tokens, deployed peppiro-api-00006-8pg & passed 7/7 live prompts"
+        {
+          "text": "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations on Cloud Run (asia-south1)",
+          "completedAt": "2026-12-15T10:25:00+05:30"
+        },
+        {
+          "text": "Migrated 100% from Supabase to firebase-admin (Firestore transactions, Auth ID tokens, vector search) — 44/44 Vitest pass",
+          "completedAt": "2026-12-15T19:20:00+05:30"
+        },
+        {
+          "text": "Shipped OClockMargin optimizations: 0.1-credit chat/where_am_i, 0-credit trip_context follow-ups, Maps TTL caches & static prompt caching",
+          "completedAt": "2026-12-15T20:32:00+05:30"
+        },
+        {
+          "text": "Deployed peppiro-api-00004-r7v live: /health HTTP 200 (db=ok) & 10/10 live E2E checks PASS",
+          "completedAt": "2026-12-15T20:42:00+05:30"
+        },
+        {
+          "text": "Fixed isPlaceFollowUpQuestion regex & EN/HI/TA memoryAction (iroPersona/gemini/ask.ts), verified 52/52 Vitest, Call 1=280 / Call 2=245 static tokens, deployed peppiro-api-00006-8pg & passed 7/7 live prompts",
+          "completedAt": "2026-12-15T23:56:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "OClockBolt",
@@ -70,10 +97,22 @@
       "percent": 100,
       "badge": "Firestore LIVE (asia-south1) · Rules & Vector Index Active",
       "highlights": [
-        "Provisioned Firestore Native DB (default) in asia-south1 (Mumbai)",
-        "Deployed deny-all firestore.rules so all reads/writes go strictly through Cloud Run IAM",
-        "Built active 768-dim cosine vector index on memories & seeded all 5 subscription plans",
-        "Initialized Firebase Identity Toolkit Auth, enabled Apple + Email Sign-In & seeded owner in admin_users"
+        {
+          "text": "Provisioned Firestore Native DB (default) in asia-south1 (Mumbai)",
+          "completedAt": "2026-12-15T18:55:00+05:30"
+        },
+        {
+          "text": "Deployed deny-all firestore.rules so all reads/writes go strictly through Cloud Run IAM",
+          "completedAt": "2026-12-15T19:02:00+05:30"
+        },
+        {
+          "text": "Built active 768-dim cosine vector index on memories & seeded all 5 subscription plans",
+          "completedAt": "2026-12-15T19:10:00+05:30"
+        },
+        {
+          "text": "Initialized Firebase Identity Toolkit Auth, enabled Apple + Email Sign-In & seeded owner in admin_users",
+          "completedAt": "2026-12-15T20:15:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "OClockVault",
@@ -83,7 +122,7 @@
       "tokenStats": {
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
-        "totalPct": 1,
+        "totalPct": 0.9,
         "freshPct": 1.9,
         "cacheHitPct": 86.4,
         "turns": 44
@@ -99,9 +138,18 @@
       "percent": 80,
       "badge": "9/9 Xcode Tests · Installed on iPhone",
       "highlights": [
-        "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off + gated CarPlaySceneDelegate",
-        "Migrated AuthService, AppConfig, String UIDs & Info.plist to Firebase Auth REST + live Cloud Run URL",
-        "Fixed OutOfCreditsView (.verifiedCapReached copy) + PlansView (0.1 credit legend) & reinstalled onto Keyar test iPhone"
+        {
+          "text": "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off + gated CarPlaySceneDelegate",
+          "completedAt": "2026-12-15T10:48:00+05:30"
+        },
+        {
+          "text": "Migrated AuthService, AppConfig, String UIDs & Info.plist to Firebase Auth REST + live Cloud Run URL",
+          "completedAt": "2026-12-15T19:28:00+05:30"
+        },
+        {
+          "text": "Fixed OutOfCreditsView (.verifiedCapReached copy) + PlansView (0.1 credit legend) & reinstalled onto Keyar test iPhone",
+          "completedAt": "2026-12-15T21:18:00+05:30"
+        }
       ],
       "pending": [
         "Request Apple CarPlay entitlement & enable CARPLAY_ENABLED",
@@ -132,9 +180,18 @@
       "percent": 75,
       "badge": "35/35 Gradle Tests · Firebase Auth & Live URL Wired",
       "highlights": [
-        "Built Kotlin + Jetpack Compose drive-mode app with Credential Manager & spoken-Yes Maps fix",
-        "Migrated AuthRepository, AppContainer, build.gradle.kts & local.properties to Firebase Auth REST + live Cloud Run URL",
-        "Passed 35/35 Gradle unit tests (0 failures, 0 skipped) & updated MockWebServer Firebase Auth tests"
+        {
+          "text": "Built Kotlin + Jetpack Compose drive-mode app with Credential Manager & spoken-Yes Maps fix",
+          "completedAt": "2026-12-15T10:45:00+05:30"
+        },
+        {
+          "text": "Migrated AuthRepository, AppContainer, build.gradle.kts & local.properties to Firebase Auth REST + live Cloud Run URL",
+          "completedAt": "2026-12-15T19:32:00+05:30"
+        },
+        {
+          "text": "Passed 35/35 Gradle unit tests (0 failures, 0 skipped) & updated MockWebServer Firebase Auth tests",
+          "completedAt": "2026-12-15T19:40:00+05:30"
+        }
       ],
       "pending": [
         "Sign release APK & AAB with production keystore"
@@ -146,8 +203,8 @@
       "tokenStats": {
         "totalTokens": 6742259,
         "freshPlusOutput": 730471,
-        "totalPct": 2.1,
-        "freshPct": 2.8,
+        "totalPct": 2,
+        "freshPct": 2.7,
         "cacheHitPct": 90.9,
         "turns": 44
       },
@@ -162,11 +219,26 @@
       "percent": 100,
       "badge": "50/50 Genuine · 5,646 Load · 32/40 Prompts",
       "highlights": [
-        "Executed 10-step live Firebase + Cloud Run E2E QA suite (real Chennai Porur Geocode, Places gas station, Maps yes, location-off chat & /v1/account/delete)",
-        "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park), App Store / Play graphics, privacy labels & privacy/terms pages",
-        "50/50 Genuine-Answers PASS against live Cloud Run (p50 1,730 ms, 42 real open places, 0 fabricated ratings)",
-        "5,646/5,646 Node 20-VU Load PASS (75.03 RPS, p50 57 ms, p95 123 ms, 0.000% errors) & cleaned up all 16 test users",
-        "32/40 EN/HI/TA Prompts PASS (p50 1,461 ms) & caught 2 backend bugs in ask.ts (highly-rated follow-up regex & memoryAction)"
+        {
+          "text": "Executed 10-step live Firebase + Cloud Run E2E QA suite (real Chennai Porur Geocode, Places gas station, Maps yes, location-off chat & /v1/account/delete)",
+          "completedAt": "2026-12-15T19:48:00+05:30"
+        },
+        {
+          "text": "Generated 3 Chennai GPX 1.1 drive routes (Porur <-> DLF IT Park), App Store / Play graphics, privacy labels & privacy/terms pages",
+          "completedAt": "2026-12-15T10:52:00+05:30"
+        },
+        {
+          "text": "50/50 Genuine-Answers PASS against live Cloud Run (p50 1,730 ms, 42 real open places, 0 fabricated ratings)",
+          "completedAt": "2026-12-15T23:38:00+05:30"
+        },
+        {
+          "text": "5,646/5,646 Node 20-VU Load PASS (75.03 RPS, p50 57 ms, p95 123 ms, 0.000% errors) & cleaned up all 16 test users",
+          "completedAt": "2026-12-15T23:38:20+05:30"
+        },
+        {
+          "text": "32/40 EN/HI/TA Prompts PASS (p50 1,461 ms) & caught 2 backend bugs in ask.ts (highly-rated follow-up regex & memoryAction)",
+          "completedAt": "2026-12-15T23:38:40+05:30"
+        }
       ],
       "pending": [],
       "codename": "OClockScout",
@@ -176,7 +248,7 @@
       "tokenStats": {
         "totalTokens": 5724960,
         "freshPlusOutput": 584471,
-        "totalPct": 1.8,
+        "totalPct": 1.7,
         "freshPct": 2.2,
         "cacheHitPct": 91.3,
         "turns": 65
@@ -190,10 +262,22 @@
       "folder": "admin/",
       "badge": "Admin v2 LIVE · 17/17 Admin + 50/50 API Tests",
       "highlights": [
-        "Migrated Peppiro Admin to Firebase Auth + static export on Firebase Hosting (peppiro-admin.web.app)",
-        "Isolated Super Admin Email + Password login (removed Google button, provisioned admin@peppiro.app owner)",
-        "Fixed auth/invalid-credential raw error banner -> friendly message + added Show/Hide password toggle (17/17 Vitest pass)",
-        "Built & deployed 100% dynamic 5-section Admin v2 (Overview, Users, Plans >=80% Guard, Broadcasts, Finance/CSV Exports) with Today/Week/Month/Overall toggle on Firebase Hosting & Cloud Run peppiro-api-00005-sjc (17/17 Admin + 50/50 Backend)"
+        {
+          "text": "Migrated Peppiro Admin to Firebase Auth + static export on Firebase Hosting (peppiro-admin.web.app)",
+          "completedAt": "2026-12-15T19:35:00+05:30"
+        },
+        {
+          "text": "Isolated Super Admin Email + Password login (removed Google button, provisioned admin@peppiro.app owner)",
+          "completedAt": "2026-12-15T20:18:00+05:30"
+        },
+        {
+          "text": "Fixed auth/invalid-credential raw error banner -> friendly message + added Show/Hide password toggle (17/17 Vitest pass)",
+          "completedAt": "2026-12-15T20:25:00+05:30"
+        },
+        {
+          "text": "Built & deployed 100% dynamic 5-section Admin v2 (Overview, Users, Plans >=80% Guard, Broadcasts, Finance/CSV Exports) with Today/Week/Month/Overall toggle on Firebase Hosting & Cloud Run peppiro-api-00005-sjc (17/17 Admin + 50/50 Backend)",
+          "completedAt": "2026-12-15T23:38:15+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -205,8 +289,8 @@
       "tokenStats": {
         "totalTokens": 11084890,
         "freshPlusOutput": 1131904,
-        "totalPct": 3.4,
-        "freshPct": 4.3,
+        "totalPct": 3.3,
+        "freshPct": 4.2,
         "cacheHitPct": 91.1,
         "turns": 69
       },
@@ -219,9 +303,18 @@
       "folder": "admin/__tests__/",
       "badge": "Admin v2 QA PASS · 17/17 + 12/12 Live 200",
       "highlights": [
-        "Audited CSP headers, X-Frame-Options DENY & 403 unauthorized non-admin auto-signout",
-        "Verified live Chromium QA on peppiro-admin.web.app/login: 0 Google buttons, Show/Hide password toggle, friendly wrong-password banner, live /admin/v1/metrics HTTP 200 & sign-out",
-        "Verified Admin v2 live on peppiro-admin.web.app: 17/17 Vitest, strict CSP/HSTS/DENY headers, 5/5 401 & non-admin 403 auto-signout, 12/12 live HTTP 200 across all 5 sections + 4 time toggles (0 JS errors, clean cleanup)"
+        {
+          "text": "Audited CSP headers, X-Frame-Options DENY & 403 unauthorized non-admin auto-signout",
+          "completedAt": "2026-12-15T11:32:00+05:30"
+        },
+        {
+          "text": "Verified live Chromium QA on peppiro-admin.web.app/login: 0 Google buttons, Show/Hide password toggle, friendly wrong-password banner, live /admin/v1/metrics HTTP 200 & sign-out",
+          "completedAt": "2026-12-15T20:30:00+05:30"
+        },
+        {
+          "text": "Verified Admin v2 live on peppiro-admin.web.app: 17/17 Vitest, strict CSP/HSTS/DENY headers, 5/5 401 & non-admin 403 auto-signout, 12/12 live HTTP 200 across all 5 sections + 4 time toggles (0 JS errors, clean cleanup)",
+          "completedAt": "2026-12-15T23:41:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -247,13 +340,34 @@
       "folder": "ios/PeppiroUITests/ · tests/ios-qa/",
       "badge": "16/16 Tests · 21 Store + 8/8 IAP Shots COMPLETE",
       "highlights": [
-        "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
-        "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
-        "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
-        "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md",
-        "Generated & verified iPad 13-inch (2064x2752), iPhone Duo Outer/Inner & 5244x2950 Header/Search banner",
-        "Re-ran full PeppiroTests (9/9) + PeppiroUITests (7/7) on iPhone 16 Pro Simulator vs live Cloud Run — 16/16 PASS",
-        "Uploaded, committed & verified 8/8 IAP/Subscription review screenshots (6 plans + 2 top-ups COMPLETE via ASC API; both top-ups now READY_TO_SUBMIT)"
+        {
+          "text": "Expanded XCUITests (onboarding, voice ask -> Directions, Settings/Memory/Credits, location-off, permission-blocked)",
+          "completedAt": "2026-12-15T11:25:00+05:30"
+        },
+        {
+          "text": "Passed 16/16 tests (9 unit + 7 UI) on iPhone 16 Pro Simulator",
+          "completedAt": "2026-12-15T11:35:00+05:30"
+        },
+        {
+          "text": "Verified Info.plist security (ATS HTTPS, When-In-Use GPS only, zero secret keys)",
+          "completedAt": "2026-12-15T11:40:00+05:30"
+        },
+        {
+          "text": "Captured 5 exact 1320x2868 no-alpha 6.9-inch App Store screenshots & wrote IOS_QA_REPORT.md",
+          "completedAt": "2026-12-15T11:48:00+05:30"
+        },
+        {
+          "text": "Generated & verified iPad 13-inch (2064x2752), iPhone Duo Outer/Inner & 5244x2950 Header/Search banner",
+          "completedAt": "2026-12-15T17:45:00+05:30"
+        },
+        {
+          "text": "Re-ran full PeppiroTests (9/9) + PeppiroUITests (7/7) on iPhone 16 Pro Simulator vs live Cloud Run — 16/16 PASS",
+          "completedAt": "2026-12-15T23:33:00+05:30"
+        },
+        {
+          "text": "Uploaded, committed & verified 8/8 IAP/Subscription review screenshots (6 plans + 2 top-ups COMPLETE via ASC API; both top-ups now READY_TO_SUBMIT)",
+          "completedAt": "2026-12-15T23:53:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -265,7 +379,7 @@
       "tokenStats": {
         "totalTokens": 18970617,
         "freshPlusOutput": 1143614,
-        "totalPct": 5.8,
+        "totalPct": 5.7,
         "freshPct": 4.3,
         "cacheHitPct": 94.4,
         "turns": 161
@@ -279,10 +393,22 @@
       "folder": "android/.../qa/ · tests/android-qa/",
       "badge": "35/35 Tests · Spoken-Yes Fixed",
       "highlights": [
-        "Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI",
-        "Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)",
-        "Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)",
-        "Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass"
+        {
+          "text": "Built 17 comprehensive Android QA tests covering all 17 screens, Rule 6 & Maps URI",
+          "completedAt": "2026-12-15T11:22:00+05:30"
+        },
+        {
+          "text": "Passed 34/34 unit/Robolectric tests & lintDebug (0 errors)",
+          "completedAt": "2026-12-15T11:30:00+05:30"
+        },
+        {
+          "text": "Passed 13/13 security checks (no cleartext, no background GPS, zero secret keys)",
+          "completedAt": "2026-12-15T11:38:00+05:30"
+        },
+        {
+          "text": "Wrote ANDROID_QA_REPORT.md & flagged spoken 'yes' Maps hand-off bug for fix pass",
+          "completedAt": "2026-12-15T11:46:00+05:30"
+        }
       ],
       "pending": [
         "Wire live Cloud Run URL & run instrumented tests on emulator/device",
@@ -297,7 +423,7 @@
       "tokenStats": {
         "totalTokens": 11102851,
         "freshPlusOutput": 564831,
-        "totalPct": 3.4,
+        "totalPct": 3.3,
         "freshPct": 2.1,
         "cacheHitPct": 95.3,
         "turns": 59
@@ -311,10 +437,22 @@
       "folder": "backend/src/prompts/ · tests/conversation/",
       "badge": "Gemini 3.5: 68/80 (85%) Strict · 0 JSON Errors",
       "highlights": [
-        "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts) with EN-IN, HI-IN & TA-IN warmth",
-        "Hardened ClassificationSchema for Gemini 3.5 Flash-Lite: reduced classification JSON errors from 9 to 0",
-        "Live 80-scenario Gemini 3.5 benchmark: 75/80 intent, 80/80 word-limit, 80/80 anti-cliché, 80/80 zero-hallucination (57/80 strict overall)",
-        "Tuned calm (14/14) & curious (8/10) in iroPersona.ts -> 68/80 (85.0%) strict live Gemini 3.5 pass, 80/80 language/words/safety & 260/245 static tokens (50/50 backend pass)"
+        {
+          "text": "Built 8-emotion persona mapped to 6 Iro moods (iroPersona.ts) with EN-IN, HI-IN & TA-IN warmth",
+          "completedAt": "2026-12-15T11:34:00+05:30"
+        },
+        {
+          "text": "Hardened ClassificationSchema for Gemini 3.5 Flash-Lite: reduced classification JSON errors from 9 to 0",
+          "completedAt": "2026-12-15T18:36:00+05:30"
+        },
+        {
+          "text": "Live 80-scenario Gemini 3.5 benchmark: 75/80 intent, 80/80 word-limit, 80/80 anti-cliché, 80/80 zero-hallucination (57/80 strict overall)",
+          "completedAt": "2026-12-15T18:45:00+05:30"
+        },
+        {
+          "text": "Tuned calm (14/14) & curious (8/10) in iroPersona.ts -> 68/80 (85.0%) strict live Gemini 3.5 pass, 80/80 language/words/safety & 260/245 static tokens (50/50 backend pass)",
+          "completedAt": "2026-12-15T23:37:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -326,7 +464,7 @@
       "tokenStats": {
         "totalTokens": 7393402,
         "freshPlusOutput": 611033,
-        "totalPct": 2.3,
+        "totalPct": 2.2,
         "freshPct": 2.3,
         "cacheHitPct": 93,
         "turns": 65
@@ -340,11 +478,26 @@
       "folder": "infra/gcp/",
       "badge": "100% LIVE · Cloud Run + Auth + Hosting",
       "highlights": [
-        "Bootstrapped personal peppiro-prod GCP project (INR billing, 12+ APIs, Secret Manager keys & ₹2,000 budget)",
-        "Provisioned Firestore (asia-south1), deny-all rules, 768-dim vector index & Web API key",
-        "Enabled Email/Password & Apple Sign-In (app.peppiro.ios) in Identity Toolkit & seeded owner admin",
-        "Deployed Cloud Run backend (asia-south1) + Marketing site (peppiro-prod.web.app) + Admin site (peppiro-admin.web.app)",
-        "Verified Google Sign-In enabled=true via Firebase Identity Toolkit API on peppiro-prod alongside Apple & Email Sign-In"
+        {
+          "text": "Bootstrapped personal peppiro-prod GCP project (INR billing, 12+ APIs, Secret Manager keys & ₹2,000 budget)",
+          "completedAt": "2026-12-15T18:35:00+05:30"
+        },
+        {
+          "text": "Provisioned Firestore (asia-south1), deny-all rules, 768-dim vector index & Web API key",
+          "completedAt": "2026-12-15T19:05:00+05:30"
+        },
+        {
+          "text": "Enabled Email/Password & Apple Sign-In (app.peppiro.ios) in Identity Toolkit & seeded owner admin",
+          "completedAt": "2026-12-15T19:15:00+05:30"
+        },
+        {
+          "text": "Deployed Cloud Run backend (asia-south1) + Marketing site (peppiro-prod.web.app) + Admin site (peppiro-admin.web.app)",
+          "completedAt": "2026-12-15T19:50:00+05:30"
+        },
+        {
+          "text": "Verified Google Sign-In enabled=true via Firebase Identity Toolkit API on peppiro-prod alongside Apple & Email Sign-In",
+          "completedAt": "2026-12-15T23:42:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -373,11 +526,26 @@
       "folder": "backend/scripts/margin-audit.mjs · docs/",
       "status": "done",
       "highlights": [
-        "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
-        "Made Where Am I (-100% AI tokens, 0.1 cr) & trip_context follow-ups (\"Can you check if it is open\" -> 0 cr, 0 APIs) deterministic",
-        "Added 15m Place Details + 24h Geocode TTL caches, 0-memory embedding skip & 0-Routes nearest estimation",
-        "Verified 10 Free credits = 100 chat/where_am_i questions & 83.4%–94.7% net profit across Lite/Plus/Pro/Fleet (docs/oclock-margin-report.md)",
-        "Built Per-Agent Token Consumption & % Share aggregator (sync-agent-tokens.mjs) tracking every OClock* & Unknown Agent from morning start (09:39 AM IST) to now"
+        {
+          "text": "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
+          "completedAt": "2026-12-15T20:22:00+05:30"
+        },
+        {
+          "text": "Made Where Am I (-100% AI tokens, 0.1 cr) & trip_context follow-ups (\"Can you check if it is open\" -> 0 cr, 0 APIs) deterministic",
+          "completedAt": "2026-12-15T20:28:00+05:30"
+        },
+        {
+          "text": "Added 15m Place Details + 24h Geocode TTL caches, 0-memory embedding skip & 0-Routes nearest estimation",
+          "completedAt": "2026-12-15T20:35:00+05:30"
+        },
+        {
+          "text": "Verified 10 Free credits = 100 chat/where_am_i questions & 83.4%–94.7% net profit across Lite/Plus/Pro/Fleet (docs/oclock-margin-report.md)",
+          "completedAt": "2026-12-15T20:48:00+05:30"
+        },
+        {
+          "text": "Built Per-Agent Token Consumption & % Share aggregator (sync-agent-tokens.mjs) tracking every OClock* & Unknown Agent from morning start (09:39 AM IST) to now",
+          "completedAt": "2026-12-15T22:23:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "Live Cloud Run verified; monitoring real tokens & >=80% profit across tests",
@@ -393,8 +561,14 @@
       "folder": "docs/status/",
       "status": "idle",
       "highlights": [
-        "Audited entire Peppiro stack (iOS, CarPlay, Android, Firebase Auth, Cloud Run, App Store, Play Store, RevenueCat & Pilot)",
-        "Surfaced every founder-blocked approval on Status Dashboard so zero waiting items are hidden"
+        {
+          "text": "Audited entire Peppiro stack (iOS, CarPlay, Android, Firebase Auth, Cloud Run, App Store, Play Store, RevenueCat & Pilot)",
+          "completedAt": "2026-12-15T20:55:00+05:30"
+        },
+        {
+          "text": "Surfaced every founder-blocked approval on Status Dashboard so zero waiting items are hidden",
+          "completedAt": "2026-12-15T21:05:00+05:30"
+        }
       ],
       "pending": [
         "1. Apple CarPlay entitlement (developer.apple.com/contact/carplay/)",
@@ -417,9 +591,18 @@
       "folder": "docs/admin-v1-prd.md",
       "status": "done",
       "highlights": [
-        "Benchmarked Stripe Billing, RevenueCat Charts, OpenAI Usage/Costs & Fleet Ops consoles",
-        "Completed 1,244-line Platform Manager Admin v1.0 PRD covering all 10 modules (docs/admin-v1-prd.md)",
-        "Locked Zero-PII Firestore schemas, RBAC roles, 80%-profit safety validator & full /admin/v1/* + /v1/announcements REST API contracts"
+        {
+          "text": "Benchmarked Stripe Billing, RevenueCat Charts, OpenAI Usage/Costs & Fleet Ops consoles",
+          "completedAt": "2026-12-15T21:27:00+05:30"
+        },
+        {
+          "text": "Completed 1,244-line Platform Manager Admin v1.0 PRD covering all 10 modules (docs/admin-v1-prd.md)",
+          "completedAt": "2026-12-15T21:38:00+05:30"
+        },
+        {
+          "text": "Locked Zero-PII Firestore schemas, RBAC roles, 80%-profit safety validator & full /admin/v1/* + /v1/announcements REST API contracts",
+          "completedAt": "2026-12-15T21:48:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "Completed 10-module Admin Platform Manager v1.0 PRD & API contract",
@@ -443,9 +626,18 @@
       "folder": "docs/admin-v1-design-spec.md",
       "status": "done",
       "highlights": [
-        "Redesigned Peppiro Admin v2 into a spacious, uncluttered 5-section executive UI (24–28px gaps, 24–28px card padding, max 4 KPI tiles/row)",
-        "Added live interactive Today | This Week | This Month | Overall pill toggle dynamically updating KPIs, Revenue/Cost SVG charts, Intent Mix & tables",
-        "Verified 1440x900 desktop render in headless Chromium (0 JS errors, all 4 time toggles working) & updated docs/admin-v1-design-spec.md + admin-v1-design-preview.html"
+        {
+          "text": "Redesigned Peppiro Admin v2 into a spacious, uncluttered 5-section executive UI (24–28px gaps, 24–28px card padding, max 4 KPI tiles/row)",
+          "completedAt": "2026-12-15T21:52:00+05:30"
+        },
+        {
+          "text": "Added live interactive Today | This Week | This Month | Overall pill toggle dynamically updating KPIs, Revenue/Cost SVG charts, Intent Mix & tables",
+          "completedAt": "2026-12-15T21:57:00+05:30"
+        },
+        {
+          "text": "Verified 1440x900 desktop render in headless Chromium (0 JS errors, all 4 time toggles working) & updated docs/admin-v1-design-spec.md + admin-v1-design-preview.html",
+          "completedAt": "2026-12-15T22:01:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "Spacious Admin v2 UI + Today/This Week/This Month/Overall prototype verified & ready for OClockNova",
@@ -471,19 +663,28 @@
       "percent": 100,
       "badge": "LIVE · Dedicated Board Owner",
       "highlights": [
-        "Took over sole ownership of Peppiro live Status Dashboard (keyars.github.io/peppiro-status/) from OClockArchie",
-        "Owns real-time In Progress vs Idle tracking, Waiting Spotlight UX, Work Timeline & Per-Agent Token Telemetry",
-        "Publishes verified zero-PII snapshots via sync-agent-tokens.mjs & publish.sh"
+        {
+          "text": "Took over sole ownership of Peppiro live Status Dashboard (keyars.github.io/peppiro-status/) from OClockArchie",
+          "completedAt": "2026-12-15T23:36:00+05:30"
+        },
+        {
+          "text": "Owns real-time In Progress vs Idle tracking, Waiting Spotlight UX, Work Timeline & Per-Agent Token Telemetry",
+          "completedAt": "2026-12-15T23:42:00+05:30"
+        },
+        {
+          "text": "Publishes verified zero-PII snapshots via sync-agent-tokens.mjs & publish.sh",
+          "completedAt": "2026-12-15T23:57:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "Dedicated owner of live Status Dashboard & token telemetry",
       "tokenStats": {
-        "totalTokens": 7591870,
-        "freshPlusOutput": 477861,
-        "totalPct": 2.3,
-        "freshPct": 1.8,
-        "cacheHitPct": 94.3,
-        "turns": 69
+        "totalTokens": 9499427,
+        "freshPlusOutput": 538115,
+        "totalPct": 2.9,
+        "freshPct": 2,
+        "cacheHitPct": 95,
+        "turns": 79
       },
       "trustScore": 85,
       "trustEvidence": "Owns live dashboard & token telemetry reliably; docked for spending 4.47M tokens across 49 micro-update turns and leaving agent-18/19 unmapped & Unknown Agent unattributed in the 11:43 PM snapshot."
@@ -499,21 +700,30 @@
       "percent": 100,
       "badge": "24-Agent Charter & Trust Audit",
       "highlights": [
-        "Audited 313.0M morning-to-now tokens proving subagents saved 2.4x replay/turn while flagging cold-start & micro-update waste",
-        "Established permanent Principal Role Charters, Skills & Verification Gates for all 24 OClock* agents",
-        "Published honest evidence-backed Trust % ratings & gaps in docs/AGENT_CHARTERS_AND_TRUST.md"
+        {
+          "text": "Audited 313.0M morning-to-now tokens proving subagents saved 2.4x replay/turn while flagging cold-start & micro-update waste",
+          "completedAt": "2026-12-15T23:46:00+05:30"
+        },
+        {
+          "text": "Established permanent Principal Role Charters, Skills & Verification Gates for all 24 OClock* agents",
+          "completedAt": "2026-12-15T23:47:00+05:30"
+        },
+        {
+          "text": "Published honest evidence-backed Trust % ratings & gaps in docs/AGENT_CHARTERS_AND_TRUST.md",
+          "completedAt": "2026-12-15T23:48:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "24-Agent Principal Charter & Trust baseline complete",
       "trustScore": 85,
       "trustEvidence": "Established Peppiro’s first formal Principal Charters, exact 313.0M-token subagent-vs-normal audit & evidence-backed 24-agent Trust baseline; newly created role awaiting multi-sprint enforcement.",
       "tokenStats": {
-        "totalTokens": 411809,
-        "freshPlusOutput": 167550,
-        "totalPct": 0.1,
-        "freshPct": 0.6,
-        "cacheHitPct": 62.7,
-        "turns": 8
+        "totalTokens": 568202,
+        "freshPlusOutput": 179235,
+        "totalPct": 0.2,
+        "freshPct": 0.7,
+        "cacheHitPct": 71.8,
+        "turns": 10
       }
     }
   ],
@@ -525,10 +735,22 @@
       "percent": 60,
       "badge": "Privacy + Paid Apps + 20 Shots + 8/8 IAP Shots DONE",
       "highlights": [
-        "Registered Bundle ID (Apple Sign-In, Push, IAP), v0.1.0 listing copy, 6 plans + 2 top-ups & TestFlight group",
-        "Uploaded 20 screenshots (5 iPhone 6.9\", 5 iPad 13\", 10 iPhone Duo = COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
-        "Completed 7 App Privacy Nutrition Labels & Paid Apps Compliance in App Store Connect web UI",
-        "Uploaded & verified 8/8 IAP & Subscription review screenshots via ASC API (COMPLETE; peppiro_topup_100 & peppiro_topup_300 READY_TO_SUBMIT)"
+        {
+          "text": "Registered Bundle ID (Apple Sign-In, Push, IAP), v0.1.0 listing copy, 6 plans + 2 top-ups & TestFlight group",
+          "completedAt": "2026-12-15T10:55:00+05:30"
+        },
+        {
+          "text": "Uploaded 20 screenshots (5 iPhone 6.9\", 5 iPad 13\", 10 iPhone Duo = COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
+          "completedAt": "2026-12-15T17:50:00+05:30"
+        },
+        {
+          "text": "Completed 7 App Privacy Nutrition Labels & Paid Apps Compliance in App Store Connect web UI",
+          "completedAt": "2026-12-15T17:58:00+05:30"
+        },
+        {
+          "text": "Uploaded & verified 8/8 IAP & Subscription review screenshots via ASC API (COMPLETE; peppiro_topup_100 & peppiro_topup_300 READY_TO_SUBMIT)",
+          "completedAt": "2026-12-15T23:53:00+05:30"
+        }
       ],
       "pending": [
         "Connect live RevenueCat App Store key & finish remaining subscription metadata",
@@ -548,9 +770,18 @@
       "percent": 100,
       "badge": "100% Installed on Test iPhone",
       "highlights": [
-        "Created & imported Apple Development certificate + test iPhone provisioning profile",
-        "Compiled & validated signed Firebase + live Cloud Run Peppiro.app (Debug-iphoneos)",
-        "Installed & verified Firebase Auth + live Cloud Run (asia-south1) Peppiro.app on test iPhone 15 Pro Max"
+        {
+          "text": "Created & imported Apple Development certificate + test iPhone provisioning profile",
+          "completedAt": "2026-12-15T11:45:00+05:30"
+        },
+        {
+          "text": "Compiled & validated signed Firebase + live Cloud Run Peppiro.app (Debug-iphoneos)",
+          "completedAt": "2026-12-15T19:42:00+05:30"
+        },
+        {
+          "text": "Installed & verified Firebase Auth + live Cloud Run (asia-south1) Peppiro.app on test iPhone 15 Pro Max",
+          "completedAt": "2026-12-15T21:20:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "iPhone Pilot Device",
@@ -565,10 +796,22 @@
       "percent": 100,
       "badge": "100% LIVE in Mumbai (asia-south1)",
       "highlights": [
-        "Provisioned peppiro-prod (INR billing, ₹500 Gemini 3.5 wallet, Secret Manager, Firestore asia-south1, 768-dim vector index)",
-        "Seeded 5 Peppiro plans & owner admin_users document; deployed deny-all Firestore rules",
-        "Deployed peppiro-api live to Cloud Run (asia-south1): /health HTTP 200 (db=ok) & 401 gates verified",
-        "Enabled Apple Sign-In + Email auth in Identity Toolkit & deployed both Firebase Hosting sites"
+        {
+          "text": "Provisioned peppiro-prod (INR billing, ₹500 Gemini 3.5 wallet, Secret Manager, Firestore asia-south1, 768-dim vector index)",
+          "completedAt": "2026-12-15T18:40:00+05:30"
+        },
+        {
+          "text": "Seeded 5 Peppiro plans & owner admin_users document; deployed deny-all Firestore rules",
+          "completedAt": "2026-12-15T19:12:00+05:30"
+        },
+        {
+          "text": "Deployed peppiro-api live to Cloud Run (asia-south1): /health HTTP 200 (db=ok) & 401 gates verified",
+          "completedAt": "2026-12-15T19:38:00+05:30"
+        },
+        {
+          "text": "Enabled Apple Sign-In + Email auth in Identity Toolkit & deployed both Firebase Hosting sites",
+          "completedAt": "2026-12-15T19:52:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "Cloud & APIs Deploy",
@@ -583,8 +826,14 @@
       "percent": 100,
       "badge": "LIVE at peppiro-admin.web.app",
       "highlights": [
-        "Migrated Next.js admin console to Firebase Auth + static export (17/17 Vitest/RTL pass)",
-        "Deployed live to https://peppiro-admin.web.app (HTTP/2 200) with CSP & all 6 security headers"
+        {
+          "text": "Migrated Next.js admin console to Firebase Auth + static export (17/17 Vitest/RTL pass)",
+          "completedAt": "2026-12-15T19:36:00+05:30"
+        },
+        {
+          "text": "Deployed live to https://peppiro-admin.web.app (HTTP/2 200) with CSP & all 6 security headers",
+          "completedAt": "2026-12-15T19:55:00+05:30"
+        }
       ],
       "pending": [],
       "codename": "Admin Web Console",
@@ -638,10 +887,22 @@
       "folder": "marketing/website/",
       "badge": "SEO/AEO/GEO LIVE · 11/11 Tests · 9/9 HTTP 200",
       "highlights": [
-        "Built responsive Playful Pastel Peppiro marketing landing page, privacy.html & terms.html deployed at https://peppiro-prod.web.app",
-        "Implemented OClockRank full SEO, AEO & GEO plan: robots.txt (AI crawlers allowed), sitemap.xml, llms.txt, llms-full.txt & 1200x630 og-card.png",
-        "Added @graph JSON-LD (Organization, WebSite, Speakable, Breadcrumb, SoftwareApplication+Offers, HowTo, FAQPage), AEO #quick-answers & 0.1-credit copy",
-        "Passed 11/11 tests & verified all 9 live peppiro-prod.web.app endpoints returning HTTP/2 200"
+        {
+          "text": "Built responsive Playful Pastel Peppiro marketing landing page, privacy.html & terms.html deployed at https://peppiro-prod.web.app",
+          "completedAt": "2026-12-15T11:44:00+05:30"
+        },
+        {
+          "text": "Implemented OClockRank full SEO, AEO & GEO plan: robots.txt (AI crawlers allowed), sitemap.xml, llms.txt, llms-full.txt & 1200x630 og-card.png",
+          "completedAt": "2026-12-15T22:16:00+05:30"
+        },
+        {
+          "text": "Added @graph JSON-LD (Organization, WebSite, Speakable, Breadcrumb, SoftwareApplication+Offers, HowTo, FAQPage), AEO #quick-answers & 0.1-credit copy",
+          "completedAt": "2026-12-15T22:18:00+05:30"
+        },
+        {
+          "text": "Passed 11/11 tests & verified all 9 live peppiro-prod.web.app endpoints returning HTTP/2 200",
+          "completedAt": "2026-12-15T22:20:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -654,7 +915,7 @@
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
         "totalPct": 1,
-        "freshPct": 1.8,
+        "freshPct": 1.7,
         "cacheHitPct": 88,
         "turns": 36
       },
@@ -667,10 +928,22 @@
       "folder": "marketing/content/ · marketing/social/",
       "badge": "100% Kit Ready",
       "highlights": [
-        "Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)",
-        "Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags",
-        "Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts",
-        "Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"
+        {
+          "text": "Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)",
+          "completedAt": "2026-12-15T11:20:00+05:30"
+        },
+        {
+          "text": "Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags",
+          "completedAt": "2026-12-15T11:28:00+05:30"
+        },
+        {
+          "text": "Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts",
+          "completedAt": "2026-12-15T11:36:00+05:30"
+        },
+        {
+          "text": "Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)",
+          "completedAt": "2026-12-15T11:48:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -696,9 +969,18 @@
       "folder": "sales/",
       "badge": "100% Playbook Ready",
       "highlights": [
-        "Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks",
-        "Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard",
-        "Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"
+        {
+          "text": "Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks",
+          "completedAt": "2026-12-15T11:24:00+05:30"
+        },
+        {
+          "text": "Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard",
+          "completedAt": "2026-12-15T11:34:00+05:30"
+        },
+        {
+          "text": "Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator",
+          "completedAt": "2026-12-15T11:46:00+05:30"
+        }
       ],
       "pending": [],
       "percent": 100,
@@ -724,9 +1006,18 @@
       "folder": "intel/",
       "badge": "7/7 Tests · Briefing Ready",
       "highlights": [
-        "Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization",
-        "Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing",
-        "Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"
+        {
+          "text": "Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization",
+          "completedAt": "2026-12-15T11:26:00+05:30"
+        },
+        {
+          "text": "Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing",
+          "completedAt": "2026-12-15T11:38:00+05:30"
+        },
+        {
+          "text": "Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)",
+          "completedAt": "2026-12-15T11:50:00+05:30"
+        }
       ],
       "pending": [
         "Activate weekly post-deployment schedule once Cloud Run is live"
@@ -754,9 +1045,18 @@
       "folder": "ops/",
       "badge": "14/14 Tests · Mock Verified",
       "highlights": [
-        "Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker",
-        "Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)",
-        "Passed 14/14 ops tests & mock crash/review CLI runs"
+        {
+          "text": "Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker",
+          "completedAt": "2026-12-15T11:28:00+05:30"
+        },
+        {
+          "text": "Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)",
+          "completedAt": "2026-12-15T11:40:00+05:30"
+        },
+        {
+          "text": "Passed 14/14 ops tests & mock crash/review CLI runs",
+          "completedAt": "2026-12-15T11:52:00+05:30"
+        }
       ],
       "pending": [
         "Connect live store/admin env vars & activate hourly/daily schedule post-deploy"
@@ -787,9 +1087,18 @@
       "folder": "docs/seo-aeo-geo-plan.md · marketing/website/",
       "status": "done",
       "highlights": [
-        "Completed full SEO, AEO, GEO & AI-searchability audit & implementation blueprint (docs/seo-aeo-geo-plan.md)",
-        "Caught domain/clean-URL drift (peppiro-prod.web.app) & 0.25->0.1 credit copy drift vs live Cloud Run peppiro-api-00004-r7v",
-        "Specified robots.txt (AI crawlers welcomed), sitemap.xml, llms.txt, llms-full.txt, 1200x630 og-card.png, Speakable/FAQ/HowTo/Offer JSON-LD & comparison table"
+        {
+          "text": "Completed full SEO, AEO, GEO & AI-searchability audit & implementation blueprint (docs/seo-aeo-geo-plan.md)",
+          "completedAt": "2026-12-15T22:14:00+05:30"
+        },
+        {
+          "text": "Caught domain/clean-URL drift (peppiro-prod.web.app) & 0.25->0.1 credit copy drift vs live Cloud Run peppiro-api-00004-r7v",
+          "completedAt": "2026-12-15T22:15:00+05:30"
+        },
+        {
+          "text": "Specified robots.txt (AI crawlers welcomed), sitemap.xml, llms.txt, llms-full.txt, 1200x630 og-card.png, Speakable/FAQ/HowTo/Offer JSON-LD & comparison table",
+          "completedAt": "2026-12-15T22:16:00+05:30"
+        }
       ],
       "pending": [],
       "currentTask": "Completed Peppiro Marketing SEO, AEO, GEO & AI-searchability blueprint (docs/seo-aeo-geo-plan.md)",
@@ -1180,14 +1489,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:57 PM IST",
-    "grandTotalTokens": 326813980,
-    "grandFreshPlusOutput": 26512332,
-    "grandInputTokens": 24016702,
-    "grandCacheReadTokens": 300301648,
-    "grandOutputTokens": 2495630,
-    "overallCacheHitPct": 92.6,
-    "totalTurns": 1702,
+    "asOf": "12:01 AM IST",
+    "grandTotalTokens": 331614181,
+    "grandFreshPlusOutput": 26658361,
+    "grandInputTokens": 24135311,
+    "grandCacheReadTokens": 304955820,
+    "grandOutputTokens": 2523050,
+    "overallCacheHitPct": 92.7,
+    "totalTurns": 1723,
     "totalSessions": 38,
     "byAgent": [
       {
@@ -1196,12 +1505,12 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 806,
-        "inputTokens": 15446256,
-        "cacheReadTokens": 207975104,
-        "outputTokens": 1024877,
-        "freshPlusOutput": 16471133,
-        "totalTokens": 224446237,
+        "turns": 815,
+        "inputTokens": 15510611,
+        "cacheReadTokens": 210637265,
+        "outputTokens": 1034612,
+        "freshPlusOutput": 16545223,
+        "totalTokens": 227182488,
         "totalPct": 68.7,
         "freshPct": 62,
         "cacheHitPct": 93.1
@@ -1218,7 +1527,7 @@
         "outputTokens": 95426,
         "freshPlusOutput": 1143614,
         "totalTokens": 18970617,
-        "totalPct": 5.8,
+        "totalPct": 5.7,
         "freshPct": 4.3,
         "cacheHitPct": 94.4
       },
@@ -1250,7 +1559,7 @@
         "outputTokens": 46240,
         "freshPlusOutput": 564831,
         "totalTokens": 11102851,
-        "totalPct": 3.4,
+        "totalPct": 3.3,
         "freshPct": 2.1,
         "cacheHitPct": 95.3
       },
@@ -1266,8 +1575,8 @@
         "outputTokens": 160927,
         "freshPlusOutput": 1131904,
         "totalTokens": 11084890,
-        "totalPct": 3.4,
-        "freshPct": 4.3,
+        "totalPct": 3.3,
+        "freshPct": 4.2,
         "cacheHitPct": 91.1
       },
       {
@@ -1276,15 +1585,15 @@
         "role": "Principal Telemetry & Status Engineering Lead",
         "avatar": "board",
         "sessions": 1,
-        "turns": 69,
-        "inputTokens": 426873,
-        "cacheReadTokens": 7114009,
-        "outputTokens": 50988,
-        "freshPlusOutput": 477861,
-        "totalTokens": 7591870,
-        "totalPct": 2.3,
-        "freshPct": 1.8,
-        "cacheHitPct": 94.3
+        "turns": 79,
+        "inputTokens": 473734,
+        "cacheReadTokens": 8961312,
+        "outputTokens": 64381,
+        "freshPlusOutput": 538115,
+        "totalTokens": 9499427,
+        "totalPct": 2.9,
+        "freshPct": 2,
+        "cacheHitPct": 95
       },
       {
         "id": "agent-11",
@@ -1298,7 +1607,7 @@
         "outputTokens": 98766,
         "freshPlusOutput": 611033,
         "totalTokens": 7393402,
-        "totalPct": 2.3,
+        "totalPct": 2.2,
         "freshPct": 2.3,
         "cacheHitPct": 93
       },
@@ -1314,8 +1623,8 @@
         "outputTokens": 125709,
         "freshPlusOutput": 730471,
         "totalTokens": 6742259,
-        "totalPct": 2.1,
-        "freshPct": 2.8,
+        "totalPct": 2,
+        "freshPct": 2.7,
         "cacheHitPct": 90.9
       },
       {
@@ -1346,7 +1655,7 @@
         "outputTokens": 95760,
         "freshPlusOutput": 584471,
         "totalTokens": 5724960,
-        "totalPct": 1.8,
+        "totalPct": 1.7,
         "freshPct": 2.2,
         "cacheHitPct": 91.3
       },
@@ -1363,7 +1672,7 @@
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
         "totalPct": 1,
-        "freshPct": 1.8,
+        "freshPct": 1.7,
         "cacheHitPct": 88
       },
       {
@@ -1378,7 +1687,7 @@
         "outputTokens": 85203,
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
-        "totalPct": 1,
+        "totalPct": 0.9,
         "freshPct": 1.9,
         "cacheHitPct": 86.4
       },
@@ -1511,6 +1820,22 @@
         "cacheHitPct": 88.3
       },
       {
+        "id": "agent-24",
+        "codename": "OClockMentor",
+        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
+        "avatar": "mentor",
+        "sessions": 1,
+        "turns": 10,
+        "inputTokens": 152874,
+        "cacheReadTokens": 388967,
+        "outputTokens": 26361,
+        "freshPlusOutput": 179235,
+        "totalTokens": 568202,
+        "totalPct": 0.2,
+        "freshPct": 0.7,
+        "cacheHitPct": 71.8
+      },
+      {
         "id": "agent-17",
         "codename": "OClockStratos",
         "role": "Principal GCP, Firebase & Release Infra Architect",
@@ -1525,22 +1850,6 @@
         "totalPct": 0.1,
         "freshPct": 0.6,
         "cacheHitPct": 66.7
-      },
-      {
-        "id": "agent-24",
-        "codename": "OClockMentor",
-        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
-        "avatar": "mentor",
-        "sessions": 1,
-        "turns": 8,
-        "inputTokens": 145481,
-        "cacheReadTokens": 244259,
-        "outputTokens": 22069,
-        "freshPlusOutput": 167550,
-        "totalTokens": 411809,
-        "totalPct": 0.1,
-        "freshPct": 0.6,
-        "cacheHitPct": 62.7
       },
       {
         "id": "unknown-agent",
