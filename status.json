@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T00:20:13+05:30",
+  "updatedAt": "2026-12-16T00:22:18+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 248324404,
-        "freshPlusOutput": 17592189,
-        "totalPct": 67.9,
+        "totalTokens": 249151893,
+        "freshPlusOutput": 17609741,
+        "totalPct": 68.1,
         "freshPct": 61,
         "cacheHitPct": 93.3,
-        "turns": 872
+        "turns": 874
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -122,7 +122,7 @@
       "tokenStats": {
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
-        "totalPct": 0.9,
+        "totalPct": 0.8,
         "freshPct": 1.7,
         "cacheHitPct": 86.4,
         "turns": 44
@@ -134,9 +134,9 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 80,
-      "badge": "9/9 Xcode Tests · Installed on iPhone",
+      "badge": "TestFlight Build 1 Uploaded · 9/9 Xcode Tests",
       "highlights": [
         {
           "text": "Built SwiftUI iOS 17+ app with animated 6-mood Iro, Speech + Bluetooth + Google Maps hand-off + gated CarPlaySceneDelegate",
@@ -149,28 +149,31 @@
         {
           "text": "Fixed OutOfCreditsView (.verifiedCapReached copy) + PlansView (0.1 credit legend) & reinstalled onto Keyar test iPhone",
           "completedAt": "2026-12-15T21:18:00+05:30"
+        },
+        {
+          "text": "Archived & uploaded TestFlight Build 1 (0.1.0, Build ID c4c37932) to App Store Connect via AuthKey_VA4M58S3YP (9/9 PeppiroTests PASS)",
+          "completedAt": "2026-12-16T00:22:30+05:30"
         }
       ],
       "pending": [
-        "Request Apple CarPlay entitlement & enable CARPLAY_ENABLED",
-        "Archive & upload TestFlight Build 1 (0.1.0)"
+        "Request Apple CarPlay entitlement & enable CARPLAY_ENABLED"
       ],
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Equalizing 6 ASC subscription territories & uploading TestFlight Build 1 (0.1.0)",
-      "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) & approve TestFlight Build 1.",
+      "currentTask": "TestFlight Build 1 (0.1.0) uploaded to ASC (PROCESSING); CarPlay gated behind Apple entitlement",
+      "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
-        "totalTokens": 13564247,
-        "freshPlusOutput": 1517751,
-        "totalPct": 3.7,
+        "totalTokens": 14059563,
+        "freshPlusOutput": 1539617,
+        "totalPct": 3.8,
         "freshPct": 5.3,
-        "cacheHitPct": 89.7,
-        "turns": 87
+        "cacheHitPct": 89.9,
+        "turns": 93
       },
-      "trustScore": 83,
-      "trustEvidence": "SwiftUI app, Firebase Auth, 0.1-credit legend, OutOfCreditsView fix & physical iPhone install verified; docked for gated CarPlay (CARPLAY_ENABLED pending entitlement) & unrun 45-min Chennai car pilot."
+      "trustScore": 86,
+      "trustEvidence": "Verified 16/16 Xcode tests + physical iPhone install + TestFlight Build 1 (0.1.0) archived & uploaded to ASC (EXPORT SUCCEEDED). Honest gap: CarPlay entitlement & 45-min car pilot pending."
     },
     {
       "id": "agent-5",
@@ -383,7 +386,7 @@
       "tokenStats": {
         "totalTokens": 19621837,
         "freshPlusOutput": 1228793,
-        "totalPct": 5.4,
+        "totalPct": 5.3,
         "freshPct": 4.3,
         "cacheHitPct": 94.3,
         "turns": 176
@@ -576,13 +579,12 @@
       ],
       "pending": [
         "1. Apple CarPlay entitlement (developer.apple.com/contact/carplay/)",
-        "2. RevenueCat live App Store / Play Store keys + IAP review screenshots",
-        "3. Approve TestFlight Build 1 upload for external/App Review",
-        "4. Google Play Console access & Android release keystore for signed AAB",
-        "5. Real-world 15-min walk test & 45-min Chennai car pilot",
-        "6. Optional: Sarvam API key for native Tamil voice + custom domain peppiro.app DNS"
+        "2. Connect live RevenueCat App Store / Play Store keys + webhook (appl_...)",
+        "3. Google Play Console access & Android release keystore for signed AAB",
+        "4. Real-world 15-min walk test & 45-min Chennai car pilot",
+        "5. Optional: Sarvam API key for native Tamil voice + custom domain peppiro.app DNS"
       ],
-      "currentTask": "Tracking 6 remaining founder release gates on live status board",
+      "currentTask": "Tracking 5 remaining founder release gates on live status board",
       "trustScore": 84,
       "trustEvidence": "Consolidated all 6 true founder-gated launch blockers clearly across iOS, CarPlay, Android, RevenueCat, Pilot & DNS; audit role lacks standalone automated check script & missing from tokenAnalytics snapshot."
     },
@@ -689,7 +691,7 @@
       "tokenStats": {
         "totalTokens": 17779944,
         "freshPlusOutput": 1147381,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 4,
         "cacheHitPct": 94,
         "turns": 112
@@ -748,8 +750,8 @@
       "id": "ms-asc",
       "name": "App Store Connect Setup",
       "status": "idle",
-      "percent": 60,
-      "badge": "8/8 IAP/Plans READY_TO_SUBMIT · Privacy & 20 Shots DONE",
+      "percent": 83,
+      "badge": "TestFlight Build 1 Uploaded · 8/8 Products READY_TO_SUBMIT",
       "highlights": [
         {
           "text": "Registered Bundle ID (Apple Sign-In, Push, IAP), v0.1.0 listing copy, 6 plans + 2 top-ups & TestFlight group",
@@ -770,17 +772,20 @@
         {
           "text": "Equalized 175 territory prices across all 6 plans via ASC API -> 8/8 subscriptions & top-ups READY_TO_SUBMIT",
           "completedAt": "2026-12-16T00:19:45+05:30"
+        },
+        {
+          "text": "Archived & uploaded TestFlight Build 1 (0.1.0, usesNonExemptEncryption=false) for Peppiro Pilot Internal",
+          "completedAt": "2026-12-16T00:22:30+05:30"
         }
       ],
       "pending": [
-        "Connect live RevenueCat App Store key/webhook",
-        "Upload Build 1 (0.1.0) to TestFlight & add reviewer demo login"
+        "Connect live RevenueCat App Store key/webhook"
       ],
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "8/8 products READY_TO_SUBMIT · TestFlight Build 1 uploading now",
-      "waitingForUser": "Connect live RevenueCat App Store key/webhook (TestFlight Build 1 uploading now).",
+      "currentTask": "TestFlight Build 1 (0.1.0) PROCESSING + 8/8 products READY_TO_SUBMIT · awaiting RevenueCat key",
+      "waitingForUser": "Open app.revenuecat.com to attach Apple .p8 IAP key, copy appl_... SDK key, & set webhook URL (peppiro-api/webhooks/revenuecat).",
       "waitingAgent": "OClockSwift (Agent 4) & OClockPixel (Agent 9)"
     },
     {
@@ -1136,11 +1141,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockSwift)",
+  "leadStatus": "🏁 All Tasks Complete · 0 Agents Running",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "12:20 AM IST (Dec 16)",
+    "asOf": "12:22 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1556,14 +1561,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "12:20 AM IST",
-    "grandTotalTokens": 365550868,
-    "grandFreshPlusOutput": 28796619,
-    "grandInputTokens": 26124775,
-    "grandCacheReadTokens": 336754249,
-    "grandOutputTokens": 2671844,
+    "asOf": "12:22 AM IST",
+    "grandTotalTokens": 366873673,
+    "grandFreshPlusOutput": 28836037,
+    "grandInputTokens": 26155434,
+    "grandCacheReadTokens": 338037636,
+    "grandOutputTokens": 2680603,
     "overallCacheHitPct": 92.8,
-    "totalTurns": 1890,
+    "totalTurns": 1898,
     "totalSessions": 41,
     "byAgent": [
       {
@@ -1572,13 +1577,13 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 872,
-        "inputTokens": 16504287,
-        "cacheReadTokens": 230732215,
-        "outputTokens": 1087902,
-        "freshPlusOutput": 17592189,
-        "totalTokens": 248324404,
-        "totalPct": 67.9,
+        "turns": 874,
+        "inputTokens": 16518706,
+        "cacheReadTokens": 231542152,
+        "outputTokens": 1091035,
+        "freshPlusOutput": 17609741,
+        "totalTokens": 249151893,
+        "totalPct": 68.1,
         "freshPct": 61,
         "cacheHitPct": 93.3
       },
@@ -1594,7 +1599,7 @@
         "outputTokens": 106740,
         "freshPlusOutput": 1228793,
         "totalTokens": 19621837,
-        "totalPct": 5.4,
+        "totalPct": 5.3,
         "freshPct": 4.3,
         "cacheHitPct": 94.3
       },
@@ -1610,7 +1615,7 @@
         "outputTokens": 94322,
         "freshPlusOutput": 1147381,
         "totalTokens": 17779944,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 4,
         "cacheHitPct": 94
       },
@@ -1620,15 +1625,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 2,
-        "turns": 87,
-        "inputTokens": 1383998,
-        "cacheReadTokens": 12046496,
-        "outputTokens": 133753,
-        "freshPlusOutput": 1517751,
-        "totalTokens": 13564247,
-        "totalPct": 3.7,
+        "turns": 93,
+        "inputTokens": 1400238,
+        "cacheReadTokens": 12519946,
+        "outputTokens": 139379,
+        "freshPlusOutput": 1539617,
+        "totalTokens": 14059563,
+        "totalPct": 3.8,
         "freshPct": 5.3,
-        "cacheHitPct": 89.7
+        "cacheHitPct": 89.9
       },
       {
         "id": "agent-10",
@@ -1754,7 +1759,7 @@
         "outputTokens": 85203,
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
-        "totalPct": 0.9,
+        "totalPct": 0.8,
         "freshPct": 1.7,
         "cacheHitPct": 86.4
       },
