@@ -416,7 +416,7 @@
     const FALLBACK_DATA = {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-15T11:22:00+05:30",
+  "updatedAt": "2026-12-15T11:30:00+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -527,32 +527,34 @@
       "id": "agent-7",
       "name": "Agent 7 · Web Admin Builder",
       "folder": "admin/",
-      "badge": "Building Now",
+      "badge": "17/17 Tests · Built",
       "highlights": [
-        "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture"
+        "Scoped Next.js dynamic dashboard & Supabase admin_users auth architecture",
+        "Built dynamic Next.js 15 /login & / matching AdminLogin & AdminDashboard + 8 KPI tiles + 7-intent chart + 50 anonymized questions",
+        "Configured CSP/security headers, Netlify config & passed 17/17 Vitest/RTL tests"
       ],
       "pending": [
-        "Build live /login & / dashboard matching AdminLogin & AdminDashboard designs",
-        "Configure CSP/security headers, Netlify deploy config & run Vitest suite"
+        "Deploy admin/ to Netlify (admin.peppiro.app) with live env vars"
       ],
-      "percent": 33,
-      "status": "in_progress"
+      "percent": 75,
+      "status": "in_progress",
+      "waitingForUser": "Needs Netlify deploy access & live Cloud Run API URL to publish admin.peppiro.app."
     },
     {
       "id": "agent-8",
       "name": "Agent 8 · Admin Security QA",
       "folder": "tests/admin-qa/",
-      "badge": "7/7 API Tests · Source Audited",
+      "badge": "7/7 API · 36 Files Audited",
       "highlights": [
         "Built admin-api-security.test.mjs & audit-admin-web.mjs",
         "Verified 7/7 /admin/v1/metrics RBAC & zero-PII tests (401/403/400/200)",
-        "Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)"
+        "Audited admin/src/ (zero secret keys, valid CSP/X-Frame-Options headers)",
+        "Audited compiled admin/.next/ client chunks (36 files scanned, zero secrets/PII)"
       ],
       "pending": [
-        "Scan compiled admin/.next/ client chunks once Agent 7 build completes",
-        "Run against live Cloud Run URL once deployed"
+        "Run admin-api-security.test.mjs against live Cloud Run URL"
       ],
-      "percent": 60,
+      "percent": 80,
       "status": "in_progress"
     },
     {
@@ -660,13 +662,13 @@
       "id": "ms-admin",
       "name": "Admin Web Minimum",
       "status": "in_progress",
-      "percent": 33,
-      "badge": "Building & Auditing",
+      "percent": 67,
+      "badge": "Built & Audited · Ready for Netlify",
       "highlights": [
-        "Agent 7 & Agent 8 active in parallel on admin/ and tests/admin-qa/"
+        "Next.js admin app built & 17/17 Vitest/RTL tests pass",
+        "Compiled .next chunk security & zero-PII audit passed (36 files)"
       ],
       "pending": [
-        "Finish Next.js build + security audit",
         "Deploy admin web to Netlify (admin.peppiro.app)"
       ],
       "waitingForUser": "Netlify: confirm Netlify access when ready to deploy admin.peppiro.app & peppiro.app."
@@ -704,75 +706,78 @@
       "id": "agent-12",
       "name": "Agent 12 · Marketing Website",
       "folder": "marketing/website/",
-      "badge": "Building Now",
+      "badge": "9/9 Tests · Built",
       "highlights": [
-        "Scoped peppiro.app Playful Pastel site with interactive Iro voice demo & pricing toggle"
+        "Built Playful Pastel peppiro.app with animated 6-mood Iro & EN/HI/TA voice demo simulator",
+        "Added India/Global & Monthly/Yearly pricing toggle + privacy/terms + Netlify config",
+        "Passed 9/9 validation tests (HTML/JS syntax, links, SEO/OG, tokens, zero secrets)"
       ],
       "pending": [
-        "Build responsive pages, interactive EN/HI/TA demo & linked privacy/terms",
-        "Run link/SEO/security validation & prepare Netlify deploy"
+        "Deploy marketing/website/ to Netlify (peppiro.app)"
       ],
-      "percent": 33,
-      "status": "in_progress"
+      "percent": 75,
+      "status": "in_progress",
+      "waitingForUser": "Needs Netlify access & live store links to publish peppiro.app."
     },
     {
       "id": "agent-13",
       "name": "Agent 13 · Content & Social Studio",
       "folder": "marketing/content/ · marketing/social/",
-      "badge": "Writing Now",
+      "badge": "100% Kit Ready",
       "highlights": [
-        "Outlined 3 SEO articles, 2 case-study blueprints & 30-day multi-channel launch plan"
+        "Wrote 3 SEO launch articles (driving safety, genuine open-now places, EN/HI/TA)",
+        "Created 2 Chennai & Corporate Fleet case-study blueprints with pilot metric tags",
+        "Built 30-day calendar + X/LinkedIn/Reels/Shorts scripts",
+        "Built & verified interactive Social Media Studio toolkit.html (UTM + Canvas PNG card exporter)"
       ],
-      "pending": [
-        "Write launch blog articles, case studies, X/LinkedIn/Reels/Shorts packs",
-        "Build interactive Social Media Toolkit (UTM + Canvas quote-card PNG exporter)"
-      ],
-      "percent": 33,
-      "status": "in_progress"
+      "pending": [],
+      "percent": 100,
+      "status": "done"
     },
     {
       "id": "agent-14",
       "name": "Agent 14 · Sales & Fleet Outreach",
       "folder": "sales/",
-      "badge": "Building Playbook",
+      "badge": "100% Playbook Ready",
       "highlights": [
-        "Mapped B2B Fleet Plan (INR 349 / $7.99/driver) value prop & objection matrix"
+        "Created 12-slide B2B Fleet pitch deck & India/Global email/WhatsApp/LinkedIn outreach playbooks",
+        "Wrote top-10 objection guide + 15-min live demo script & 30-pt qualification scorecard",
+        "Built & verified interactive Playful Pastel Fleet ROI & Quote Calculator"
       ],
-      "pending": [
-        "Create 12-slide Fleet pitch deck, email/WhatsApp/LinkedIn outreach & demo script",
-        "Build interactive Playful Pastel Fleet ROI calculator"
-      ],
-      "percent": 33,
-      "status": "in_progress"
+      "pending": [],
+      "percent": 100,
+      "status": "done"
     },
     {
       "id": "agent-15",
       "name": "Agent 15 · Market & Trend Intel",
       "folder": "intel/",
-      "badge": "Analyzing Now",
+      "badge": "7/7 Tests · Briefing Ready",
       "highlights": [
-        "Defined CarPlay/Android Auto policy, India voice-AI & Google/Gemini cost benchmarks"
+        "Wrote MARKET_TRENDS.md + 8-competitor matrix + flagged Compute Routes cost optimization",
+        "Built generate-briefing.mjs, passed 7/7 tests & generated initial weekly briefing",
+        "Created weekly post-deployment automation schedule (AUTOMATION_SCHEDULE.md)"
       ],
       "pending": [
-        "Write MARKET_TRENDS.md, competitor matrix & generate-briefing.mjs",
-        "Configure weekly post-deployment trend monitoring schedule"
+        "Activate weekly post-deployment schedule once Cloud Run is live"
       ],
-      "percent": 33,
+      "percent": 75,
       "status": "in_progress"
     },
     {
       "id": "agent-16",
       "name": "Agent 16 · Crash & Store Auto-Reply",
       "folder": "ops/",
-      "badge": "Building Ops",
+      "badge": "14/14 Tests · Mock Verified",
       "highlights": [
-        "Designed SLO crash digest & 4-5 star auto-reply / 1-3 star human-escalation policy"
+        "Built SLO crash-digest.mjs & privacy-safe INCIDENTS.md tracker",
+        "Built App Store & Play Store review-responder.mjs (4-5★ auto-reply, 1-3★ human escalation)",
+        "Passed 14/14 ops tests & mock crash/review CLI runs"
       ],
       "pending": [
-        "Implement crash-digest.mjs & review-responder.mjs (App Store + Play Store)",
-        "Run ops unit tests & mock review triage simulation"
+        "Connect live store/admin env vars & activate hourly/daily schedule post-deploy"
       ],
-      "percent": 33,
+      "percent": 75,
       "status": "in_progress"
     }
   ]
