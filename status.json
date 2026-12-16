@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T04:50:22+05:30",
+  "updatedAt": "2026-12-16T10:18:02+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 273187204,
-        "freshPlusOutput": 19054275,
-        "totalPct": 58.7,
-        "freshPct": 56,
-        "cacheHitPct": 93.4,
-        "turns": 986
+        "totalTokens": 275200170,
+        "freshPlusOutput": 19647195,
+        "totalPct": 59,
+        "freshPct": 56.8,
+        "cacheHitPct": 93.3,
+        "turns": 993
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -48,7 +48,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -77,12 +77,12 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Independent live Cloud Run QA on peppiro-api-00008-cl2 (topUpBalance + 5 OClockMargin optimizations)",
+      "currentTask": "Allowing paid Top-Up credits to unlock verified_search past daily_verified_cap + fixing 2-call greeting/chat on Cloud Run",
       "tokenStats": {
         "totalTokens": 12650702,
         "freshPlusOutput": 1009458,
         "totalPct": 2.7,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 93.3,
         "turns": 95
       },
@@ -123,7 +123,7 @@
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
         "totalPct": 0.7,
-        "freshPct": 1.5,
+        "freshPct": 1.4,
         "cacheHitPct": 86.4,
         "turns": 44
       },
@@ -167,8 +167,8 @@
       "tokenStats": {
         "totalTokens": 31764475,
         "freshPlusOutput": 2268692,
-        "totalPct": 6.9,
-        "freshPct": 6.7,
+        "totalPct": 6.8,
+        "freshPct": 6.6,
         "cacheHitPct": 93.6,
         "turns": 205
       },
@@ -211,7 +211,7 @@
         "totalTokens": 21411737,
         "freshPlusOutput": 1430034,
         "totalPct": 4.6,
-        "freshPct": 4.2,
+        "freshPct": 4.1,
         "cacheHitPct": 94.3,
         "turns": 117
       },
@@ -255,7 +255,7 @@
       "tokenStats": {
         "totalTokens": 10010874,
         "freshPlusOutput": 829871,
-        "totalPct": 2.2,
+        "totalPct": 2.1,
         "freshPct": 2.4,
         "cacheHitPct": 92.8,
         "turns": 91
@@ -390,8 +390,8 @@
       "tokenStats": {
         "totalTokens": 31811752,
         "freshPlusOutput": 1868086,
-        "totalPct": 6.9,
-        "freshPct": 5.5,
+        "totalPct": 6.8,
+        "freshPct": 5.4,
         "cacheHitPct": 94.6,
         "turns": 239
       },
@@ -663,7 +663,7 @@
         "totalTokens": 1693349,
         "freshPlusOutput": 259659,
         "totalPct": 0.4,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 89.6,
         "turns": 16
       },
@@ -704,7 +704,7 @@
         "totalTokens": 21944010,
         "freshPlusOutput": 1527619,
         "totalPct": 4.7,
-        "freshPct": 4.5,
+        "freshPct": 4.4,
         "cacheHitPct": 93.5,
         "turns": 125
       },
@@ -952,7 +952,7 @@
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
         "totalPct": 0.7,
-        "freshPct": 1.4,
+        "freshPct": 1.3,
         "cacheHitPct": 88,
         "turns": 36
       },
@@ -1153,11 +1153,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
+  "leadStatus": "🟢 1 Agent Running (OClockBolt)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "04:50 AM IST (Dec 16)",
+    "asOf": "10:18 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1497,11 +1497,11 @@
         "hour": 4,
         "label": "04–05 AM",
         "status": "working",
-        "isCurrent": true,
+        "isCurrent": false,
         "workingMin": 22,
         "holdMin": 0,
-        "idleMin": 0,
-        "summary": "Current hour (live · Dec 16) · Running: OClockMargin",
+        "idleMin": 38,
+        "summary": "Completed hour · Running: OClockMargin",
         "activeAgents": [
           "agent-18",
           "agent-2",
@@ -1511,6 +1511,86 @@
           "agent-6",
           "agent-10",
           "agent-9"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 5,
+        "label": "05–06 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 6,
+        "label": "06–07 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 7,
+        "label": "07–08 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 8,
+        "label": "08–09 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 9,
+        "label": "09–10 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 10,
+        "label": "10–11 AM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 18,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live · Dec 16) · Running: OClockBolt",
+        "activeAgents": [
+          "agent-2"
         ]
       }
     ],
@@ -1639,14 +1719,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "04:50 AM IST",
-    "grandTotalTokens": 463664526,
-    "grandFreshPlusOutput": 34034306,
-    "grandInputTokens": 30778415,
-    "grandCacheReadTokens": 429630220,
-    "grandOutputTokens": 3255891,
-    "overallCacheHitPct": 93.3,
-    "totalTurns": 2416,
+    "asOf": "10:18 AM IST",
+    "grandTotalTokens": 465677492,
+    "grandFreshPlusOutput": 34627226,
+    "grandInputTokens": 31360756,
+    "grandCacheReadTokens": 431050266,
+    "grandOutputTokens": 3266470,
+    "overallCacheHitPct": 93.2,
+    "totalTurns": 2423,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -1655,15 +1735,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 986,
-        "inputTokens": 17833048,
-        "cacheReadTokens": 254132929,
-        "outputTokens": 1221227,
-        "freshPlusOutput": 19054275,
-        "totalTokens": 273187204,
-        "totalPct": 58.7,
-        "freshPct": 56,
-        "cacheHitPct": 93.4
+        "turns": 993,
+        "inputTokens": 18415389,
+        "cacheReadTokens": 255552975,
+        "outputTokens": 1231806,
+        "freshPlusOutput": 19647195,
+        "totalTokens": 275200170,
+        "totalPct": 59,
+        "freshPct": 56.8,
+        "cacheHitPct": 93.3
       },
       {
         "id": "agent-9",
@@ -1677,8 +1757,8 @@
         "outputTokens": 171431,
         "freshPlusOutput": 1868086,
         "totalTokens": 31811752,
-        "totalPct": 6.9,
-        "freshPct": 5.5,
+        "totalPct": 6.8,
+        "freshPct": 5.4,
         "cacheHitPct": 94.6
       },
       {
@@ -1693,8 +1773,8 @@
         "outputTokens": 235762,
         "freshPlusOutput": 2268692,
         "totalTokens": 31764475,
-        "totalPct": 6.9,
-        "freshPct": 6.7,
+        "totalPct": 6.8,
+        "freshPct": 6.6,
         "cacheHitPct": 93.6
       },
       {
@@ -1726,7 +1806,7 @@
         "freshPlusOutput": 1527619,
         "totalTokens": 21944010,
         "totalPct": 4.7,
-        "freshPct": 4.5,
+        "freshPct": 4.4,
         "cacheHitPct": 93.5
       },
       {
@@ -1742,7 +1822,7 @@
         "freshPlusOutput": 1430034,
         "totalTokens": 21411737,
         "totalPct": 4.6,
-        "freshPct": 4.2,
+        "freshPct": 4.1,
         "cacheHitPct": 94.3
       },
       {
@@ -1758,7 +1838,7 @@
         "freshPlusOutput": 1009458,
         "totalTokens": 12650702,
         "totalPct": 2.7,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 93.3
       },
       {
@@ -1789,7 +1869,7 @@
         "outputTokens": 115456,
         "freshPlusOutput": 829871,
         "totalTokens": 10010874,
-        "totalPct": 2.2,
+        "totalPct": 2.1,
         "freshPct": 2.4,
         "cacheHitPct": 92.8
       },
@@ -1822,7 +1902,7 @@
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
         "totalPct": 0.7,
-        "freshPct": 1.4,
+        "freshPct": 1.3,
         "cacheHitPct": 88
       },
       {
@@ -1838,7 +1918,7 @@
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
         "totalPct": 0.7,
-        "freshPct": 1.5,
+        "freshPct": 1.4,
         "cacheHitPct": 86.4
       },
       {
@@ -1870,7 +1950,7 @@
         "freshPlusOutput": 259659,
         "totalTokens": 1693349,
         "totalPct": 0.4,
-        "freshPct": 0.8,
+        "freshPct": 0.7,
         "cacheHitPct": 89.6
       },
       {
