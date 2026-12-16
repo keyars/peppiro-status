@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T10:23:01+05:30",
+  "updatedAt": "2026-12-16T10:28:16+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 277920863,
-        "freshPlusOutput": 19710025,
-        "totalPct": 58.7,
-        "freshPct": 55.9,
+        "totalTokens": 278511979,
+        "freshPlusOutput": 19725446,
+        "totalPct": 58.6,
+        "freshPct": 55.4,
         "cacheHitPct": 93.3,
-        "turns": 1002
+        "turns": 1004
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -211,7 +211,7 @@
         "totalTokens": 21411737,
         "freshPlusOutput": 1430034,
         "totalPct": 4.5,
-        "freshPct": 4.1,
+        "freshPct": 4,
         "cacheHitPct": 94.3,
         "turns": 117
       },
@@ -222,7 +222,7 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 100,
       "badge": "50/50 Genuine · 5,646 Load · 32/40 Prompts",
       "highlights": [
@@ -251,14 +251,14 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Live Cloud Run QA on peppiro-api-00009-h9r (Top-Up verified_search bypass & 0/1-call chat)",
+      "currentTask": "Live Cloud Run QA PASS on peppiro-api-00009-h9r (Top-Up verified_search bypass & 0/1-call chat verified, 0 orphaned docs)",
       "tokenStats": {
-        "totalTokens": 10010874,
-        "freshPlusOutput": 829871,
-        "totalPct": 2.1,
-        "freshPct": 2.4,
-        "cacheHitPct": 92.8,
-        "turns": 91
+        "totalTokens": 11819101,
+        "freshPlusOutput": 1054618,
+        "totalPct": 2.5,
+        "freshPct": 3,
+        "cacheHitPct": 92.1,
+        "turns": 100
       },
       "trustScore": 90,
       "trustEvidence": "Found 2 real ask.ts bugs live, verified 50/50 Genuine & 5,646/5,646 Load (0.000% err) & 16/16 user cleanups; minor gaps: k6 not installed (read-only Node fallback) & fixed own verifySpokenMatchesPlace regex bug."
@@ -434,7 +434,7 @@
       "tokenStats": {
         "totalTokens": 23353469,
         "freshPlusOutput": 1173237,
-        "totalPct": 5,
+        "totalPct": 4.9,
         "freshPct": 3.3,
         "cacheHitPct": 95.5,
         "turns": 130
@@ -703,7 +703,7 @@
       "tokenStats": {
         "totalTokens": 21944010,
         "freshPlusOutput": 1527619,
-        "totalPct": 4.7,
+        "totalPct": 4.6,
         "freshPct": 4.3,
         "cacheHitPct": 93.5,
         "turns": 125
@@ -750,7 +750,7 @@
       "tokenStats": {
         "totalTokens": 1180301,
         "freshPlusOutput": 308358,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.9,
         "cacheHitPct": 76.2,
         "turns": 17
@@ -1153,11 +1153,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockScout)",
+  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "10:23 AM IST (Dec 16)",
+    "asOf": "10:28 AM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1720,14 +1720,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "10:23 AM IST",
-    "grandTotalTokens": 471722471,
-    "grandFreshPlusOutput": 35280555,
-    "grandInputTokens": 31993999,
-    "grandCacheReadTokens": 436441916,
-    "grandOutputTokens": 3286556,
+    "asOf": "10:28 AM IST",
+    "grandTotalTokens": 474121814,
+    "grandFreshPlusOutput": 35520723,
+    "grandInputTokens": 32222389,
+    "grandCacheReadTokens": 438601091,
+    "grandOutputTokens": 3298334,
     "overallCacheHitPct": 93.2,
-    "totalTurns": 2444,
+    "totalTurns": 2455,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -1736,14 +1736,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1002,
-        "inputTokens": 18472258,
-        "cacheReadTokens": 258210838,
-        "outputTokens": 1237767,
-        "freshPlusOutput": 19710025,
-        "totalTokens": 277920863,
-        "totalPct": 58.7,
-        "freshPct": 55.9,
+        "turns": 1004,
+        "inputTokens": 18486364,
+        "cacheReadTokens": 258786533,
+        "outputTokens": 1239082,
+        "freshPlusOutput": 19725446,
+        "totalTokens": 278511979,
+        "totalPct": 58.6,
+        "freshPct": 55.4,
         "cacheHitPct": 93.3
       },
       {
@@ -1790,7 +1790,7 @@
         "outputTokens": 127574,
         "freshPlusOutput": 1173237,
         "totalTokens": 23353469,
-        "totalPct": 5,
+        "totalPct": 4.9,
         "freshPct": 3.3,
         "cacheHitPct": 95.5
       },
@@ -1806,7 +1806,7 @@
         "outputTokens": 107989,
         "freshPlusOutput": 1527619,
         "totalTokens": 21944010,
-        "totalPct": 4.7,
+        "totalPct": 4.6,
         "freshPct": 4.3,
         "cacheHitPct": 93.5
       },
@@ -1823,7 +1823,7 @@
         "freshPlusOutput": 1430034,
         "totalTokens": 21411737,
         "totalPct": 4.5,
-        "freshPct": 4.1,
+        "freshPct": 4,
         "cacheHitPct": 94.3
       },
       {
@@ -1843,6 +1843,22 @@
         "cacheHitPct": 91.1
       },
       {
+        "id": "agent-6",
+        "codename": "OClockScout",
+        "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
+        "avatar": "qa",
+        "sessions": 2,
+        "turns": 100,
+        "inputTokens": 928699,
+        "cacheReadTokens": 10764483,
+        "outputTokens": 125919,
+        "freshPlusOutput": 1054618,
+        "totalTokens": 11819101,
+        "totalPct": 2.5,
+        "freshPct": 3,
+        "cacheHitPct": 92.1
+      },
+      {
         "id": "agent-7",
         "codename": "OClockNova",
         "role": "Principal Full-Stack Admin & Security Web Engineer",
@@ -1857,22 +1873,6 @@
         "totalPct": 2.3,
         "freshPct": 3.2,
         "cacheHitPct": 91.1
-      },
-      {
-        "id": "agent-6",
-        "codename": "OClockScout",
-        "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
-        "avatar": "qa",
-        "sessions": 2,
-        "turns": 91,
-        "inputTokens": 714415,
-        "cacheReadTokens": 9181003,
-        "outputTokens": 115456,
-        "freshPlusOutput": 829871,
-        "totalTokens": 10010874,
-        "totalPct": 2.1,
-        "freshPct": 2.4,
-        "cacheHitPct": 92.8
       },
       {
         "id": "agent-11",
@@ -1982,7 +1982,7 @@
         "outputTokens": 35363,
         "freshPlusOutput": 308358,
         "totalTokens": 1180301,
-        "totalPct": 0.3,
+        "totalPct": 0.2,
         "freshPct": 0.9,
         "cacheHitPct": 76.2
       },
