@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T17:16:09+05:30",
+  "updatedAt": "2026-12-16T17:19:28+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 281844654,
-        "freshPlusOutput": 20416356,
-        "totalPct": 58.9,
-        "freshPct": 56.3,
+        "totalTokens": 283143077,
+        "freshPlusOutput": 20446546,
+        "totalPct": 58.6,
+        "freshPct": 55.2,
         "cacheHitPct": 93.2,
-        "turns": 1014
+        "turns": 1018
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -122,7 +122,7 @@
       "tokenStats": {
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
-        "totalPct": 0.7,
+        "totalPct": 0.6,
         "freshPct": 1.4,
         "cacheHitPct": 86.4,
         "turns": 44
@@ -167,8 +167,8 @@
       "tokenStats": {
         "totalTokens": 31764475,
         "freshPlusOutput": 2268692,
-        "totalPct": 6.7,
-        "freshPct": 6.3,
+        "totalPct": 6.6,
+        "freshPct": 6.2,
         "cacheHitPct": 93.6,
         "turns": 205
       },
@@ -210,7 +210,7 @@
       "tokenStats": {
         "totalTokens": 21411737,
         "freshPlusOutput": 1430034,
-        "totalPct": 4.5,
+        "totalPct": 4.4,
         "freshPct": 3.9,
         "cacheHitPct": 94.3,
         "turns": 117
@@ -390,8 +390,8 @@
       "tokenStats": {
         "totalTokens": 31811752,
         "freshPlusOutput": 1868086,
-        "totalPct": 6.7,
-        "freshPct": 5.2,
+        "totalPct": 6.6,
+        "freshPct": 5.1,
         "cacheHitPct": 94.6,
         "turns": 239
       },
@@ -434,7 +434,7 @@
       "tokenStats": {
         "totalTokens": 23353469,
         "freshPlusOutput": 1173237,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 3.2,
         "cacheHitPct": 95.5,
         "turns": 130
@@ -701,12 +701,12 @@
       "pending": [],
       "currentTask": "Built 0-token live status CLI (update-board.mjs) so In Progress is always live",
       "tokenStats": {
-        "totalTokens": 21944010,
-        "freshPlusOutput": 1527619,
-        "totalPct": 4.6,
-        "freshPct": 4.2,
-        "cacheHitPct": 93.5,
-        "turns": 125
+        "totalTokens": 24037279,
+        "freshPlusOutput": 1897472,
+        "totalPct": 5,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.6,
+        "turns": 131
       },
       "trustScore": 85,
       "trustEvidence": "Owns live dashboard & token telemetry reliably; docked for spending 4.47M tokens across 49 micro-update turns and leaving agent-18/19 unmapped & Unknown Agent unattributed in the 11:43 PM snapshot."
@@ -718,7 +718,7 @@
       "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
       "avatar": "mentor",
       "folder": "docs/AGENT_CHARTERS_AND_TRUST.md",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 100,
       "badge": "24-Agent Charter & Trust Audit",
       "highlights": [
@@ -744,17 +744,50 @@
         }
       ],
       "pending": [],
-      "currentTask": "Building OClockPrism (Agent 25) 0-token prompt compactor, token-savings ledger, charter & global OClock skill update",
+      "currentTask": "Built OClockPrism (Agent 25) CLI, charter (82% trust) & global skill",
       "trustScore": 85,
       "trustEvidence": "Established Peppiro’s first formal Principal Charters, exact 313.0M-token subagent-vs-normal audit & evidence-backed 24-agent Trust baseline; newly created role awaiting multi-sprint enforcement.",
       "tokenStats": {
-        "totalTokens": 1180301,
-        "freshPlusOutput": 308358,
-        "totalPct": 0.2,
-        "freshPct": 0.9,
-        "cacheHitPct": 76.2,
-        "turns": 17
+        "totalTokens": 2681033,
+        "freshPlusOutput": 463175,
+        "totalPct": 0.6,
+        "freshPct": 1.3,
+        "cacheHitPct": 84.3,
+        "turns": 30
       }
+    },
+    {
+      "id": "agent-25",
+      "name": "Agent 25 · Prompt Optimizer",
+      "codename": "OClockPrism",
+      "role": "Principal Prompt & Token Compression Architect",
+      "avatar": "prism",
+      "folder": "scripts/oclock-prism.mjs · docs/status/prism-savings.json",
+      "status": "idle",
+      "percent": 100,
+      "badge": "0-Token CLI + Savings Tracker LIVE",
+      "highlights": [
+        {
+          "text": "Built 0-token deterministic prompt compactor & savings ledger CLI (scripts/oclock-prism.mjs)",
+          "completedAt": "2026-12-16T17:17:10+05:30"
+        },
+        {
+          "text": "Seeded docs/status/prism-savings.json (7 verified entries: Prompt Compression, Live App Gemini & 0-Token Scripts)",
+          "completedAt": "2026-12-16T17:17:44+05:30"
+        },
+        {
+          "text": "Compacted Keyar's Phase 2 Sprint prompt from 50 -> 24 tokens (52% saved) with full route & file targeting",
+          "completedAt": "2026-12-16T17:17:45+05:30"
+        },
+        {
+          "text": "Integrated OClockPrism into permanent Agent 25 charter & global oclock-multi-agent-os SKILL.md",
+          "completedAt": "2026-12-16T17:18:00+05:30"
+        }
+      ],
+      "pending": [],
+      "currentTask": "0-token prompt compactor live · Phase 2 prompt 50 -> 24 tok (52% saved)",
+      "trustScore": 82,
+      "trustEvidence": "0-token deterministic prompt compactor + verified savings ledger (52% Phase 2 prompt saved, 77.9% live Gemini savings, global OClock skill updated). Honest gap: needs multi-sprint real savings tracking before >= 90%."
     }
   ],
   "milestones": [
@@ -1145,7 +1178,7 @@
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 87.3,
         "turns": 12
       },
@@ -1153,11 +1186,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockMentor)",
+  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:16 PM IST (Dec 16)",
+    "asOf": "05:19 PM IST (Dec 16)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1813,14 +1846,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "05:16 PM IST",
-    "grandTotalTokens": 477454489,
-    "grandFreshPlusOutput": 36211633,
-    "grandInputTokens": 32897841,
-    "grandCacheReadTokens": 441242856,
-    "grandOutputTokens": 3313792,
-    "overallCacheHitPct": 93.1,
-    "totalTurns": 2465,
+    "asOf": "05:19 PM IST",
+    "grandTotalTokens": 482346913,
+    "grandFreshPlusOutput": 36766493,
+    "grandInputTokens": 33423723,
+    "grandCacheReadTokens": 445580420,
+    "grandOutputTokens": 3342770,
+    "overallCacheHitPct": 93,
+    "totalTurns": 2488,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -1829,14 +1862,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1014,
-        "inputTokens": 19161816,
-        "cacheReadTokens": 261428298,
-        "outputTokens": 1254540,
-        "freshPlusOutput": 20416356,
-        "totalTokens": 281844654,
-        "totalPct": 58.9,
-        "freshPct": 56.3,
+        "turns": 1018,
+        "inputTokens": 19189170,
+        "cacheReadTokens": 262696531,
+        "outputTokens": 1257376,
+        "freshPlusOutput": 20446546,
+        "totalTokens": 283143077,
+        "totalPct": 58.6,
+        "freshPct": 55.2,
         "cacheHitPct": 93.2
       },
       {
@@ -1851,8 +1884,8 @@
         "outputTokens": 171431,
         "freshPlusOutput": 1868086,
         "totalTokens": 31811752,
-        "totalPct": 6.7,
-        "freshPct": 5.2,
+        "totalPct": 6.6,
+        "freshPct": 5.1,
         "cacheHitPct": 94.6
       },
       {
@@ -1867,9 +1900,25 @@
         "outputTokens": 235762,
         "freshPlusOutput": 2268692,
         "totalTokens": 31764475,
-        "totalPct": 6.7,
-        "freshPct": 6.3,
+        "totalPct": 6.6,
+        "freshPct": 6.2,
         "cacheHitPct": 93.6
+      },
+      {
+        "id": "agent-23",
+        "codename": "OClockBoard",
+        "role": "Principal Telemetry & Status Engineering Lead",
+        "avatar": "board",
+        "sessions": 1,
+        "turns": 131,
+        "inputTokens": 1777960,
+        "cacheReadTokens": 22139807,
+        "outputTokens": 119512,
+        "freshPlusOutput": 1897472,
+        "totalTokens": 24037279,
+        "totalPct": 5,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.6
       },
       {
         "id": "agent-10",
@@ -1883,25 +1932,9 @@
         "outputTokens": 127574,
         "freshPlusOutput": 1173237,
         "totalTokens": 23353469,
-        "totalPct": 4.9,
+        "totalPct": 4.8,
         "freshPct": 3.2,
         "cacheHitPct": 95.5
-      },
-      {
-        "id": "agent-23",
-        "codename": "OClockBoard",
-        "role": "Principal Telemetry & Status Engineering Lead",
-        "avatar": "board",
-        "sessions": 1,
-        "turns": 125,
-        "inputTokens": 1419630,
-        "cacheReadTokens": 20416391,
-        "outputTokens": 107989,
-        "freshPlusOutput": 1527619,
-        "totalTokens": 21944010,
-        "totalPct": 4.6,
-        "freshPct": 4.2,
-        "cacheHitPct": 93.5
       },
       {
         "id": "agent-5",
@@ -1915,7 +1948,7 @@
         "outputTokens": 216459,
         "freshPlusOutput": 1430034,
         "totalTokens": 21411737,
-        "totalPct": 4.5,
+        "totalPct": 4.4,
         "freshPct": 3.9,
         "cacheHitPct": 94.3
       },
@@ -2011,9 +2044,25 @@
         "outputTokens": 85203,
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
-        "totalPct": 0.7,
+        "totalPct": 0.6,
         "freshPct": 1.4,
         "cacheHitPct": 86.4
+      },
+      {
+        "id": "agent-24",
+        "codename": "OClockMentor",
+        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
+        "avatar": "mentor",
+        "sessions": 1,
+        "turns": 30,
+        "inputTokens": 413193,
+        "cacheReadTokens": 2217858,
+        "outputTokens": 49982,
+        "freshPlusOutput": 463175,
+        "totalTokens": 2681033,
+        "totalPct": 0.6,
+        "freshPct": 1.3,
+        "cacheHitPct": 84.3
       },
       {
         "id": "agent-16",
@@ -2064,22 +2113,6 @@
         "cacheHitPct": 87
       },
       {
-        "id": "agent-24",
-        "codename": "OClockMentor",
-        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
-        "avatar": "mentor",
-        "sessions": 1,
-        "turns": 17,
-        "inputTokens": 272995,
-        "cacheReadTokens": 871943,
-        "outputTokens": 35363,
-        "freshPlusOutput": 308358,
-        "totalTokens": 1180301,
-        "totalPct": 0.2,
-        "freshPct": 0.9,
-        "cacheHitPct": 76.2
-      },
-      {
         "id": "agent-22",
         "codename": "OClockRank",
         "role": "Principal SEO, AEO & GEO Search Architect",
@@ -2092,7 +2125,7 @@
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 87.3
       },
       {
@@ -2206,6 +2239,144 @@
         "totalPct": 0,
         "freshPct": 0.1,
         "cacheHitPct": 28.8
+      }
+    ]
+  },
+  "prismSavings": {
+    "agent": "OClockPrism (Agent 25)",
+    "updatedAt": "2026-12-16T11:47:44.158Z",
+    "totals": {
+      "totalBaselineTokens": 544144,
+      "totalActualTokens": 927,
+      "totalSavedTokens": 543217,
+      "savedPct": 99.8,
+      "entriesCount": 7
+    },
+    "byCategory": {
+      "prompt_brief": {
+        "entriesCount": 1,
+        "baselineTokens": 50,
+        "actualTokens": 24,
+        "savedTokens": 26,
+        "savedPct": 52
+      },
+      "app_gemini": {
+        "entriesCount": 4,
+        "baselineTokens": 4094,
+        "actualTokens": 903,
+        "savedTokens": 3191,
+        "savedPct": 77.9
+      },
+      "zero_token_script": {
+        "entriesCount": 2,
+        "baselineTokens": 540000,
+        "actualTokens": 0,
+        "savedTokens": 540000,
+        "savedPct": 100
+      }
+    },
+    "entries": [
+      {
+        "id": "app_gemini-where-am-i-deterministic-fast-path",
+        "timestamp": "2026-12-16T11:47:43.235Z",
+        "category": "app_gemini",
+        "label": "where_am_i deterministic fast-path",
+        "basis": "measured",
+        "baselineTokens": 1327,
+        "actualTokens": 0,
+        "savedTokens": 1327,
+        "savedPct": 100,
+        "notes": "Verified in docs/oclock-margin-report.md (:countTokens + live E2E): 1327 -> 0 Gemini tokens"
+      },
+      {
+        "id": "app_gemini-hello-good-morning-greeting-fast-path",
+        "timestamp": "2026-12-16T11:47:43.368Z",
+        "category": "app_gemini",
+        "label": "Hello good morning greeting fast-path",
+        "basis": "measured",
+        "baselineTokens": 808,
+        "actualTokens": 0,
+        "savedTokens": 808,
+        "savedPct": 100,
+        "notes": "Verified vs LIVE_TESTING_OPTIMIZATION_LOG.md baseline (Hello good morning = 808 input tok across 2 Gemini calls -> 0 deterministic)"
+      },
+      {
+        "id": "app_gemini-standard-chat-2-call-to-1-call-collapse",
+        "timestamp": "2026-12-16T11:47:43.495Z",
+        "category": "app_gemini",
+        "label": "Standard chat 2-call to 1-call collapse",
+        "basis": "measured",
+        "baselineTokens": 794,
+        "actualTokens": 358,
+        "savedTokens": 436,
+        "savedPct": 54.9,
+        "notes": "Verified vs LIVE_TESTING_OPTIMIZATION_LOG.md (2-call chat 794 tok -> 1-call 358 tok)"
+      },
+      {
+        "id": "app_gemini-static-system-prompt-trim-iropersona-call-1-2",
+        "timestamp": "2026-12-16T11:47:43.727Z",
+        "category": "app_gemini",
+        "label": "Static system prompt trim (iroPersona Call 1+2)",
+        "basis": "measured",
+        "baselineTokens": 1165,
+        "actualTokens": 545,
+        "savedTokens": 620,
+        "savedPct": 53.2,
+        "notes": "Verified in docs/oclock-margin-report.md (Call 1 513 + Call 2 652 = 1165 -> 545 live prompt trim)"
+      },
+      {
+        "id": "zero_token_script-update-board-mjs-deterministic-status-syncs-10-r",
+        "timestamp": "2026-12-16T11:47:43.890Z",
+        "category": "zero_token_script",
+        "label": "update-board.mjs deterministic status syncs (10 runs)",
+        "basis": "estimated",
+        "baselineTokens": 450000,
+        "actualTokens": 0,
+        "savedTokens": 450000,
+        "savedPct": 100,
+        "notes": "Conservative estimate: 10 verified post-04:22 IST pushes (out of 13 peppiro-status commits) x ~45,000 fresh+output tok/OClockBoard LLM sync cycle"
+      },
+      {
+        "id": "zero_token_script-watch-keyar-tests-mjs-live-test-audits-2-runs",
+        "timestamp": "2026-12-16T11:47:44.025Z",
+        "category": "zero_token_script",
+        "label": "watch-keyar-tests.mjs live test audits (2 runs)",
+        "basis": "estimated",
+        "baselineTokens": 90000,
+        "actualTokens": 0,
+        "savedTokens": 90000,
+        "savedPct": 100,
+        "notes": "Conservative estimate: 2 verified Live Test Audits in LIVE_TESTING_OPTIMIZATION_LOG.md x ~45,000 fresh+output tok/manual OClockMargin audit cycle"
+      },
+      {
+        "id": "prompt-phase-2-sprint-drive-bugs-conversation-thread-wa",
+        "timestamp": "2026-12-16T11:47:44.157Z",
+        "category": "prompt_brief",
+        "label": "Phase 2 Sprint: Drive Bugs + Conversation Thread + Wake/Lock-Screen Voice + TestFlight Build 2",
+        "basis": "measured",
+        "baselineTokens": 50,
+        "actualTokens": 24,
+        "savedTokens": 26,
+        "savedPct": 52,
+        "rawPrompt": "Make all 3 of them, And Additionally Make sure as to keep every Thread as History as everything should be like a Conversation, and the app should not go to Lock screen and even after Lock Screen it should work.",
+        "optimizedPrompt": "Implement all 3; persist thread history as conversation; prevent idle lock screen; keep voice active post-lock.",
+        "route": [
+          "OClockBolt",
+          "OClockSwift",
+          "OClockDroid",
+          "OClockScout",
+          "OClockPixel",
+          "OClockSpark"
+        ],
+        "files": [
+          "backend/src/routes/ask.ts",
+          "backend/src/services/places.ts",
+          "ios/Peppiro/Views/Core/MainView.swift",
+          "ios/Peppiro/Services/VoiceService.swift",
+          "ios/Peppiro/Resources/Info.plist",
+          "android/app/src/main/java/app/peppiro/android/ui/screens/DriveScreens.kt"
+        ],
+        "notes": "Deterministic 0-token compaction via OClockPrism estimateTokens calibration."
       }
     ]
   }
