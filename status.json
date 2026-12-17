@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T17:59:17+05:30",
+  "updatedAt": "2026-12-17T18:03:10+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 449868160,
-        "freshPlusOutput": 30641077,
-        "totalPct": 41.5,
-        "freshPct": 40.9,
-        "cacheHitPct": 93.6,
-        "turns": 1625
+        "totalTokens": 453697727,
+        "freshPlusOutput": 30691696,
+        "totalPct": 41.6,
+        "freshPct": 41,
+        "cacheHitPct": 93.7,
+        "turns": 1635
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -81,7 +81,7 @@
       "tokenStats": {
         "totalTokens": 119478392,
         "freshPlusOutput": 6078648,
-        "totalPct": 11,
+        "totalPct": 10.9,
         "freshPct": 8.2,
         "cacheHitPct": 95.5,
         "turns": 505
@@ -168,7 +168,7 @@
         "totalTokens": 122984790,
         "freshPlusOutput": 6287367,
         "totalPct": 11.3,
-        "freshPct": 8.5,
+        "freshPct": 8.4,
         "cacheHitPct": 95.3,
         "turns": 492
       },
@@ -390,7 +390,7 @@
       "tokenStats": {
         "totalTokens": 88900883,
         "freshPlusOutput": 3522084,
-        "totalPct": 8.2,
+        "totalPct": 8.1,
         "freshPct": 4.7,
         "cacheHitPct": 96.3,
         "turns": 388
@@ -535,7 +535,7 @@
       "role": "Principal AI Economics, Prompt Caching & Margin Architect",
       "avatar": "margin",
       "folder": "backend/scripts/margin-audit.mjs · docs/",
-      "status": "in_progress",
+      "status": "idle",
       "highlights": [
         {
           "text": "Cut Gemini static system prompt tokens -49.5% (Call 1: 513->259) & -64.1% (Call 2: 652->234, 100% static/cacheable)",
@@ -559,16 +559,16 @@
         }
       ],
       "pending": [],
-      "currentTask": "Conducting honest global & India market pricing analysis for ₹299/₹499/₹699/₹999 (+ USD PPP tiers), writing strategy doc & adding Tab 7 comparison to Google Drive workbook",
+      "currentTask": "OClockMargin completed Global + India Pricing Strategy (₹299/₹499/₹699/₹999 + $4.99–$16.99 USD), docs/peppiro-global-pricing-strategy.md & Tab 7 (2,279 live formulas, 0 errors) synced to Google Drive; All Agents Idle",
       "trustScore": 88,
       "trustEvidence": "Cut static system prompts -49.5%/-64.1%, Where Am I -100% AI tokens, 0-credit trip_context follow-ups, verified 83.4%–94.7% margin; docked for ask.ts \"Highly rated\" edge case & unmapped token row.",
       "tokenStats": {
-        "totalTokens": 4090728,
-        "freshPlusOutput": 421575,
-        "totalPct": 0.4,
-        "freshPct": 0.6,
-        "cacheHitPct": 91.8,
-        "turns": 34
+        "totalTokens": 6968493,
+        "freshPlusOutput": 521217,
+        "totalPct": 0.6,
+        "freshPct": 0.7,
+        "cacheHitPct": 94.3,
+        "turns": 45
       }
     },
     {
@@ -1074,7 +1074,7 @@
         "totalTokens": 785679,
         "freshPlusOutput": 186121,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 79.7,
         "turns": 15
       },
@@ -1201,11 +1201,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockMargin)",
+  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:59 PM IST (Dec 17)",
+    "asOf": "06:03 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2084,11 +2084,11 @@
         "hour": 17,
         "label": "05–06 PM",
         "status": "working",
-        "isCurrent": true,
+        "isCurrent": false,
         "workingMin": 9,
         "holdMin": 0,
-        "idleMin": 0,
-        "summary": "Current hour (live · Dec 17) · Running: OClockBolt, OClockSwift, OClockStratos",
+        "idleMin": 51,
+        "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockStratos",
         "activeAgents": [
           "agent-2",
           "agent-4",
@@ -2098,6 +2098,19 @@
           "agent-18",
           "agent-6"
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 18,
+        "label": "06–07 PM",
+        "status": "idle",
+        "isCurrent": true,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 3,
+        "summary": "Current hour (live · Dec 17) · All Agents Idle · Standby (0 tokens)",
+        "activeAgents": []
       }
     ],
     "agentHours": [
@@ -2225,14 +2238,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "05:59 PM IST",
-    "grandTotalTokens": 1086092086,
-    "grandFreshPlusOutput": 74324874,
-    "grandInputTokens": 68529032,
-    "grandCacheReadTokens": 1011767212,
-    "grandOutputTokens": 5795842,
+    "asOf": "06:03 PM IST",
+    "grandTotalTokens": 1092799418,
+    "grandFreshPlusOutput": 74475135,
+    "grandInputTokens": 68634987,
+    "grandCacheReadTokens": 1018324283,
+    "grandOutputTokens": 5840148,
     "overallCacheHitPct": 93.7,
-    "totalTurns": 4716,
+    "totalTurns": 4737,
     "totalSessions": 51,
     "byAgent": [
       {
@@ -2241,15 +2254,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1625,
-        "inputTokens": 28562618,
-        "cacheReadTokens": 419227083,
-        "outputTokens": 2078459,
-        "freshPlusOutput": 30641077,
-        "totalTokens": 449868160,
-        "totalPct": 41.5,
-        "freshPct": 40.9,
-        "cacheHitPct": 93.6
+        "turns": 1635,
+        "inputTokens": 28606843,
+        "cacheReadTokens": 423006031,
+        "outputTokens": 2084853,
+        "freshPlusOutput": 30691696,
+        "totalTokens": 453697727,
+        "totalPct": 41.6,
+        "freshPct": 41,
+        "cacheHitPct": 93.7
       },
       {
         "id": "agent-4",
@@ -2264,7 +2277,7 @@
         "freshPlusOutput": 6287367,
         "totalTokens": 122984790,
         "totalPct": 11.3,
-        "freshPct": 8.5,
+        "freshPct": 8.4,
         "cacheHitPct": 95.3
       },
       {
@@ -2279,7 +2292,7 @@
         "outputTokens": 691243,
         "freshPlusOutput": 6078648,
         "totalTokens": 119478392,
-        "totalPct": 11,
+        "totalPct": 10.9,
         "freshPct": 8.2,
         "cacheHitPct": 95.5
       },
@@ -2295,7 +2308,7 @@
         "outputTokens": 218519,
         "freshPlusOutput": 3522084,
         "totalTokens": 88900883,
-        "totalPct": 8.2,
+        "totalPct": 8.1,
         "freshPct": 4.7,
         "cacheHitPct": 96.3
       },
@@ -2439,7 +2452,7 @@
         "outputTokens": 39058,
         "freshPlusOutput": 570372,
         "totalTokens": 8151727,
-        "totalPct": 0.8,
+        "totalPct": 0.7,
         "freshPct": 0.8,
         "cacheHitPct": 93.5
       },
@@ -2449,15 +2462,15 @@
         "role": "Principal AI Economics, Prompt Caching & Margin Architect",
         "avatar": "margin",
         "sessions": 1,
-        "turns": 34,
-        "inputTokens": 327457,
-        "cacheReadTokens": 3669153,
-        "outputTokens": 94118,
-        "freshPlusOutput": 421575,
-        "totalTokens": 4090728,
-        "totalPct": 0.4,
-        "freshPct": 0.6,
-        "cacheHitPct": 91.8
+        "turns": 45,
+        "inputTokens": 389187,
+        "cacheReadTokens": 6447276,
+        "outputTokens": 132030,
+        "freshPlusOutput": 521217,
+        "totalTokens": 6968493,
+        "totalPct": 0.6,
+        "freshPct": 0.7,
+        "cacheHitPct": 94.3
       },
       {
         "id": "agent-22",
@@ -2616,7 +2629,7 @@
         "freshPlusOutput": 186121,
         "totalTokens": 785679,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 79.7
       }
     ]
@@ -2832,36 +2845,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T12:29:17.655Z",
+    "measuredAt": "2026-12-17T12:33:12.608Z",
     "last1h": {
-      "turns": 283,
-      "freshPlusOutput": 2682133,
-      "totalTokens": 66761176
+      "turns": 301,
+      "freshPlusOutput": 2777004,
+      "totalTokens": 73115953
     },
     "last5h": {
-      "turns": 732,
-      "freshPlusOutput": 6859658,
-      "totalTokens": 183102817
+      "turns": 750,
+      "freshPlusOutput": 6998195,
+      "totalTokens": 189444910
     },
     "last24h": {
-      "turns": 2071,
-      "freshPlusOutput": 36889626,
-      "totalTokens": 546186198
+      "turns": 2059,
+      "freshPlusOutput": 36535824,
+      "totalTokens": 539346520
     },
     "baselineActiveHourFreshOut": 1599981,
     "burnMultiplier": 1.7,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1671,
-        "freshPlusOutput": 31978054,
-        "totalTokens": 453615811
+        "turns": 1653,
+        "freshPlusOutput": 31590181,
+        "totalTokens": 444373949
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 289,
-        "freshPlusOutput": 3666177,
-        "totalTokens": 78862201
+        "turns": 295,
+        "freshPlusOutput": 3700248,
+        "totalTokens": 81264385
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
