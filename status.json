@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T18:09:57+05:30",
+  "updatedAt": "2026-12-17T18:10:58+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 460128284,
-        "freshPlusOutput": 30789588,
+        "totalTokens": 461377872,
+        "freshPlusOutput": 30830161,
         "totalPct": 41.9,
-        "freshPct": 41,
+        "freshPct": 41.1,
         "cacheHitPct": 93.7,
-        "turns": 1651
+        "turns": 1654
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -81,7 +81,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -110,12 +110,12 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "OClockBolt shipped peppiro-api-00023-dqj (106/106 Vitest: greeting variety + Errors/Analytics + GA4 relay); OClockNova building Admin Errors & Analytics + Per-User Cleared-In-Version UI; OClockSwift finishing Build 6",
+      "currentTask": "Activating live Pro GA4 (G-SKPZCHDRYR): OClockBolt storing GA4_API_SECRET in GCP Secret Manager + enabling Cloud Run MP v2 relay; OClockNova wiring Pro gtag.js + custom events on peppiro-prod.web.app",
       "tokenStats": {
         "totalTokens": 119478392,
         "freshPlusOutput": 6078648,
         "totalPct": 10.9,
-        "freshPct": 8.2,
+        "freshPct": 8.1,
         "cacheHitPct": 95.5,
         "turns": 505
       },
@@ -321,11 +321,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockNova",
       "role": "Principal Full-Stack Admin & Security Web Engineer",
       "avatar": "admin",
-      "currentTask": "OClockNova deployed Admin Errors & Analytics + Per-User Drawer + Cleared-In-Version to peppiro-admin.web.app (29/29 Vitest); OClockDroid finishing Android Telemetry",
+      "currentTask": "Activating live Pro GA4 (G-SKPZCHDRYR): OClockBolt storing GA4_API_SECRET in GCP Secret Manager + enabling Cloud Run MP v2 relay; OClockNova wiring Pro gtag.js + custom events on peppiro-prod.web.app",
       "tokenStats": {
         "totalTokens": 65157844,
         "freshPlusOutput": 7290268,
@@ -1234,11 +1234,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockNova)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:09 PM IST (Dec 17)",
+    "asOf": "06:10 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2137,13 +2137,16 @@
         "dayTag": "Dec 17",
         "hour": 18,
         "label": "06–07 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": true,
         "workingMin": 0,
         "holdMin": 0,
         "idleMin": 3,
         "summary": "Current hour (live · Dec 17) · All Agents Idle · Standby (0 tokens)",
-        "activeAgents": []
+        "activeAgents": [
+          "agent-2",
+          "agent-7"
+        ]
       }
     ],
     "agentHours": [
@@ -2271,14 +2274,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "06:09 PM IST",
-    "grandTotalTokens": 1099229975,
-    "grandFreshPlusOutput": 74573027,
-    "grandInputTokens": 68718574,
-    "grandCacheReadTokens": 1024656948,
-    "grandOutputTokens": 5854453,
+    "asOf": "06:10 PM IST",
+    "grandTotalTokens": 1100479563,
+    "grandFreshPlusOutput": 74613600,
+    "grandInputTokens": 68753766,
+    "grandCacheReadTokens": 1025865963,
+    "grandOutputTokens": 5859834,
     "overallCacheHitPct": 93.7,
-    "totalTurns": 4753,
+    "totalTurns": 4756,
     "totalSessions": 51,
     "byAgent": [
       {
@@ -2287,14 +2290,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1651,
-        "inputTokens": 28690430,
-        "cacheReadTokens": 429338696,
-        "outputTokens": 2099158,
-        "freshPlusOutput": 30789588,
-        "totalTokens": 460128284,
+        "turns": 1654,
+        "inputTokens": 28725622,
+        "cacheReadTokens": 430547711,
+        "outputTokens": 2104539,
+        "freshPlusOutput": 30830161,
+        "totalTokens": 461377872,
         "totalPct": 41.9,
-        "freshPct": 41,
+        "freshPct": 41.1,
         "cacheHitPct": 93.7
       },
       {
@@ -2326,7 +2329,7 @@
         "freshPlusOutput": 6078648,
         "totalTokens": 119478392,
         "totalPct": 10.9,
-        "freshPct": 8.2,
+        "freshPct": 8.1,
         "cacheHitPct": 95.5
       },
       {
@@ -2878,36 +2881,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T12:39:59.529Z",
+    "measuredAt": "2026-12-17T12:40:58.920Z",
     "last1h": {
-      "turns": 293,
-      "freshPlusOutput": 2651896,
-      "totalTokens": 75019663
+      "turns": 289,
+      "freshPlusOutput": 2635897,
+      "totalTokens": 73860288
     },
     "last5h": {
-      "turns": 743,
-      "freshPlusOutput": 6838516,
-      "totalTokens": 189800185
+      "turns": 741,
+      "freshPlusOutput": 6863874,
+      "totalTokens": 188685444
     },
     "last24h": {
-      "turns": 2024,
-      "freshPlusOutput": 35378745,
-      "totalTokens": 525190174
+      "turns": 2016,
+      "freshPlusOutput": 35335165,
+      "totalTokens": 522388712
     },
     "baselineActiveHourFreshOut": 1599981,
-    "burnMultiplier": 1.7,
+    "burnMultiplier": 1.6,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1613,
-        "freshPlusOutput": 30444361,
-        "totalTokens": 428211075
+        "turns": 1604,
+        "freshPlusOutput": 30388558,
+        "totalTokens": 424959415
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 300,
-        "freshPlusOutput": 3688989,
-        "totalTokens": 83270913
+        "turns": 301,
+        "freshPlusOutput": 3701212,
+        "totalTokens": 83721111
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
