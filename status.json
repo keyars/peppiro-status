@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-16T18:21:55+05:30",
+  "updatedAt": "2026-12-17T07:04:16+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 302939709,
-        "freshPlusOutput": 20953934,
-        "totalPct": 47.9,
-        "freshPct": 50.5,
-        "cacheHitPct": 93.5,
-        "turns": 1068
+        "totalTokens": 306947394,
+        "freshPlusOutput": 22774070,
+        "totalPct": 46.4,
+        "freshPct": 44.8,
+        "cacheHitPct": 93,
+        "turns": 1077
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -48,7 +48,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -77,12 +77,12 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Cloud Run peppiro-api-00011-52c LIVE (70/70 tests, Admin from/to/user filters, questionUsageLog & billingTransparency)",
+      "currentTask": "Optimizing Google Maps query normalization & real uncached call telemetry (Bolt) + Admin 7-page Chromium QA (Aegis) + Mobile QA (Pixel/Spark)",
       "tokenStats": {
         "totalTokens": 41382857,
         "freshPlusOutput": 2359785,
-        "totalPct": 6.5,
-        "freshPct": 5.7,
+        "totalPct": 6.2,
+        "freshPct": 4.6,
         "cacheHitPct": 95,
         "turns": 170
       },
@@ -123,7 +123,7 @@
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
         "totalPct": 0.5,
-        "freshPct": 1.2,
+        "freshPct": 1,
         "cacheHitPct": 86.4,
         "turns": 44
       },
@@ -165,12 +165,12 @@
       "waitingForUser": "Submit Apple CarPlay entitlement (developer.apple.com/contact/carplay/) so Peppiro appears on your car screen.",
       "waitingAgent": "OClockSwift (Agent 4)",
       "tokenStats": {
-        "totalTokens": 59923015,
-        "freshPlusOutput": 3235067,
-        "totalPct": 9.5,
-        "freshPct": 7.8,
-        "cacheHitPct": 95.1,
-        "turns": 282
+        "totalTokens": 65278769,
+        "freshPlusOutput": 4904330,
+        "totalPct": 9.8,
+        "freshPct": 9.6,
+        "cacheHitPct": 92.9,
+        "turns": 295
       },
       "trustScore": 86,
       "trustEvidence": "Verified 16/16 Xcode tests + physical iPhone install + TestFlight Build 1 (0.1.0) archived & uploaded to ASC (EXPORT SUCCEEDED). Honest gap: CarPlay entitlement & 45-min car pilot pending."
@@ -210,8 +210,8 @@
       "tokenStats": {
         "totalTokens": 48383178,
         "freshPlusOutput": 2069442,
-        "totalPct": 7.7,
-        "freshPct": 5,
+        "totalPct": 7.3,
+        "freshPct": 4.1,
         "cacheHitPct": 96.3,
         "turns": 185
       },
@@ -255,8 +255,8 @@
       "tokenStats": {
         "totalTokens": 14740193,
         "freshPlusOutput": 1318686,
-        "totalPct": 2.3,
-        "freshPct": 3.2,
+        "totalPct": 2.2,
+        "freshPct": 2.6,
         "cacheHitPct": 91.9,
         "turns": 113
       },
@@ -288,18 +288,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockNova",
       "role": "Principal Full-Stack Admin & Security Web Engineer",
       "avatar": "admin",
-      "currentTask": "Track A: Phase 2 QA (Pixel/Scout/Droid) | Track B: Admin 7-page URL routing, Date/User filters & 100% real telemetry (Bolt/Nova)",
+      "currentTask": "Optimizing Google Maps query normalization & real uncached call telemetry (Bolt) + Admin 7-page Chromium QA (Aegis) + Mobile QA (Pixel/Spark)",
       "tokenStats": {
-        "totalTokens": 33302824,
-        "freshPlusOutput": 1807488,
-        "totalPct": 5.3,
-        "freshPct": 4.4,
-        "cacheHitPct": 95.2,
-        "turns": 125
+        "totalTokens": 43152245,
+        "freshPlusOutput": 5786249,
+        "totalPct": 6.5,
+        "freshPct": 11.4,
+        "cacheHitPct": 87,
+        "turns": 147
       },
       "trustScore": 91,
       "trustEvidence": "Built & deployed Admin v2 (peppiro-admin.web.app) + Cloud Run peppiro-api-00005-sjc; 17/17 Vitest + 50/50 API + independently verified 12/12 live Chromium 200s."
@@ -325,16 +325,16 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockAegis",
       "role": "Principal AppSec & Live Browser QA Engineer",
       "avatar": "security",
-      "currentTask": "Admin v2 security, 401/403 & live Chromium QA 100% verified",
+      "currentTask": "Optimizing Google Maps query normalization & real uncached call telemetry (Bolt) + Admin 7-page Chromium QA (Aegis) + Mobile QA (Pixel/Spark)",
       "tokenStats": {
         "totalTokens": 960095,
         "freshPlusOutput": 161765,
-        "totalPct": 0.2,
-        "freshPct": 0.4,
+        "totalPct": 0.1,
+        "freshPct": 0.3,
         "cacheHitPct": 84.7,
         "turns": 17
       },
@@ -388,12 +388,12 @@
       "avatar": "ios_qa",
       "currentTask": "Track A: Phase 2 QA (Pixel/Scout/Droid) | Track B: Admin 7-page URL routing, Date/User filters & 100% real telemetry (Bolt/Nova)",
       "tokenStats": {
-        "totalTokens": 49865731,
-        "freshPlusOutput": 2354869,
-        "totalPct": 7.9,
-        "freshPct": 5.7,
-        "cacheHitPct": 95.6,
-        "turns": 289
+        "totalTokens": 55858880,
+        "freshPlusOutput": 3187245,
+        "totalPct": 8.4,
+        "freshPct": 6.3,
+        "cacheHitPct": 94.6,
+        "turns": 304
       },
       "trustScore": 93,
       "trustEvidence": "Verified 16/16 Xcode tests vs live Cloud Run + 21 App Store assets + all 8/8 IAP & Subscription products READY_TO_SUBMIT (175 territories & COMPLETE review shots via ASC API). Honest gap: XCUITests run under -UITEST_MODE."
@@ -432,12 +432,12 @@
       "avatar": "android_qa",
       "currentTask": "Android Phase 2 QA (OClockSpark, 83/83 unit tests) while Admin real-data (Bolt/Nova) & iOS Phase 2 QA (Swift/Pixel) complete",
       "tokenStats": {
-        "totalTokens": 28700087,
-        "freshPlusOutput": 1537268,
-        "totalPct": 4.5,
-        "freshPct": 3.7,
-        "cacheHitPct": 95.1,
-        "turns": 147
+        "totalTokens": 34310791,
+        "freshPlusOutput": 2633598,
+        "totalPct": 5.2,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.8,
+        "turns": 163
       },
       "trustScore": 80,
       "trustEvidence": "Built 17 Compose QA tests (35/35 pass), caught & fixed spoken-Yes Maps handoff bug, 13/13 security checks; docked for 0 attached emulators/devices (connectedDebugAndroidTest unrun)."
@@ -475,8 +475,8 @@
       "tokenStats": {
         "totalTokens": 7393402,
         "freshPlusOutput": 611033,
-        "totalPct": 1.2,
-        "freshPct": 1.5,
+        "totalPct": 1.1,
+        "freshPct": 1.2,
         "cacheHitPct": 93,
         "turns": 65
       },
@@ -521,7 +521,7 @@
         "totalTokens": 449540,
         "freshPlusOutput": 166773,
         "totalPct": 0.1,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 66.7,
         "turns": 21
       },
@@ -566,7 +566,7 @@
         "totalTokens": 807721,
         "freshPlusOutput": 113509,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 88.2,
         "turns": 15
       }
@@ -663,7 +663,7 @@
         "totalTokens": 1693349,
         "freshPlusOutput": 259659,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 89.6,
         "turns": 16
       },
@@ -703,8 +703,8 @@
       "tokenStats": {
         "totalTokens": 25121320,
         "freshPlusOutput": 1908598,
-        "totalPct": 4,
-        "freshPct": 4.6,
+        "totalPct": 3.8,
+        "freshPct": 3.8,
         "cacheHitPct": 92.8,
         "turns": 134
       },
@@ -751,7 +751,7 @@
         "totalTokens": 2681033,
         "freshPlusOutput": 463175,
         "totalPct": 0.4,
-        "freshPct": 1.1,
+        "freshPct": 0.9,
         "cacheHitPct": 84.3,
         "turns": 30
       }
@@ -985,7 +985,7 @@
         "totalTokens": 3211646,
         "freshPlusOutput": 465384,
         "totalPct": 0.5,
-        "freshPct": 1.1,
+        "freshPct": 0.9,
         "cacheHitPct": 88,
         "turns": 36
       },
@@ -1026,7 +1026,7 @@
         "totalTokens": 923898,
         "freshPlusOutput": 147510,
         "totalPct": 0.1,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 88.9,
         "turns": 15
       },
@@ -1102,7 +1102,7 @@
         "totalTokens": 1327591,
         "freshPlusOutput": 202879,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 87,
         "turns": 19
       },
@@ -1143,7 +1143,7 @@
         "totalTokens": 2615997,
         "freshPlusOutput": 277380,
         "totalPct": 0.4,
-        "freshPct": 0.7,
+        "freshPct": 0.5,
         "cacheHitPct": 92,
         "turns": 44
       },
@@ -1178,7 +1178,7 @@
         "totalTokens": 1067520,
         "freshPlusOutput": 163533,
         "totalPct": 0.2,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 87.3,
         "turns": 12
       },
@@ -1186,11 +1186,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 4 Agents Running (OClockSwift, OClockNova, OClockPixel, OClockSpark)",
+  "leadStatus": "🟢 5 Agents Running (OClockBolt, OClockSwift, OClockAegis, OClockPixel, OClockSpark)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:21 PM IST (Dec 16)",
+    "asOf": "07:04 AM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1732,16 +1732,191 @@
         "hour": 18,
         "label": "06–07 PM",
         "status": "working",
-        "isCurrent": true,
+        "isCurrent": false,
         "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 0,
-        "summary": "Current hour (live · Dec 16) · Running: OClockBolt, OClockSwift, OClockDroid, OClockNova, OClockPixel",
+        "idleMin": 57,
+        "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockDroid, OClockNova, OClockPixel",
         "activeAgents": [
           "agent-2",
           "agent-4",
           "agent-5",
           "agent-7",
+          "agent-9",
+          "agent-10"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 19,
+        "label": "07–08 PM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 20,
+        "label": "08–09 PM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 21,
+        "label": "09–10 PM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 22,
+        "label": "10–11 PM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-16",
+        "dayTag": "Dec 16",
+        "hour": 23,
+        "label": "11 PM–12 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 0,
+        "label": "12–01 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 1,
+        "label": "01–02 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 2,
+        "label": "02–03 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 3,
+        "label": "03–04 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 4,
+        "label": "04–05 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 5,
+        "label": "05–06 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 6,
+        "label": "06–07 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 7,
+        "label": "07–08 AM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 4,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live · Dec 17) · Running: OClockBolt, OClockSwift, OClockAegis, OClockPixel, OClockSpark",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-8",
           "agent-9",
           "agent-10"
         ]
@@ -1872,14 +2047,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "06:21 PM IST",
-    "grandTotalTokens": 632305059,
-    "grandFreshPlusOutput": 41441084,
-    "grandInputTokens": 37670724,
-    "grandCacheReadTokens": 590863975,
-    "grandOutputTokens": 3770360,
-    "overallCacheHitPct": 94,
-    "totalTurns": 2885,
+    "asOf": "07:04 AM IST",
+    "grandTotalTokens": 663121772,
+    "grandFreshPlusOutput": 50837950,
+    "grandInputTokens": 47022409,
+    "grandCacheReadTokens": 612283822,
+    "grandOutputTokens": 3815541,
+    "overallCacheHitPct": 92.9,
+    "totalTurns": 2960,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -1888,15 +2063,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1068,
-        "inputTokens": 19627970,
-        "cacheReadTokens": 281985775,
-        "outputTokens": 1325964,
-        "freshPlusOutput": 20953934,
-        "totalTokens": 302939709,
-        "totalPct": 47.9,
-        "freshPct": 50.5,
-        "cacheHitPct": 93.5
+        "turns": 1077,
+        "inputTokens": 21430706,
+        "cacheReadTokens": 284173324,
+        "outputTokens": 1343364,
+        "freshPlusOutput": 22774070,
+        "totalTokens": 306947394,
+        "totalPct": 46.4,
+        "freshPct": 44.8,
+        "cacheHitPct": 93
       },
       {
         "id": "agent-4",
@@ -1904,15 +2079,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 3,
-        "turns": 282,
-        "inputTokens": 2945774,
-        "cacheReadTokens": 56687948,
-        "outputTokens": 289293,
-        "freshPlusOutput": 3235067,
-        "totalTokens": 59923015,
-        "totalPct": 9.5,
-        "freshPct": 7.8,
-        "cacheHitPct": 95.1
+        "turns": 295,
+        "inputTokens": 4612753,
+        "cacheReadTokens": 60374439,
+        "outputTokens": 291577,
+        "freshPlusOutput": 4904330,
+        "totalTokens": 65278769,
+        "totalPct": 9.8,
+        "freshPct": 9.6,
+        "cacheHitPct": 92.9
       },
       {
         "id": "agent-9",
@@ -1920,15 +2095,15 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 5,
-        "turns": 289,
-        "inputTokens": 2167471,
-        "cacheReadTokens": 47510862,
-        "outputTokens": 187398,
-        "freshPlusOutput": 2354869,
-        "totalTokens": 49865731,
-        "totalPct": 7.9,
-        "freshPct": 5.7,
-        "cacheHitPct": 95.6
+        "turns": 304,
+        "inputTokens": 2997028,
+        "cacheReadTokens": 52671635,
+        "outputTokens": 190217,
+        "freshPlusOutput": 3187245,
+        "totalTokens": 55858880,
+        "totalPct": 8.4,
+        "freshPct": 6.3,
+        "cacheHitPct": 94.6
       },
       {
         "id": "agent-5",
@@ -1942,9 +2117,25 @@
         "outputTokens": 303932,
         "freshPlusOutput": 2069442,
         "totalTokens": 48383178,
-        "totalPct": 7.7,
-        "freshPct": 5,
+        "totalPct": 7.3,
+        "freshPct": 4.1,
         "cacheHitPct": 96.3
+      },
+      {
+        "id": "agent-7",
+        "codename": "OClockNova",
+        "role": "Principal Full-Stack Admin & Security Web Engineer",
+        "avatar": "admin",
+        "sessions": 2,
+        "turns": 147,
+        "inputTokens": 5561851,
+        "cacheReadTokens": 37365996,
+        "outputTokens": 224398,
+        "freshPlusOutput": 5786249,
+        "totalTokens": 43152245,
+        "totalPct": 6.5,
+        "freshPct": 11.4,
+        "cacheHitPct": 87
       },
       {
         "id": "agent-2",
@@ -1958,25 +2149,9 @@
         "outputTokens": 304160,
         "freshPlusOutput": 2359785,
         "totalTokens": 41382857,
-        "totalPct": 6.5,
-        "freshPct": 5.7,
+        "totalPct": 6.2,
+        "freshPct": 4.6,
         "cacheHitPct": 95
-      },
-      {
-        "id": "agent-7",
-        "codename": "OClockNova",
-        "role": "Principal Full-Stack Admin & Security Web Engineer",
-        "avatar": "admin",
-        "sessions": 2,
-        "turns": 125,
-        "inputTokens": 1591203,
-        "cacheReadTokens": 31495336,
-        "outputTokens": 216285,
-        "freshPlusOutput": 1807488,
-        "totalTokens": 33302824,
-        "totalPct": 5.3,
-        "freshPct": 4.4,
-        "cacheHitPct": 95.2
       },
       {
         "id": "agent-10",
@@ -1984,15 +2159,15 @@
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
         "sessions": 2,
-        "turns": 147,
-        "inputTokens": 1394201,
-        "cacheReadTokens": 27162819,
-        "outputTokens": 143067,
-        "freshPlusOutput": 1537268,
-        "totalTokens": 28700087,
-        "totalPct": 4.5,
-        "freshPct": 3.7,
-        "cacheHitPct": 95.1
+        "turns": 163,
+        "inputTokens": 2475966,
+        "cacheReadTokens": 31677193,
+        "outputTokens": 157632,
+        "freshPlusOutput": 2633598,
+        "totalTokens": 34310791,
+        "totalPct": 5.2,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.8
       },
       {
         "id": "agent-23",
@@ -2006,8 +2181,8 @@
         "outputTokens": 121064,
         "freshPlusOutput": 1908598,
         "totalTokens": 25121320,
-        "totalPct": 4,
-        "freshPct": 4.6,
+        "totalPct": 3.8,
+        "freshPct": 3.8,
         "cacheHitPct": 92.8
       },
       {
@@ -2022,8 +2197,8 @@
         "outputTokens": 142936,
         "freshPlusOutput": 1318686,
         "totalTokens": 14740193,
-        "totalPct": 2.3,
-        "freshPct": 3.2,
+        "totalPct": 2.2,
+        "freshPct": 2.6,
         "cacheHitPct": 91.9
       },
       {
@@ -2038,8 +2213,8 @@
         "outputTokens": 98766,
         "freshPlusOutput": 611033,
         "totalTokens": 7393402,
-        "totalPct": 1.2,
-        "freshPct": 1.5,
+        "totalPct": 1.1,
+        "freshPct": 1.2,
         "cacheHitPct": 93
       },
       {
@@ -2055,7 +2230,7 @@
         "freshPlusOutput": 465384,
         "totalTokens": 3211646,
         "totalPct": 0.5,
-        "freshPct": 1.1,
+        "freshPct": 0.9,
         "cacheHitPct": 88
       },
       {
@@ -2071,7 +2246,7 @@
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
         "totalPct": 0.5,
-        "freshPct": 1.2,
+        "freshPct": 1,
         "cacheHitPct": 86.4
       },
       {
@@ -2087,7 +2262,7 @@
         "freshPlusOutput": 463175,
         "totalTokens": 2681033,
         "totalPct": 0.4,
-        "freshPct": 1.1,
+        "freshPct": 0.9,
         "cacheHitPct": 84.3
       },
       {
@@ -2103,7 +2278,7 @@
         "freshPlusOutput": 277380,
         "totalTokens": 2615997,
         "totalPct": 0.4,
-        "freshPct": 0.7,
+        "freshPct": 0.5,
         "cacheHitPct": 92
       },
       {
@@ -2119,7 +2294,7 @@
         "freshPlusOutput": 259659,
         "totalTokens": 1693349,
         "totalPct": 0.3,
-        "freshPct": 0.6,
+        "freshPct": 0.5,
         "cacheHitPct": 89.6
       },
       {
@@ -2135,7 +2310,7 @@
         "freshPlusOutput": 202879,
         "totalTokens": 1327591,
         "totalPct": 0.2,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 87
       },
       {
@@ -2151,7 +2326,7 @@
         "freshPlusOutput": 163533,
         "totalTokens": 1067520,
         "totalPct": 0.2,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 87.3
       },
       {
@@ -2166,8 +2341,8 @@
         "outputTokens": 17576,
         "freshPlusOutput": 161765,
         "totalTokens": 960095,
-        "totalPct": 0.2,
-        "freshPct": 0.4,
+        "totalPct": 0.1,
+        "freshPct": 0.3,
         "cacheHitPct": 84.7
       },
       {
@@ -2183,7 +2358,7 @@
         "freshPlusOutput": 147510,
         "totalTokens": 923898,
         "totalPct": 0.1,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 88.9
       },
       {
@@ -2215,7 +2390,7 @@
         "freshPlusOutput": 113509,
         "totalTokens": 807721,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 88.2
       },
       {
@@ -2247,7 +2422,7 @@
         "freshPlusOutput": 166773,
         "totalTokens": 449540,
         "totalPct": 0.1,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 66.7
       },
       {
