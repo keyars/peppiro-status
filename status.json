@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T17:14:42+05:30",
+  "updatedAt": "2026-12-17T17:15:45+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 426498247,
-        "freshPlusOutput": 29934851,
+        "totalTokens": 427543926,
+        "freshPlusOutput": 29956995,
         "totalPct": 40.9,
         "freshPct": 41.3,
         "cacheHitPct": 93.4,
-        "turns": 1533
+        "turns": 1539
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -79,12 +79,12 @@
       "avatar": "backend",
       "currentTask": "Wave 1: OClockBolt fixing greeting variety + building Per-User Errors/Analytics & GA4 relay API; OClockSwift fixing Build 5 CarPlay/Voice Turn-2 freeze + Telemetry + CarPlay Simulator (Build 6); OClockStratos creating Pro GA4 property in peppiro.app@gmail.com",
       "tokenStats": {
-        "totalTokens": 118139387,
-        "freshPlusOutput": 6063859,
+        "totalTokens": 118470242,
+        "freshPlusOutput": 6066827,
         "totalPct": 11.4,
         "freshPct": 8.4,
         "cacheHitPct": 95.4,
-        "turns": 501
+        "turns": 502
       },
       "trustScore": 91,
       "trustEvidence": "Verified Cloud Run peppiro-api-00006-8pg (52/52 Vitest, 50/50 Genuine, 5,646 Load, 7/7 targeted live fix PASS for follow-up regex & EN/HI/TA memoryAction; 0 5xx). Honest gap: full 40-prompt rerun deferred (~42m) to save Maps spend; write-load k6 pending."
@@ -165,12 +165,12 @@
       "avatar": "ios",
       "currentTask": "Wave 1: OClockBolt fixing greeting variety + building Per-User Errors/Analytics & GA4 relay API; OClockSwift fixing Build 5 CarPlay/Voice Turn-2 freeze + Telemetry + CarPlay Simulator (Build 6); OClockStratos creating Pro GA4 property in peppiro.app@gmail.com",
       "tokenStats": {
-        "totalTokens": 115456729,
-        "freshPlusOutput": 6037842,
-        "totalPct": 11.1,
+        "totalTokens": 116327054,
+        "freshPlusOutput": 6046217,
+        "totalPct": 11.2,
         "freshPct": 8.4,
-        "cacheHitPct": 95.1,
-        "turns": 465
+        "cacheHitPct": 95.2,
+        "turns": 467
       },
       "trustScore": 90,
       "trustEvidence": "Verified 33/33 PeppiroTests (CARPLAY_ENABLED), codesign com.apple.developer.carplay-voice-based-conversation=true, physical iPhone v1.0.0 (Build 4) install & TestFlight upload (67bc3ac2...). Honest gap: live CarPlay dashboard & 45-min Chennai car pilot pending."
@@ -390,7 +390,7 @@
       "tokenStats": {
         "totalTokens": 88900883,
         "freshPlusOutput": 3522084,
-        "totalPct": 8.6,
+        "totalPct": 8.5,
         "freshPct": 4.9,
         "cacheHitPct": 96.3,
         "turns": 388
@@ -512,18 +512,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockStratos",
       "role": "Principal GCP, Firebase & Release Infra Architect",
       "avatar": "cloud",
-      "currentTask": "Retrying Pro GA4 setup in peppiro.app@gmail.com (Property, Web Stream, MP API Secret, Custom Dimensions & Key Events)",
+      "currentTask": "Chrome DevToolsActivePort still EPERM (macOS TCC requires Antigravity restart); offered 60-sec manual GA4 ID + API Secret paste; OClockBolt & OClockSwift running",
       "tokenStats": {
-        "totalTokens": 2163154,
-        "freshPlusOutput": 399398,
+        "totalTokens": 2206605,
+        "freshPlusOutput": 418609,
         "totalPct": 0.2,
         "freshPct": 0.6,
-        "cacheHitPct": 83.5,
-        "turns": 56
+        "cacheHitPct": 83,
+        "turns": 59
       },
       "trustScore": 89,
       "trustEvidence": "Bootstrapped peppiro-prod end-to-end (INR billing, Secrets, Firestore, Identity Toolkit Apple/Email/Google, Cloud Run + 2 Hosting sites); docked for custom DNS/Sarvam pending & 66.7% burst cache rate."
@@ -1201,11 +1201,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 3 Agents Running (OClockBolt, OClockSwift, OClockStratos)",
+  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockSwift)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:14 PM IST (Dec 17)",
+    "asOf": "05:15 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2221,14 +2221,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "05:14 PM IST",
-    "grandTotalTokens": 1038867528,
-    "grandFreshPlusOutput": 72153842,
-    "grandInputTokens": 66645874,
-    "grandCacheReadTokens": 966713686,
-    "grandOutputTokens": 5507968,
+    "asOf": "05:15 PM IST",
+    "grandTotalTokens": 1041157838,
+    "grandFreshPlusOutput": 72206540,
+    "grandInputTokens": 66694006,
+    "grandCacheReadTokens": 968951298,
+    "grandOutputTokens": 5512534,
     "overallCacheHitPct": 93.6,
-    "totalTurns": 4503,
+    "totalTurns": 4515,
     "totalSessions": 51,
     "byAgent": [
       {
@@ -2237,12 +2237,12 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1533,
-        "inputTokens": 27974015,
-        "cacheReadTokens": 396563396,
-        "outputTokens": 1960836,
-        "freshPlusOutput": 29934851,
-        "totalTokens": 426498247,
+        "turns": 1539,
+        "inputTokens": 27993751,
+        "cacheReadTokens": 397586931,
+        "outputTokens": 1963244,
+        "freshPlusOutput": 29956995,
+        "totalTokens": 427543926,
         "totalPct": 40.9,
         "freshPct": 41.3,
         "cacheHitPct": 93.4
@@ -2253,12 +2253,12 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 2,
-        "turns": 501,
-        "inputTokens": 5376437,
-        "cacheReadTokens": 112075528,
-        "outputTokens": 687422,
-        "freshPlusOutput": 6063859,
-        "totalTokens": 118139387,
+        "turns": 502,
+        "inputTokens": 5379324,
+        "cacheReadTokens": 112403415,
+        "outputTokens": 687503,
+        "freshPlusOutput": 6066827,
+        "totalTokens": 118470242,
         "totalPct": 11.4,
         "freshPct": 8.4,
         "cacheHitPct": 95.4
@@ -2269,15 +2269,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 3,
-        "turns": 465,
-        "inputTokens": 5591330,
-        "cacheReadTokens": 109418887,
-        "outputTokens": 446512,
-        "freshPlusOutput": 6037842,
-        "totalTokens": 115456729,
-        "totalPct": 11.1,
+        "turns": 467,
+        "inputTokens": 5598334,
+        "cacheReadTokens": 110280837,
+        "outputTokens": 447883,
+        "freshPlusOutput": 6046217,
+        "totalTokens": 116327054,
+        "totalPct": 11.2,
         "freshPct": 8.4,
-        "cacheHitPct": 95.1
+        "cacheHitPct": 95.2
       },
       {
         "id": "agent-9",
@@ -2291,7 +2291,7 @@
         "outputTokens": 218519,
         "freshPlusOutput": 3522084,
         "totalTokens": 88900883,
-        "totalPct": 8.6,
+        "totalPct": 8.5,
         "freshPct": 4.9,
         "cacheHitPct": 96.3
       },
@@ -2509,15 +2509,15 @@
         "role": "Principal GCP, Firebase & Release Infra Architect",
         "avatar": "cloud",
         "sessions": 7,
-        "turns": 56,
-        "inputTokens": 347778,
-        "cacheReadTokens": 1763756,
-        "outputTokens": 51620,
-        "freshPlusOutput": 399398,
-        "totalTokens": 2163154,
+        "turns": 59,
+        "inputTokens": 366283,
+        "cacheReadTokens": 1787996,
+        "outputTokens": 52326,
+        "freshPlusOutput": 418609,
+        "totalTokens": 2206605,
         "totalPct": 0.2,
         "freshPct": 0.6,
-        "cacheHitPct": 83.5
+        "cacheHitPct": 83
       },
       {
         "id": "agent-20",
@@ -2828,36 +2828,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T11:44:43.669Z",
+    "measuredAt": "2026-12-17T11:45:46.068Z",
     "last1h": {
-      "turns": 193,
-      "freshPlusOutput": 1741971,
-      "totalTokens": 51396304
+      "turns": 205,
+      "freshPlusOutput": 1794669,
+      "totalTokens": 53686614
     },
     "last5h": {
-      "turns": 745,
-      "freshPlusOutput": 7290990,
-      "totalTokens": 183931300
+      "turns": 744,
+      "freshPlusOutput": 7274352,
+      "totalTokens": 182401506
     },
     "last24h": {
-      "turns": 2135,
-      "freshPlusOutput": 39626388,
-      "totalTokens": 595896224
+      "turns": 2146,
+      "freshPlusOutput": 39358735,
+      "totalTokens": 597866183
     },
     "baselineActiveHourFreshOut": 1599981,
     "burnMultiplier": 1.1,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1764,
-        "freshPlusOutput": 34674892,
-        "totalTokens": 507973235
+        "turns": 1772,
+        "freshPlusOutput": 34394659,
+        "totalTokens": 509387588
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 268,
-        "freshPlusOutput": 3885054,
-        "totalTokens": 76113091
+        "turns": 271,
+        "freshPlusOutput": 3897634,
+        "totalTokens": 76668697
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
