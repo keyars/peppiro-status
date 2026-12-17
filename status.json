@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T11:41:00+05:30",
+  "updatedAt": "2026-12-17T11:50:53+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 347703238,
-        "freshPlusOutput": 27042032,
-        "totalPct": 41.5,
-        "freshPct": 42.6,
-        "cacheHitPct": 92.6,
-        "turns": 1246
+        "totalTokens": 351716923,
+        "freshPlusOutput": 27133722,
+        "totalPct": 41.9,
+        "freshPct": 42.7,
+        "cacheHitPct": 92.7,
+        "turns": 1257
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -48,7 +48,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -77,7 +77,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Store SEO LIVE (156/156 checks PASS), Cloud Run BigQuery Invoice API LIVE, Admin UI LIVE (20/20); OClockAegis running final 1-page Chromium check",
+      "currentTask": "Batch 1 (Chat P0s): Today's Date + Search Grounding, Global IRO Style Memory, Live Speed + TRAFFIC_AWARE ETA, /v1/payments/history, & Admin Real Cost/Ledger UI",
       "tokenStats": {
         "totalTokens": 52471428,
         "freshPlusOutput": 3679113,
@@ -167,7 +167,7 @@
       "tokenStats": {
         "totalTokens": 88293435,
         "freshPlusOutput": 5417093,
-        "totalPct": 10.6,
+        "totalPct": 10.5,
         "freshPct": 8.5,
         "cacheHitPct": 94.2,
         "turns": 371
@@ -210,7 +210,7 @@
       "tokenStats": {
         "totalTokens": 54698104,
         "freshPlusOutput": 2598931,
-        "totalPct": 6.6,
+        "totalPct": 6.5,
         "freshPct": 4.1,
         "cacheHitPct": 95.8,
         "turns": 198
@@ -288,15 +288,15 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockNova",
       "role": "Principal Full-Stack Admin & Security Web Engineer",
       "avatar": "admin",
-      "currentTask": "Store SEO LIVE (156/156 checks PASS), Cloud Run BigQuery Invoice API LIVE, Admin UI LIVE (20/20); OClockAegis running final 1-page Chromium check",
+      "currentTask": "Batch 1 (Chat P0s): Today's Date + Search Grounding, Global IRO Style Memory, Live Speed + TRAFFIC_AWARE ETA, /v1/payments/history, & Admin Real Cost/Ledger UI",
       "tokenStats": {
         "totalTokens": 48839365,
         "freshPlusOutput": 6292348,
-        "totalPct": 5.9,
+        "totalPct": 5.8,
         "freshPct": 9.9,
         "cacheHitPct": 87.5,
         "turns": 159
@@ -390,8 +390,8 @@
       "tokenStats": {
         "totalTokens": 88900883,
         "freshPlusOutput": 3522084,
-        "totalPct": 10.7,
-        "freshPct": 5.6,
+        "totalPct": 10.6,
+        "freshPct": 5.5,
         "cacheHitPct": 96.3,
         "turns": 388
       },
@@ -1200,11 +1200,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockNova)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "11:41 AM IST (Dec 17)",
+    "asOf": "11:50 AM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1992,7 +1992,9 @@
         "summary": "Current hour (live · Dec 17) · Running: OClockVault, OClockAegis",
         "activeAgents": [
           "agent-3",
-          "agent-8"
+          "agent-8",
+          "agent-2",
+          "agent-7"
         ]
       }
     ],
@@ -2121,14 +2123,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "11:41 AM IST",
-    "grandTotalTokens": 834104088,
-    "grandFreshPlusOutput": 63444754,
-    "grandInputTokens": 58986286,
-    "grandCacheReadTokens": 770659334,
-    "grandOutputTokens": 4458468,
+    "asOf": "11:50 AM IST",
+    "grandTotalTokens": 838117773,
+    "grandFreshPlusOutput": 63536444,
+    "grandInputTokens": 59064818,
+    "grandCacheReadTokens": 774581329,
+    "grandOutputTokens": 4471626,
     "overallCacheHitPct": 92.9,
-    "totalTurns": 3649,
+    "totalTurns": 3660,
     "totalSessions": 46,
     "byAgent": [
       {
@@ -2137,15 +2139,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1246,
-        "inputTokens": 25461997,
-        "cacheReadTokens": 320661206,
-        "outputTokens": 1580035,
-        "freshPlusOutput": 27042032,
-        "totalTokens": 347703238,
-        "totalPct": 41.5,
-        "freshPct": 42.6,
-        "cacheHitPct": 92.6
+        "turns": 1257,
+        "inputTokens": 25540529,
+        "cacheReadTokens": 324583201,
+        "outputTokens": 1593193,
+        "freshPlusOutput": 27133722,
+        "totalTokens": 351716923,
+        "totalPct": 41.9,
+        "freshPct": 42.7,
+        "cacheHitPct": 92.7
       },
       {
         "id": "agent-9",
@@ -2159,8 +2161,8 @@
         "outputTokens": 218519,
         "freshPlusOutput": 3522084,
         "totalTokens": 88900883,
-        "totalPct": 10.7,
-        "freshPct": 5.6,
+        "totalPct": 10.6,
+        "freshPct": 5.5,
         "cacheHitPct": 96.3
       },
       {
@@ -2175,7 +2177,7 @@
         "outputTokens": 326603,
         "freshPlusOutput": 5417093,
         "totalTokens": 88293435,
-        "totalPct": 10.6,
+        "totalPct": 10.5,
         "freshPct": 8.5,
         "cacheHitPct": 94.2
       },
@@ -2191,7 +2193,7 @@
         "outputTokens": 324179,
         "freshPlusOutput": 2598931,
         "totalTokens": 54698104,
-        "totalPct": 6.6,
+        "totalPct": 6.5,
         "freshPct": 4.1,
         "cacheHitPct": 95.8
       },
@@ -2223,7 +2225,7 @@
         "outputTokens": 237220,
         "freshPlusOutput": 6292348,
         "totalTokens": 48839365,
-        "totalPct": 5.9,
+        "totalPct": 5.8,
         "freshPct": 9.9,
         "cacheHitPct": 87.5
       },
@@ -2728,36 +2730,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T06:11:00.691Z",
+    "measuredAt": "2026-12-17T06:20:54.211Z",
     "last1h": {
-      "turns": 77,
-      "freshPlusOutput": 1750479,
-      "totalTokens": 19904060
+      "turns": 88,
+      "freshPlusOutput": 1842169,
+      "totalTokens": 23917745
     },
     "last5h": {
-      "turns": 723,
-      "freshPlusOutput": 18249045,
-      "totalTokens": 185443483
+      "turns": 734,
+      "freshPlusOutput": 18340735,
+      "totalTokens": 189457168
     },
     "last24h": {
-      "turns": 1245,
-      "freshPlusOutput": 30801355,
-      "totalTokens": 378956763
+      "turns": 1256,
+      "freshPlusOutput": 30893045,
+      "totalTokens": 382970448
     },
     "baselineActiveHourFreshOut": 1531978,
-    "burnMultiplier": 1.1,
+    "burnMultiplier": 1.2,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1159,
-        "freshPlusOutput": 27637423,
-        "totalTokens": 352716921
+        "turns": 1163,
+        "freshPlusOutput": 27683078,
+        "totalTokens": 354110149
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 81,
-        "freshPlusOutput": 2579416,
-        "totalTokens": 23583918
+        "turns": 88,
+        "freshPlusOutput": 2625451,
+        "totalTokens": 26204375
       }
     ]
   }
