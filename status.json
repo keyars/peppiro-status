@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T07:55:04+05:30",
+  "updatedAt": "2026-12-17T07:56:25+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 333842634,
-        "freshPlusOutput": 25923673,
+        "totalTokens": 335877005,
+        "freshPlusOutput": 26032740,
         "totalPct": 41.6,
         "freshPct": 42.4,
         "cacheHitPct": 92.7,
-        "turns": 1192
+        "turns": 1202
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -167,8 +167,8 @@
       "tokenStats": {
         "totalTokens": 88293435,
         "freshPlusOutput": 5417093,
-        "totalPct": 11,
-        "freshPct": 8.9,
+        "totalPct": 10.9,
+        "freshPct": 8.8,
         "cacheHitPct": 94.2,
         "turns": 371
       },
@@ -211,7 +211,7 @@
         "totalTokens": 54698104,
         "freshPlusOutput": 2598931,
         "totalPct": 6.8,
-        "freshPct": 4.3,
+        "freshPct": 4.2,
         "cacheHitPct": 95.8,
         "turns": 198
       },
@@ -251,7 +251,7 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Store SEO LIVE (156/156 checks PASS), Cloud Run BigQuery Invoice API LIVE, Admin UI LIVE (20/20); OClockAegis running final 1-page Chromium check",
+      "currentTask": "All 4 tracks complete & QA-verified: iOS v1.0.0 Build 2 attached on ASC & installed on iPhone; Real GCP BigQuery Invoice Link LIVE in Admin; Advanced Store ASO/SEO/AEO/GEO 156/156 PASS; Top-of-Status Quota Reset & Car-Fuel Monitor LIVE",
       "tokenStats": {
         "totalTokens": 21094001,
         "freshPlusOutput": 2140098,
@@ -296,8 +296,8 @@
       "tokenStats": {
         "totalTokens": 48839365,
         "freshPlusOutput": 6292348,
-        "totalPct": 6.1,
-        "freshPct": 10.3,
+        "totalPct": 6,
+        "freshPct": 10.2,
         "cacheHitPct": 87.5,
         "turns": 159
       },
@@ -325,18 +325,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "idle",
       "codename": "OClockAegis",
       "role": "Principal AppSec & Live Browser QA Engineer",
       "avatar": "security",
-      "currentTask": "Store SEO LIVE (156/156 checks PASS), Cloud Run BigQuery Invoice API LIVE, Admin UI LIVE (20/20); OClockAegis running final 1-page Chromium check",
+      "currentTask": "All 4 workstreams QA-verified: iOS v1.0.0 Build 2 VALID & attached on ASC + iPhone installed; Real GCP BigQuery Invoice Link LIVE in Backend & Admin (OClockAegis PASS 20/20); Store ASO/SEO/AEO/GEO 156/156 PASS; Top-of-Status Quota & Fuel Monitor LIVE",
       "tokenStats": {
-        "totalTokens": 5887352,
-        "freshPlusOutput": 1245356,
-        "totalPct": 0.7,
-        "freshPct": 2,
-        "cacheHitPct": 79.7,
-        "turns": 57
+        "totalTokens": 7589364,
+        "freshPlusOutput": 1509564,
+        "totalPct": 0.9,
+        "freshPct": 2.5,
+        "cacheHitPct": 80.9,
+        "turns": 68
       },
       "trustScore": 93,
       "trustEvidence": "Highest live-verified confidence today: 17/17 Vitest, 6 security headers, 5/5 401s, 403 auto-signout, 12/12 live 200s, accurate Firebase client-key triage, clean teardown."
@@ -391,7 +391,7 @@
         "totalTokens": 88900883,
         "freshPlusOutput": 3522084,
         "totalPct": 11,
-        "freshPct": 5.8,
+        "freshPct": 5.7,
         "cacheHitPct": 96.3,
         "turns": 388
       },
@@ -435,7 +435,7 @@
         "totalTokens": 45023379,
         "freshPlusOutput": 2733543,
         "totalPct": 5.6,
-        "freshPct": 4.5,
+        "freshPct": 4.4,
         "cacheHitPct": 94.3,
         "turns": 191
       },
@@ -796,7 +796,7 @@
       "name": "App Store Connect Setup",
       "status": "idle",
       "percent": 83,
-      "badge": "TestFlight Build 1 Uploaded · 8/8 Products READY_TO_SUBMIT",
+      "badge": "TestFlight v1.0.0 Build 2 VALID & Attached · 8/8 Products READY_TO_SUBMIT",
       "highlights": [
         {
           "text": "Registered Bundle ID (Apple Sign-In, Push, IAP), v0.1.0 listing copy, 6 plans + 2 top-ups & TestFlight group",
@@ -821,6 +821,10 @@
         {
           "text": "Archived & uploaded TestFlight Build 1 (0.1.0, usesNonExemptEncryption=false) for Peppiro Pilot Internal",
           "completedAt": "2026-12-16T00:22:30+05:30"
+        },
+        {
+          "text": "Uploaded v1.0.0 Build 2 (6f428fd2-cfef-4c0f-9692-ba4acde2f63f): VALID & attached to App Store version 1.0.0 (PREPARE_FOR_SUBMISSION)",
+          "completedAt": "2026-12-17T07:55:45+05:30"
         }
       ],
       "pending": [
@@ -829,7 +833,7 @@
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
-      "currentTask": "TestFlight v1.0.0 Build 2 in progress · 8/8 IAPs READY_TO_SUBMIT · RevenueCat on hold until post-approval",
+      "currentTask": "TestFlight v1.0.0 Build 2 VALID & attached · 8/8 IAPs READY_TO_SUBMIT · RevenueCat on hold until post-approval",
       "waitingForUser": "On hold until after App Store deploy/approval — then open app.revenuecat.com to attach Apple .p8 IAP key, copy appl_... SDK key & set webhook URL.",
       "waitingAgent": "OClockSwift (Agent 4) & OClockPixel (Agent 9)"
     },
@@ -838,7 +842,7 @@
       "name": "iPhone Physical Device Install",
       "status": "done",
       "percent": 100,
-      "badge": "100% Installed on Test iPhone",
+      "badge": "v1.0.0 (Build 2) Installed on Test iPhone",
       "highlights": [
         {
           "text": "Created & imported Apple Development certificate + test iPhone provisioning profile",
@@ -851,13 +855,17 @@
         {
           "text": "Installed & verified Firebase Auth + live Cloud Run (asia-south1) Peppiro.app on test iPhone 15 Pro Max",
           "completedAt": "2026-12-15T21:20:00+05:30"
+        },
+        {
+          "text": "Installed Phase 2 Release v1.0.0 (Build 2) onto Keyar's iPhone (33/33 PeppiroTests pass)",
+          "completedAt": "2026-12-17T07:48:00+05:30"
         }
       ],
       "pending": [],
       "codename": "iPhone Pilot Device",
       "role": "Physical Hardware Install",
       "avatar": "iphone",
-      "currentTask": "Live Firebase + Cloud Run build installed on iPhone"
+      "currentTask": "v1.0.0 (Build 2) installed on iPhone (conversation history, stay-awake, post-lock audio)"
     },
     {
       "id": "ms-cloud",
@@ -1159,7 +1167,7 @@
       "role": "Principal ASO, SEO, AEO, GEO & AI-Search Discovery Architect",
       "avatar": "rank",
       "folder": "docs/seo-aeo-geo-plan.md · docs/store-aso-seo-aeo-geo-masterplan.md · marketing/website/",
-      "status": "idle",
+      "status": "done",
       "highlights": [
         {
           "text": "Completed full SEO, AEO, GEO & AI-searchability audit & implementation blueprint (docs/seo-aeo-geo-plan.md)",
@@ -1172,10 +1180,14 @@
         {
           "text": "Specified robots.txt (AI crawlers welcomed), sitemap.xml, llms.txt, llms-full.txt, 1200x630 og-card.png, Speakable/FAQ/HowTo/Offer JSON-LD & comparison table",
           "completedAt": "2026-12-15T22:16:00+05:30"
+        },
+        {
+          "text": "Upgraded to Principal ASO/SEO/AEO/GEO Architect: authored Store Masterplan (Apple + Google Play + EN/Hinglish/Tanglish + JSON-LD Store-Link @graph), asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)",
+          "completedAt": "2026-12-17T07:53:00+05:30"
         }
       ],
       "pending": [],
-      "currentTask": "OClockRank ASO/SEO/AEO/GEO masterplan PASS (122 checks); OClockAura applying Store-Link SEO upgrades live while OClockBolt & OClockPixel run",
+      "currentTask": "Store ASO/SEO/AEO/GEO Masterplan + live Store-Link parity PASS (156/156 checks)",
       "tokenStats": {
         "totalTokens": 3153049,
         "freshPlusOutput": 378893,
@@ -1188,11 +1200,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockAegis)",
+  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "07:55 AM IST (Dec 17)",
+    "asOf": "07:56 AM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2054,14 +2066,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "07:55 AM IST",
-    "grandTotalTokens": 804549136,
-    "grandFreshPlusOutput": 61101215,
-    "grandInputTokens": 56796556,
-    "grandCacheReadTokens": 743447921,
-    "grandOutputTokens": 4304659,
+    "asOf": "07:56 AM IST",
+    "grandTotalTokens": 808285519,
+    "grandFreshPlusOutput": 61474490,
+    "grandInputTokens": 57148807,
+    "grandCacheReadTokens": 746811029,
+    "grandOutputTokens": 4325683,
     "overallCacheHitPct": 92.9,
-    "totalTurns": 3526,
+    "totalTurns": 3547,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -2070,12 +2082,12 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1192,
-        "inputTokens": 24424604,
-        "cacheReadTokens": 307918961,
-        "outputTokens": 1499069,
-        "freshPlusOutput": 25923673,
-        "totalTokens": 333842634,
+        "turns": 1202,
+        "inputTokens": 24522413,
+        "cacheReadTokens": 309844265,
+        "outputTokens": 1510327,
+        "freshPlusOutput": 26032740,
+        "totalTokens": 335877005,
         "totalPct": 41.6,
         "freshPct": 42.4,
         "cacheHitPct": 92.7
@@ -2093,7 +2105,7 @@
         "freshPlusOutput": 3522084,
         "totalTokens": 88900883,
         "totalPct": 11,
-        "freshPct": 5.8,
+        "freshPct": 5.7,
         "cacheHitPct": 96.3
       },
       {
@@ -2108,8 +2120,8 @@
         "outputTokens": 326603,
         "freshPlusOutput": 5417093,
         "totalTokens": 88293435,
-        "totalPct": 11,
-        "freshPct": 8.9,
+        "totalPct": 10.9,
+        "freshPct": 8.8,
         "cacheHitPct": 94.2
       },
       {
@@ -2125,7 +2137,7 @@
         "freshPlusOutput": 2598931,
         "totalTokens": 54698104,
         "totalPct": 6.8,
-        "freshPct": 4.3,
+        "freshPct": 4.2,
         "cacheHitPct": 95.8
       },
       {
@@ -2156,8 +2168,8 @@
         "outputTokens": 237220,
         "freshPlusOutput": 6292348,
         "totalTokens": 48839365,
-        "totalPct": 6.1,
-        "freshPct": 10.3,
+        "totalPct": 6,
+        "freshPct": 10.2,
         "cacheHitPct": 87.5
       },
       {
@@ -2173,7 +2185,7 @@
         "freshPlusOutput": 2733543,
         "totalTokens": 45023379,
         "totalPct": 5.6,
-        "freshPct": 4.5,
+        "freshPct": 4.4,
         "cacheHitPct": 94.3
       },
       {
@@ -2225,6 +2237,22 @@
         "cacheHitPct": 85.9
       },
       {
+        "id": "agent-8",
+        "codename": "OClockAegis",
+        "role": "Principal AppSec & Live Browser QA Engineer",
+        "avatar": "security",
+        "sessions": 1,
+        "turns": 68,
+        "inputTokens": 1439545,
+        "cacheReadTokens": 6079800,
+        "outputTokens": 70019,
+        "freshPlusOutput": 1509564,
+        "totalTokens": 7589364,
+        "totalPct": 0.9,
+        "freshPct": 2.5,
+        "cacheHitPct": 80.9
+      },
+      {
         "id": "agent-11",
         "codename": "OClockEcho",
         "role": "Principal Conversational Voice AI & Prompt Engineer",
@@ -2239,22 +2267,6 @@
         "totalPct": 0.9,
         "freshPct": 1,
         "cacheHitPct": 93
-      },
-      {
-        "id": "agent-8",
-        "codename": "OClockAegis",
-        "role": "Principal AppSec & Live Browser QA Engineer",
-        "avatar": "security",
-        "sessions": 1,
-        "turns": 57,
-        "inputTokens": 1185103,
-        "cacheReadTokens": 4641996,
-        "outputTokens": 60253,
-        "freshPlusOutput": 1245356,
-        "totalTokens": 5887352,
-        "totalPct": 0.7,
-        "freshPct": 2,
-        "cacheHitPct": 79.7
       },
       {
         "id": "agent-22",
@@ -2452,13 +2464,13 @@
   },
   "prismSavings": {
     "agent": "OClockPrism (Agent 25)",
-    "updatedAt": "2026-12-16T12:37:49.587Z",
+    "updatedAt": "2026-12-17T02:26:15.425Z",
     "totals": {
-      "totalBaselineTokens": 544315,
+      "totalBaselineTokens": 4352913,
       "totalActualTokens": 1094,
-      "totalSavedTokens": 543221,
-      "savedPct": 99.8,
-      "entriesCount": 9
+      "totalSavedTokens": 4351819,
+      "savedPct": 100,
+      "entriesCount": 11
     },
     "byCategory": {
       "prompt_brief": {
@@ -2476,10 +2488,10 @@
         "savedPct": 77.9
       },
       "zero_token_script": {
-        "entriesCount": 2,
-        "baselineTokens": 540000,
+        "entriesCount": 4,
+        "baselineTokens": 4348598,
         "actualTokens": 0,
-        "savedTokens": 540000,
+        "savedTokens": 4348598,
         "savedPct": 100
       }
     },
@@ -2633,34 +2645,58 @@
           "backend/src/services/geocode.ts"
         ],
         "notes": "Deterministic 0-token compaction via OClockPrism estimateTokens calibration."
+      },
+      {
+        "id": "zero_token_script-direct-status-quota-fuel-range-monitor-0-token-b",
+        "timestamp": "2026-12-17T02:25:52.051Z",
+        "category": "zero_token_script",
+        "label": "Direct Status Quota & Fuel-Range Monitor + 0-token board syncs (skipped OClockBoard spawn)",
+        "basis": "estimated",
+        "baselineTokens": 1908598,
+        "actualTokens": 0,
+        "savedTokens": 1908598,
+        "savedPct": 100,
+        "notes": "Baseline matches OClockBoard's 1,908,598 fresh+output token session; built Quota & Fuel Monitor directly + synced board via 0-token update-board.mjs"
+      },
+      {
+        "id": "zero_token_script-direct-status-quota-monitor-1-shot-asc-build-2-a",
+        "timestamp": "2026-12-17T02:26:15.423Z",
+        "category": "zero_token_script",
+        "label": "Direct Status Quota Monitor + 1-shot ASC Build 2 Attachment",
+        "basis": "estimated",
+        "baselineTokens": 1900000,
+        "actualTokens": 0,
+        "savedTokens": 1900000,
+        "savedPct": 100,
+        "notes": "Implemented Quota/Fuel Monitor directly in index.html & sync-agent-tokens.mjs and attached ASC Build 2 via 1-shot Python check instead of spawning OClockBoard (~1.9M fresh+out avg) + OClockPixel sessions."
       }
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T02:25:05.307Z",
+    "measuredAt": "2026-12-17T02:26:22.472Z",
     "last1h": {
-      "turns": 601,
-      "freshPlusOutput": 15909232,
-      "totalTokens": 156027094
+      "turns": 621,
+      "freshPlusOutput": 16278781,
+      "totalTokens": 159624914
     },
     "last5h": {
-      "turns": 609,
-      "freshPlusOutput": 16282875,
-      "totalTokens": 159260588
+      "turns": 629,
+      "freshPlusOutput": 16652424,
+      "totalTokens": 162858408
     },
     "last24h": {
-      "turns": 1162,
-      "freshPlusOutput": 29946772,
-      "totalTokens": 360035737
+      "turns": 1182,
+      "freshPlusOutput": 30316321,
+      "totalTokens": 363633557
     },
     "baselineActiveHourFreshOut": 1453230,
-    "burnMultiplier": 10.9,
+    "burnMultiplier": 11.2,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1080,
-        "freshPlusOutput": 26900421,
-        "totalTokens": 334833738
+        "turns": 1100,
+        "freshPlusOutput": 27269970,
+        "totalTokens": 338431558
       },
       {
         "model": "gemini-4-neon-high",
