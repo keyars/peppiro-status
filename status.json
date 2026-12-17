@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T07:56:25+05:30",
+  "updatedAt": "2026-12-17T08:13:13+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 336085632,
-        "freshPlusOutput": 26038125,
-        "totalPct": 41.6,
-        "freshPct": 42.4,
+        "totalTokens": 341022123,
+        "freshPlusOutput": 26244269,
+        "totalPct": 41.9,
+        "freshPct": 42.6,
         "cacheHitPct": 92.7,
-        "turns": 1203
+        "turns": 1224
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -210,7 +210,7 @@
       "tokenStats": {
         "totalTokens": 54698104,
         "freshPlusOutput": 2598931,
-        "totalPct": 6.8,
+        "totalPct": 6.7,
         "freshPct": 4.2,
         "cacheHitPct": 95.8,
         "turns": 198
@@ -334,7 +334,7 @@
         "totalTokens": 7589364,
         "freshPlusOutput": 1509564,
         "totalPct": 0.9,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 80.9,
         "turns": 68
       },
@@ -390,7 +390,7 @@
       "tokenStats": {
         "totalTokens": 88900883,
         "freshPlusOutput": 3522084,
-        "totalPct": 11,
+        "totalPct": 10.9,
         "freshPct": 5.7,
         "cacheHitPct": 96.3,
         "turns": 388
@@ -434,7 +434,7 @@
       "tokenStats": {
         "totalTokens": 45023379,
         "freshPlusOutput": 2733543,
-        "totalPct": 5.6,
+        "totalPct": 5.5,
         "freshPct": 4.4,
         "cacheHitPct": 94.3,
         "turns": 191
@@ -1153,7 +1153,7 @@
         "totalTokens": 2615997,
         "freshPlusOutput": 277380,
         "totalPct": 0.3,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 92,
         "turns": 44
       },
@@ -1204,7 +1204,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "07:56 AM IST (Dec 17)",
+    "asOf": "08:13 AM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1922,11 +1922,11 @@
         "hour": 7,
         "label": "07–08 AM",
         "status": "working",
-        "isCurrent": true,
+        "isCurrent": false,
         "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 0,
-        "summary": "Current hour (live · Dec 17) · Running: OClockBolt, OClockSwift, OClockAegis, OClockPixel, OClockSpark",
+        "idleMin": 56,
+        "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockAegis, OClockPixel, OClockSpark",
         "activeAgents": [
           "agent-2",
           "agent-4",
@@ -1939,6 +1939,19 @@
           "agent-12",
           "agent-7"
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 8,
+        "label": "08–09 AM",
+        "status": "idle",
+        "isCurrent": true,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 12,
+        "summary": "Current hour (live · Dec 17) · All Agents Sleeping · Standby (0 tokens)",
+        "activeAgents": []
       }
     ],
     "agentHours": [
@@ -2066,14 +2079,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "07:56 AM IST",
-    "grandTotalTokens": 808494146,
-    "grandFreshPlusOutput": 61479875,
-    "grandInputTokens": 57152328,
-    "grandCacheReadTokens": 747014271,
-    "grandOutputTokens": 4327547,
+    "asOf": "08:13 AM IST",
+    "grandTotalTokens": 813430637,
+    "grandFreshPlusOutput": 61686019,
+    "grandInputTokens": 57326783,
+    "grandCacheReadTokens": 751744618,
+    "grandOutputTokens": 4359236,
     "overallCacheHitPct": 92.9,
-    "totalTurns": 3548,
+    "totalTurns": 3569,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -2082,14 +2095,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1203,
-        "inputTokens": 24525934,
-        "cacheReadTokens": 310047507,
-        "outputTokens": 1512191,
-        "freshPlusOutput": 26038125,
-        "totalTokens": 336085632,
-        "totalPct": 41.6,
-        "freshPct": 42.4,
+        "turns": 1224,
+        "inputTokens": 24700389,
+        "cacheReadTokens": 314777854,
+        "outputTokens": 1543880,
+        "freshPlusOutput": 26244269,
+        "totalTokens": 341022123,
+        "totalPct": 41.9,
+        "freshPct": 42.6,
         "cacheHitPct": 92.7
       },
       {
@@ -2104,7 +2117,7 @@
         "outputTokens": 218519,
         "freshPlusOutput": 3522084,
         "totalTokens": 88900883,
-        "totalPct": 11,
+        "totalPct": 10.9,
         "freshPct": 5.7,
         "cacheHitPct": 96.3
       },
@@ -2136,7 +2149,7 @@
         "outputTokens": 324179,
         "freshPlusOutput": 2598931,
         "totalTokens": 54698104,
-        "totalPct": 6.8,
+        "totalPct": 6.7,
         "freshPct": 4.2,
         "cacheHitPct": 95.8
       },
@@ -2184,7 +2197,7 @@
         "outputTokens": 173328,
         "freshPlusOutput": 2733543,
         "totalTokens": 45023379,
-        "totalPct": 5.6,
+        "totalPct": 5.5,
         "freshPct": 4.4,
         "cacheHitPct": 94.3
       },
@@ -2249,7 +2262,7 @@
         "freshPlusOutput": 1509564,
         "totalTokens": 7589364,
         "totalPct": 0.9,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 80.9
       },
       {
@@ -2329,7 +2342,7 @@
         "freshPlusOutput": 277380,
         "totalTokens": 2615997,
         "totalPct": 0.3,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 92
       },
       {
@@ -2673,36 +2686,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T02:26:25.886Z",
+    "measuredAt": "2026-12-17T02:43:13.560Z",
     "last1h": {
-      "turns": 622,
-      "freshPlusOutput": 16284166,
-      "totalTokens": 159833541
+      "turns": 449,
+      "freshPlusOutput": 7827884,
+      "totalTokens": 116125628
     },
     "last5h": {
-      "turns": 630,
-      "freshPlusOutput": 16657809,
-      "totalTokens": 163067035
+      "turns": 651,
+      "freshPlusOutput": 16863953,
+      "totalTokens": 168003526
     },
     "last24h": {
-      "turns": 1183,
-      "freshPlusOutput": 30321706,
-      "totalTokens": 363842184
+      "turns": 1204,
+      "freshPlusOutput": 30527850,
+      "totalTokens": 368778675
     },
     "baselineActiveHourFreshOut": 1453230,
-    "burnMultiplier": 11.2,
+    "burnMultiplier": 5.4,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1101,
-        "freshPlusOutput": 27275355,
-        "totalTokens": 338640185
+        "turns": 1119,
+        "freshPlusOutput": 27402698,
+        "totalTokens": 342898911
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 77,
-        "freshPlusOutput": 2461835,
-        "totalTokens": 22546075
+        "turns": 80,
+        "freshPlusOutput": 2540636,
+        "totalTokens": 23223840
       }
     ]
   }
