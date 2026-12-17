@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T12:08:28+05:30",
+  "updatedAt": "2026-12-17T12:11:49+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 358179479,
-        "freshPlusOutput": 27222714,
-        "totalPct": 41.6,
-        "freshPct": 41.7,
+        "totalTokens": 358978969,
+        "freshPlusOutput": 27230202,
+        "totalPct": 41.2,
+        "freshPct": 41.6,
         "cacheHitPct": 92.8,
-        "turns": 1274
+        "turns": 1276
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -48,7 +48,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -77,14 +77,14 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Fixing 2 live QA bugs on peppiro-api-00016-wgz (style memory regex + Traffic ETA intent routing); OClockAegis Admin QA finishing",
+      "currentTask": "Redeployed peppiro-api-00017-nk6 (85/85 Vitest); OClockScout (Flash) re-verifying live Global Style Memory & Traffic ETA",
       "tokenStats": {
-        "totalTokens": 60741306,
-        "freshPlusOutput": 4403407,
-        "totalPct": 7,
-        "freshPct": 6.8,
-        "cacheHitPct": 93.4,
-        "turns": 300
+        "totalTokens": 64567735,
+        "freshPlusOutput": 4486241,
+        "totalPct": 7.4,
+        "freshPct": 6.9,
+        "cacheHitPct": 93.7,
+        "turns": 311
       },
       "trustScore": 91,
       "trustEvidence": "Verified Cloud Run peppiro-api-00006-8pg (52/52 Vitest, 50/50 Genuine, 5,646 Load, 7/7 targeted live fix PASS for follow-up regex & EN/HI/TA memoryAction; 0 5xx). Honest gap: full 40-prompt rerun deferred (~42m) to save Maps spend; write-load k6 pending."
@@ -222,7 +222,7 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "50/50 Genuine · 5,646 Load · 32/40 Prompts",
       "highlights": [
@@ -251,7 +251,7 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Fixing 2 live QA bugs on peppiro-api-00016-wgz (style memory regex + Traffic ETA intent routing); OClockAegis Admin QA finishing",
+      "currentTask": "Redeployed peppiro-api-00017-nk6 (85/85 Vitest); OClockScout (Flash) re-verifying live Global Style Memory & Traffic ETA",
       "tokenStats": {
         "totalTokens": 22743933,
         "freshPlusOutput": 2278124,
@@ -1200,11 +1200,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockBolt)",
+  "leadStatus": "🟢 1 Agent Running (OClockScout)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "12:08 PM IST (Dec 17)",
+    "asOf": "12:11 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2140,14 +2140,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "12:08 PM IST",
-    "grandTotalTokens": 862080496,
-    "grandFreshPlusOutput": 65146299,
-    "grandInputTokens": 60559360,
-    "grandCacheReadTokens": 796934197,
-    "grandOutputTokens": 4586939,
-    "overallCacheHitPct": 92.9,
-    "totalTurns": 3777,
+    "asOf": "12:11 PM IST",
+    "grandTotalTokens": 866706415,
+    "grandFreshPlusOutput": 65236621,
+    "grandInputTokens": 60634908,
+    "grandCacheReadTokens": 801469794,
+    "grandOutputTokens": 4601713,
+    "overallCacheHitPct": 93,
+    "totalTurns": 3790,
     "totalSessions": 49,
     "byAgent": [
       {
@@ -2156,14 +2156,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1274,
-        "inputTokens": 25618943,
-        "cacheReadTokens": 330956765,
-        "outputTokens": 1603771,
-        "freshPlusOutput": 27222714,
-        "totalTokens": 358179479,
-        "totalPct": 41.6,
-        "freshPct": 41.7,
+        "turns": 1276,
+        "inputTokens": 25625252,
+        "cacheReadTokens": 331748767,
+        "outputTokens": 1604950,
+        "freshPlusOutput": 27230202,
+        "totalTokens": 358978969,
+        "totalPct": 41.2,
+        "freshPct": 41.6,
         "cacheHitPct": 92.8
       },
       {
@@ -2204,15 +2204,15 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 2,
-        "turns": 300,
-        "inputTokens": 3951459,
-        "cacheReadTokens": 56337899,
-        "outputTokens": 451948,
-        "freshPlusOutput": 4403407,
-        "totalTokens": 60741306,
-        "totalPct": 7,
-        "freshPct": 6.8,
-        "cacheHitPct": 93.4
+        "turns": 311,
+        "inputTokens": 4020698,
+        "cacheReadTokens": 60081494,
+        "outputTokens": 465543,
+        "freshPlusOutput": 4486241,
+        "totalTokens": 64567735,
+        "totalPct": 7.4,
+        "freshPct": 6.9,
+        "cacheHitPct": 93.7
       },
       {
         "id": "agent-7",
@@ -2747,30 +2747,30 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T06:38:28.674Z",
+    "measuredAt": "2026-12-17T06:41:49.854Z",
     "last1h": {
-      "turns": 205,
-      "freshPlusOutput": 3452024,
-      "totalTokens": 47880468
+      "turns": 218,
+      "freshPlusOutput": 3542346,
+      "totalTokens": 52506387
     },
     "last5h": {
-      "turns": 742,
-      "freshPlusOutput": 12039077,
-      "totalTokens": 183935441
+      "turns": 696,
+      "freshPlusOutput": 11609723,
+      "totalTokens": 176033254
     },
     "last24h": {
-      "turns": 1373,
-      "freshPlusOutput": 32502900,
-      "totalTokens": 406933171
+      "turns": 1386,
+      "freshPlusOutput": 32593222,
+      "totalTokens": 411559090
     },
     "baselineActiveHourFreshOut": 1667984,
     "burnMultiplier": 2.1,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1225,
-        "freshPlusOutput": 29028412,
-        "totalTokens": 374937396
+        "turns": 1238,
+        "freshPlusOutput": 29118734,
+        "totalTokens": 379563315
       },
       {
         "model": "gemini-4-neon-high",
