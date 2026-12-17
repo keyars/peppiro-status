@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 335877005,
-        "freshPlusOutput": 26032740,
+        "totalTokens": 336085632,
+        "freshPlusOutput": 26038125,
         "totalPct": 41.6,
         "freshPct": 42.4,
         "cacheHitPct": 92.7,
-        "turns": 1202
+        "turns": 1203
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -2067,13 +2067,13 @@
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
     "asOf": "07:56 AM IST",
-    "grandTotalTokens": 808285519,
-    "grandFreshPlusOutput": 61474490,
-    "grandInputTokens": 57148807,
-    "grandCacheReadTokens": 746811029,
-    "grandOutputTokens": 4325683,
+    "grandTotalTokens": 808494146,
+    "grandFreshPlusOutput": 61479875,
+    "grandInputTokens": 57152328,
+    "grandCacheReadTokens": 747014271,
+    "grandOutputTokens": 4327547,
     "overallCacheHitPct": 92.9,
-    "totalTurns": 3547,
+    "totalTurns": 3548,
     "totalSessions": 45,
     "byAgent": [
       {
@@ -2082,12 +2082,12 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1202,
-        "inputTokens": 24522413,
-        "cacheReadTokens": 309844265,
-        "outputTokens": 1510327,
-        "freshPlusOutput": 26032740,
-        "totalTokens": 335877005,
+        "turns": 1203,
+        "inputTokens": 24525934,
+        "cacheReadTokens": 310047507,
+        "outputTokens": 1512191,
+        "freshPlusOutput": 26038125,
+        "totalTokens": 336085632,
         "totalPct": 41.6,
         "freshPct": 42.4,
         "cacheHitPct": 92.7
@@ -2673,30 +2673,30 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T02:26:22.472Z",
+    "measuredAt": "2026-12-17T02:26:25.886Z",
     "last1h": {
-      "turns": 621,
-      "freshPlusOutput": 16278781,
-      "totalTokens": 159624914
+      "turns": 622,
+      "freshPlusOutput": 16284166,
+      "totalTokens": 159833541
     },
     "last5h": {
-      "turns": 629,
-      "freshPlusOutput": 16652424,
-      "totalTokens": 162858408
+      "turns": 630,
+      "freshPlusOutput": 16657809,
+      "totalTokens": 163067035
     },
     "last24h": {
-      "turns": 1182,
-      "freshPlusOutput": 30316321,
-      "totalTokens": 363633557
+      "turns": 1183,
+      "freshPlusOutput": 30321706,
+      "totalTokens": 363842184
     },
     "baselineActiveHourFreshOut": 1453230,
     "burnMultiplier": 11.2,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1100,
-        "freshPlusOutput": 27269970,
-        "totalTokens": 338431558
+        "turns": 1101,
+        "freshPlusOutput": 27275355,
+        "totalTokens": 338640185
       },
       {
         "model": "gemini-4-neon-high",
