@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T20:56:27+05:30",
+  "updatedAt": "2026-12-17T21:47:00+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -110,7 +110,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 136981784,
         "freshPlusOutput": 6306529,
@@ -196,7 +196,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 128495328,
         "freshPlusOutput": 6568671,
@@ -284,7 +284,7 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 25778700,
         "freshPlusOutput": 2525555,
@@ -415,11 +415,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "done",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 88952167,
         "freshPlusOutput": 3559800,
@@ -460,7 +460,7 @@
       "codename": "OClockSpark",
       "role": "Principal Android QA, Compose & Security Auditor",
       "avatar": "android_qa",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 45023379,
         "freshPlusOutput": 2733543,
@@ -501,7 +501,7 @@
       "codename": "OClockEcho",
       "role": "Principal Conversational Voice AI & Prompt Engineer",
       "avatar": "ai_voice",
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 15210264,
         "freshPlusOutput": 1133645,
@@ -773,7 +773,7 @@
         }
       ],
       "pending": [],
-      "currentTask": "Path A StoreKit 2 IAP + Smart Friendly Non-Templated Answers live (peppiro-api-00028-kwh) + 7/7 QA gates PASS + Objective Trust Scores published",
+      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ops-intel-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 10/10 = 99%. 25-agent Principal Charters, 0-token Objective Trust Scorer CLI, global Skills & token telemetry audits.",
       "tokenStats": {
@@ -1231,11 +1231,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockPixel)",
+  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:56 PM IST (Dec 17)",
+    "asOf": "09:47 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2170,11 +2170,11 @@
         "hour": 20,
         "label": "08–09 PM",
         "status": "working",
-        "isCurrent": true,
+        "isCurrent": false,
         "workingMin": 5,
         "holdMin": 0,
-        "idleMin": 0,
-        "summary": "Current hour (live · Dec 17) · Running: OClockBolt, OClockScout, OClockPixel, OClockSpark, OClockMentor",
+        "idleMin": 55,
+        "summary": "Completed hour · Running: OClockBolt, OClockScout, OClockPixel, OClockSpark, OClockMentor",
         "activeAgents": [
           "agent-2",
           "agent-6",
@@ -2183,6 +2183,19 @@
           "agent-24",
           "agent-11"
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 21,
+        "label": "09–10 PM",
+        "status": "idle",
+        "isCurrent": true,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 47,
+        "summary": "Current hour (live · Dec 17) · All Agents Idle · Standby (0 tokens)",
+        "activeAgents": []
       }
     ],
     "agentHours": [
@@ -2310,7 +2323,7 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "08:56 PM IST",
+    "asOf": "09:47 PM IST",
     "grandTotalTokens": 1139316143,
     "grandFreshPlusOutput": 76455524,
     "grandInputTokens": 70382176,
@@ -2917,36 +2930,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T15:26:30.774Z",
+    "measuredAt": "2026-12-17T16:17:00.551Z",
     "last1h": {
-      "turns": 447,
-      "freshPlusOutput": 4501568,
-      "totalTokens": 80115597
+      "turns": 263,
+      "freshPlusOutput": 3061142,
+      "totalTokens": 50606357
     },
     "last5h": {
-      "turns": 1215,
-      "freshPlusOutput": 13126549,
-      "totalTokens": 272011810
+      "turns": 1238,
+      "freshPlusOutput": 14080720,
+      "totalTokens": 269039449
     },
     "last24h": {
-      "turns": 2619,
-      "freshPlusOutput": 41730675,
-      "totalTokens": 623000866
+      "turns": 2810,
+      "freshPlusOutput": 43811344,
+      "totalTokens": 665950667
     },
     "baselineActiveHourFreshOut": 1745527,
-    "burnMultiplier": 2.6,
+    "burnMultiplier": 1.8,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2019,
-        "freshPlusOutput": 33816652,
-        "totalTokens": 481548309
+        "turns": 2170,
+        "freshPlusOutput": 35374505,
+        "totalTokens": 516732130
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 486,
-        "freshPlusOutput": 6178066,
-        "totalTokens": 126664746
+        "turns": 526,
+        "freshPlusOutput": 6700882,
+        "totalTokens": 134430726
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
