@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T17:32:45+05:30",
+  "updatedAt": "2026-12-17T17:40:32+05:30",
   "agents": [
     {
       "id": "agent-1",
@@ -34,12 +34,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 436419066,
-        "freshPlusOutput": 30184353,
-        "totalPct": 40.9,
-        "freshPct": 40.9,
+        "totalTokens": 439492260,
+        "freshPlusOutput": 30290021,
+        "totalPct": 41,
+        "freshPct": 41,
         "cacheHitPct": 93.5,
-        "turns": 1581
+        "turns": 1593
       },
       "trustScore": 88,
       "trustEvidence": "Architected full 24-agent system & locked OpenAPI/schema contracts; docked for 779-turn coordinator bloat (217.2M tok / 63% of fresh+out) and minor sync slips (agent-18/19)."
@@ -168,7 +168,7 @@
         "totalTokens": 118538673,
         "freshPlusOutput": 6065195,
         "totalPct": 11.1,
-        "freshPct": 8.3,
+        "freshPct": 8.2,
         "cacheHitPct": 95.2,
         "turns": 472
       },
@@ -179,7 +179,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "in_progress",
+      "status": "idle",
       "percent": 75,
       "badge": "47/47 Gradle Tests · Hands-Free Voice Ready",
       "highlights": [
@@ -206,14 +206,14 @@
       "codename": "OClockDroid",
       "role": "Principal Android & Drive-Mode Staff Engineer",
       "avatar": "android",
-      "currentTask": "OClockSwift shipped v1.0.0 (Build 6) Turn-2 CarPlay fix + Telemetry to iPhone, TestFlight & CarPlay Simulator; OClockNova building Admin Errors/Analytics UI; OClockDroid adding Android Telemetry & Error Capture",
+      "currentTask": "OClockDroid shipped Android Pro Telemetry & Error Capture (POST /v1/telemetry/events, 98/98 tests, lint 0 errors, gitleaks 0 leaks); All Agents Idle",
       "tokenStats": {
-        "totalTokens": 67096336,
-        "freshPlusOutput": 3750767,
+        "totalTokens": 67716419,
+        "freshPlusOutput": 3776416,
         "totalPct": 6.3,
         "freshPct": 5.1,
-        "cacheHitPct": 94.9,
-        "turns": 245
+        "cacheHitPct": 95,
+        "turns": 253
       },
       "trustScore": 76,
       "trustEvidence": "Clean Kotlin/Compose build, Firebase Auth + Cloud Run URL wired, 35/35 Gradle/Robolectric tests pass; docked because 0 Android devices/emulators were attached (connectedDebugAndroidTest unrun)."
@@ -702,7 +702,7 @@
       "tokenStats": {
         "totalTokens": 25121320,
         "freshPlusOutput": 1908598,
-        "totalPct": 2.4,
+        "totalPct": 2.3,
         "freshPct": 2.6,
         "cacheHitPct": 92.8,
         "turns": 134
@@ -1201,11 +1201,11 @@
       "trustEvidence": "Caught real peppiro-prod.web.app URL drift & 0.25 -> 0.1 credit drift vs live Cloud Run; blueprint verified live via OClockAura (9/9 HTTP 200); live search-engine indexing post-launch pending."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockDroid)",
+  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "05:32 PM IST (Dec 17)",
+    "asOf": "05:40 PM IST (Dec 17)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2224,14 +2224,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "05:32 PM IST",
-    "grandTotalTokens": 1066289475,
-    "grandFreshPlusOutput": 73451808,
-    "grandInputTokens": 67801439,
-    "grandCacheReadTokens": 992837667,
-    "grandOutputTokens": 5650369,
+    "asOf": "05:40 PM IST",
+    "grandTotalTokens": 1069982752,
+    "grandFreshPlusOutput": 73583125,
+    "grandInputTokens": 67904309,
+    "grandCacheReadTokens": 996399627,
+    "grandOutputTokens": 5678816,
     "overallCacheHitPct": 93.6,
-    "totalTurns": 4636,
+    "totalTurns": 4656,
     "totalSessions": 51,
     "byAgent": [
       {
@@ -2240,14 +2240,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 1,
-        "turns": 1581,
-        "inputTokens": 28191159,
-        "cacheReadTokens": 406234713,
-        "outputTokens": 1993194,
-        "freshPlusOutput": 30184353,
-        "totalTokens": 436419066,
-        "totalPct": 40.9,
-        "freshPct": 40.9,
+        "turns": 1593,
+        "inputTokens": 28272347,
+        "cacheReadTokens": 409202239,
+        "outputTokens": 2017674,
+        "freshPlusOutput": 30290021,
+        "totalTokens": 439492260,
+        "totalPct": 41,
+        "freshPct": 41,
         "cacheHitPct": 93.5
       },
       {
@@ -2279,7 +2279,7 @@
         "freshPlusOutput": 6065195,
         "totalTokens": 118538673,
         "totalPct": 11.1,
-        "freshPct": 8.3,
+        "freshPct": 8.2,
         "cacheHitPct": 95.2
       },
       {
@@ -2304,15 +2304,15 @@
         "role": "Principal Android & Drive-Mode Staff Engineer",
         "avatar": "android",
         "sessions": 2,
-        "turns": 245,
-        "inputTokens": 3378151,
-        "cacheReadTokens": 63345569,
-        "outputTokens": 372616,
-        "freshPlusOutput": 3750767,
-        "totalTokens": 67096336,
+        "turns": 253,
+        "inputTokens": 3399833,
+        "cacheReadTokens": 63940003,
+        "outputTokens": 376583,
+        "freshPlusOutput": 3776416,
+        "totalTokens": 67716419,
         "totalPct": 6.3,
         "freshPct": 5.1,
-        "cacheHitPct": 94.9
+        "cacheHitPct": 95
       },
       {
         "id": "agent-7",
@@ -2358,7 +2358,7 @@
         "outputTokens": 121064,
         "freshPlusOutput": 1908598,
         "totalTokens": 25121320,
-        "totalPct": 2.4,
+        "totalPct": 2.3,
         "freshPct": 2.6,
         "cacheHitPct": 92.8
       },
@@ -2831,36 +2831,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T12:02:47.820Z",
+    "measuredAt": "2026-12-17T12:10:49.723Z",
     "last1h": {
-      "turns": 306,
-      "freshPlusOutput": 2726159,
-      "totalTokens": 72979970
+      "turns": 262,
+      "freshPlusOutput": 2467273,
+      "totalTokens": 57507916
     },
     "last5h": {
-      "turns": 733,
-      "freshPlusOutput": 6942456,
-      "totalTokens": 174838758
+      "turns": 702,
+      "freshPlusOutput": 6726982,
+      "totalTokens": 170440213
     },
     "last24h": {
-      "turns": 2163,
-      "freshPlusOutput": 38253622,
-      "totalTokens": 590121765
+      "turns": 2129,
+      "freshPlusOutput": 37633866,
+      "totalTokens": 574989969
     },
     "baselineActiveHourFreshOut": 1599981,
-    "burnMultiplier": 1.7,
+    "burnMultiplier": 1.5,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1772,
-        "freshPlusOutput": 33551231,
-        "totalTokens": 498491885
+        "turns": 1738,
+        "freshPlusOutput": 32928833,
+        "totalTokens": 483789606
       },
       {
         "model": "gemini-4-neon-high",
         "turns": 287,
-        "freshPlusOutput": 3628130,
-        "totalTokens": 79300253
+        "freshPlusOutput": 3630772,
+        "totalTokens": 78870736
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
