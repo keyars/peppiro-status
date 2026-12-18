@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T10:29:45+05:30",
+  "updatedAt": "2026-12-18T10:32:19+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 618641602,
-        "freshPlusOutput": 40144879,
-        "totalPct": 38.4,
-        "freshPct": 40.4,
+        "totalTokens": 618983745,
+        "freshPlusOutput": 40158386,
+        "totalPct": 38.6,
+        "freshPct": 40.3,
         "cacheHitPct": 93.9,
-        "turns": 2265
+        "turns": 2267
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -81,7 +81,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "idle",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -110,7 +110,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Stage 1 Complete (Office/Nav, Apple Root CA, Prompts, Trust Audit) — Ready for Deploy",
+      "currentTask": "Stage 2B: Deploying Combined Security + Office/Nav + Round 4 Cloud Run Revision",
       "tokenStats": {
         "totalTokens": 261111444,
         "freshPlusOutput": 10961790,
@@ -126,7 +126,7 @@
       "id": "agent-3",
       "name": "Agent 3 · Database & Security",
       "folder": "firebase/ · backend/scripts/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
       "badge": "Firestore LIVE (asia-south1) · Rules & Vector Index Active",
       "highlights": [
@@ -151,14 +151,14 @@
       "codename": "OClockVault",
       "role": "Principal Database, Security & IAM Architect",
       "avatar": "database",
-      "currentTask": "Stage 2A: Upgrading zod (0 Prod CVEs) + Security Watchdog Polish",
+      "currentTask": "Stage 2B: Deploying Combined Security + Office/Nav + Round 4 Cloud Run Revision",
       "tokenStats": {
-        "totalTokens": 13682076,
-        "freshPlusOutput": 1207690,
+        "totalTokens": 15137959,
+        "freshPlusOutput": 1259369,
         "totalPct": 0.9,
-        "freshPct": 1.2,
-        "cacheHitPct": 92.2,
-        "turns": 112
+        "freshPct": 1.3,
+        "cacheHitPct": 92.6,
+        "turns": 125
       },
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 10/10 = 99%. Live asia-south1 Firestore, deny-all rules, 768-dim vector index, Auth & 16/16 live purges. Honest gap: k6 write-ledger stress optional."
@@ -329,7 +329,7 @@
       "tokenStats": {
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
-        "totalPct": 4.3,
+        "totalPct": 4.2,
         "freshPct": 7.4,
         "cacheHitPct": 89.7,
         "turns": 262
@@ -505,7 +505,7 @@
       "tokenStats": {
         "totalTokens": 20113706,
         "freshPlusOutput": 1728918,
-        "totalPct": 1.3,
+        "totalPct": 1.2,
         "freshPct": 1.7,
         "cacheHitPct": 92.3,
         "turns": 160
@@ -1260,11 +1260,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "🟢 1 Agent Running (OClockVault)",
+  "leadStatus": "🟢 1 Agent Running (OClockBolt)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "10:29 AM IST (Dec 18)",
+    "asOf": "10:32 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2459,7 +2459,7 @@
         "label": "10–11 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 29,
+        "workingMin": 32,
         "holdMin": 0,
         "idleMin": 0,
         "summary": "Current hour (live · Dec 18) · Running: OClockBolt, OClockMentor",
@@ -2599,14 +2599,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "10:29 AM IST",
-    "grandTotalTokens": 1609079121,
-    "grandFreshPlusOutput": 99597495,
-    "grandInputTokens": 91348659,
-    "grandCacheReadTokens": 1509481626,
-    "grandOutputTokens": 8248836,
+    "asOf": "10:32 AM IST",
+    "grandTotalTokens": 1610877147,
+    "grandFreshPlusOutput": 99662681,
+    "grandInputTokens": 91406285,
+    "grandCacheReadTokens": 1511214466,
+    "grandOutputTokens": 8256396,
     "overallCacheHitPct": 94.3,
-    "totalTurns": 6862,
+    "totalTurns": 6877,
     "totalSessions": 61,
     "byAgent": [
       {
@@ -2615,14 +2615,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2265,
-        "inputTokens": 37304285,
-        "cacheReadTokens": 578496723,
-        "outputTokens": 2840594,
-        "freshPlusOutput": 40144879,
-        "totalTokens": 618641602,
-        "totalPct": 38.4,
-        "freshPct": 40.4,
+        "turns": 2267,
+        "inputTokens": 37316748,
+        "cacheReadTokens": 578825359,
+        "outputTokens": 2841638,
+        "freshPlusOutput": 40158386,
+        "totalTokens": 618983745,
+        "totalPct": 38.6,
+        "freshPct": 40.3,
         "cacheHitPct": 93.9
       },
       {
@@ -2685,7 +2685,7 @@
         "outputTokens": 336288,
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
-        "totalPct": 4.3,
+        "totalPct": 4.2,
         "freshPct": 7.4,
         "cacheHitPct": 89.7
       },
@@ -2781,7 +2781,7 @@
         "outputTokens": 205624,
         "freshPlusOutput": 1728918,
         "totalTokens": 20113706,
-        "totalPct": 1.3,
+        "totalPct": 1.2,
         "freshPct": 1.7,
         "cacheHitPct": 92.3
       },
@@ -2802,6 +2802,22 @@
         "cacheHitPct": 87.8
       },
       {
+        "id": "agent-3",
+        "codename": "OClockVault",
+        "role": "Principal Database, Security & IAM Architect",
+        "avatar": "database",
+        "sessions": 5,
+        "turns": 125,
+        "inputTokens": 1101151,
+        "cacheReadTokens": 13878590,
+        "outputTokens": 158218,
+        "freshPlusOutput": 1259369,
+        "totalTokens": 15137959,
+        "totalPct": 0.9,
+        "freshPct": 1.3,
+        "cacheHitPct": 92.6
+      },
+      {
         "id": "agent-12",
         "codename": "OClockAura",
         "role": "Principal Growth Web & Technical SEO Engineer",
@@ -2816,22 +2832,6 @@
         "totalPct": 0.9,
         "freshPct": 2.2,
         "cacheHitPct": 85.9
-      },
-      {
-        "id": "agent-3",
-        "codename": "OClockVault",
-        "role": "Principal Database, Security & IAM Architect",
-        "avatar": "database",
-        "sessions": 5,
-        "turns": 112,
-        "inputTokens": 1055988,
-        "cacheReadTokens": 12474386,
-        "outputTokens": 151702,
-        "freshPlusOutput": 1207690,
-        "totalTokens": 13682076,
-        "totalPct": 0.9,
-        "freshPct": 1.2,
-        "cacheHitPct": 92.2
       },
       {
         "id": "agent-18",
@@ -3206,30 +3206,30 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T04:59:47.276Z",
+    "measuredAt": "2026-12-18T05:02:20.781Z",
     "last1h": {
-      "turns": 465,
-      "freshPlusOutput": 8354576,
-      "totalTokens": 123053793
+      "turns": 480,
+      "freshPlusOutput": 8419762,
+      "totalTokens": 124851819
     },
     "last5h": {
-      "turns": 1860,
-      "freshPlusOutput": 22853760,
-      "totalTokens": 440475306
+      "turns": 1875,
+      "freshPlusOutput": 22918946,
+      "totalTokens": 442273332
     },
     "last24h": {
-      "turns": 4010,
-      "freshPlusOutput": 47329277,
-      "totalTokens": 932333842
+      "turns": 4025,
+      "freshPlusOutput": 47394463,
+      "totalTokens": 934131868
     },
     "baselineActiveHourFreshOut": 1881169,
-    "burnMultiplier": 4.4,
+    "burnMultiplier": 4.5,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2707,
-        "freshPlusOutput": 32228229,
-        "totalTokens": 658868758
+        "turns": 2722,
+        "freshPlusOutput": 32293415,
+        "totalTokens": 660666784
       },
       {
         "model": "gemini-4-neon-high",
