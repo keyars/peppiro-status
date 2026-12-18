@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T07:08:43+05:30",
+  "updatedAt": "2026-12-18T07:30:46+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -196,7 +196,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
+      "currentTask": "All green: Cloud Run peppiro-api-00031-bf9 + iOS Build 8 (Driver-Priority Barge-In, Warm Hold->Listen, 0-Token Noise/Echo Shield, Themed CarPlay + Searching + Sleep + Prev/Next) certified (56/56 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 128495328,
         "freshPlusOutput": 6568671,
@@ -419,7 +419,7 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
+      "currentTask": "All green: Cloud Run peppiro-api-00031-bf9 + iOS Build 8 (Driver-Priority Barge-In, Warm Hold->Listen, 0-Token Noise/Echo Shield, Themed CarPlay + Searching + Sleep + Prev/Next) certified (56/56 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 88952167,
         "freshPlusOutput": 3559800,
@@ -1235,7 +1235,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "07:08 AM IST (Dec 18)",
+    "asOf": "07:30 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2453,7 +2453,7 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "07:08 AM IST",
+    "asOf": "07:30 AM IST",
     "grandTotalTokens": 1139316143,
     "grandFreshPlusOutput": 76455524,
     "grandInputTokens": 70382176,
@@ -3060,36 +3060,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T01:38:44.296Z",
+    "measuredAt": "2026-12-18T02:00:47.471Z",
     "last1h": {
-      "turns": 242,
-      "freshPlusOutput": 3978318,
-      "totalTokens": 64109850
+      "turns": 415,
+      "freshPlusOutput": 4653200,
+      "totalTokens": 104459714
     },
     "last5h": {
-      "turns": 242,
-      "freshPlusOutput": 3978318,
-      "totalTokens": 64109850
+      "turns": 440,
+      "freshPlusOutput": 6073630,
+      "totalTokens": 110537756
     },
     "last24h": {
-      "turns": 2927,
-      "freshPlusOutput": 36982575,
-      "totalTokens": 691087436
+      "turns": 2913,
+      "freshPlusOutput": 36194662,
+      "totalTokens": 672744195
     },
-    "baselineActiveHourFreshOut": 1757836,
-    "burnMultiplier": 2.3,
+    "baselineActiveHourFreshOut": 1745527,
+    "burnMultiplier": 2.7,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2248,
-        "freshPlusOutput": 27442561,
-        "totalTokens": 528370233
+        "turns": 2112,
+        "freshPlusOutput": 25278712,
+        "totalTokens": 488318675
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 566,
-        "freshPlusOutput": 7892521,
-        "totalTokens": 148524987
+        "turns": 675,
+        "freshPlusOutput": 8880796,
+        "totalTokens": 169313710
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
@@ -3098,10 +3098,10 @@
         "totalTokens": 7920676
       },
       {
-        "model": "MODEL_PLACEHOLDER_M532",
-        "turns": 1,
-        "freshPlusOutput": 9763,
-        "totalTokens": 79290
+        "model": "gemini-4-hydrogen-tiered-xhigh",
+        "turns": 13,
+        "freshPlusOutput": 388638,
+        "totalTokens": 955205
       }
     ]
   }
