@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-17T21:47:00+05:30",
+  "updatedAt": "2026-12-18T06:45:37+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -110,7 +110,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 136981784,
         "freshPlusOutput": 6306529,
@@ -196,7 +196,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 128495328,
         "freshPlusOutput": 6568671,
@@ -284,7 +284,7 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 25778700,
         "freshPlusOutput": 2525555,
@@ -419,7 +419,7 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
       "tokenStats": {
         "totalTokens": 88952167,
         "freshPlusOutput": 3559800,
@@ -1231,11 +1231,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "09:47 PM IST (Dec 17)",
+    "asOf": "06:45 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2190,11 +2190,128 @@
         "hour": 21,
         "label": "09–10 PM",
         "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 22,
+        "label": "10–11 PM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-17",
+        "dayTag": "Dec 17",
+        "hour": 23,
+        "label": "11 PM–12 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 0,
+        "label": "12–01 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 1,
+        "label": "01–02 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 2,
+        "label": "02–03 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 3,
+        "label": "03–04 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 4,
+        "label": "04–05 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 5,
+        "label": "05–06 AM",
+        "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 6,
+        "label": "06–07 AM",
+        "status": "idle",
         "isCurrent": true,
         "workingMin": 0,
         "holdMin": 0,
-        "idleMin": 47,
-        "summary": "Current hour (live · Dec 17) · All Agents Idle · Standby (0 tokens)",
+        "idleMin": 45,
+        "summary": "Current hour (live · Dec 18) · All Agents Sleeping · Standby (0 tokens)",
         "activeAgents": []
       }
     ],
@@ -2323,7 +2440,7 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "09:47 PM IST",
+    "asOf": "06:45 AM IST",
     "grandTotalTokens": 1139316143,
     "grandFreshPlusOutput": 76455524,
     "grandInputTokens": 70382176,
@@ -2930,36 +3047,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-17T16:17:00.551Z",
+    "measuredAt": "2026-12-18T01:15:38.031Z",
     "last1h": {
-      "turns": 263,
-      "freshPlusOutput": 3061142,
-      "totalTokens": 50606357
+      "turns": 124,
+      "freshPlusOutput": 2882763,
+      "totalTokens": 33147463
     },
     "last5h": {
-      "turns": 1238,
-      "freshPlusOutput": 14080720,
-      "totalTokens": 269039449
+      "turns": 124,
+      "freshPlusOutput": 2882763,
+      "totalTokens": 33147463
     },
     "last24h": {
-      "turns": 2810,
-      "freshPlusOutput": 43811344,
-      "totalTokens": 665950667
+      "turns": 2920,
+      "freshPlusOutput": 43856846,
+      "totalTokens": 690545422
     },
-    "baselineActiveHourFreshOut": 1745527,
-    "burnMultiplier": 1.8,
+    "baselineActiveHourFreshOut": 1733218,
+    "burnMultiplier": 1.7,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2170,
-        "freshPlusOutput": 35374505,
-        "totalTokens": 516732130
+        "turns": 2265,
+        "freshPlusOutput": 34308518,
+        "totalTokens": 536785097
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 526,
-        "freshPlusOutput": 6700882,
-        "totalTokens": 134430726
+        "turns": 540,
+        "freshPlusOutput": 7804323,
+        "totalTokens": 138453453
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
