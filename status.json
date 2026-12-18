@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T08:14:08+05:30",
+  "updatedAt": "2026-12-18T08:59:00+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 470673754,
-        "freshPlusOutput": 31819110,
-        "totalPct": 41.3,
-        "freshPct": 41.7,
-        "cacheHitPct": 93.7,
-        "turns": 1697
+        "totalTokens": 574795738,
+        "freshPlusOutput": 37150382,
+        "totalPct": 39.4,
+        "freshPct": 41.3,
+        "cacheHitPct": 94,
+        "turns": 2106
       },
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 10/10 = 99%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift."
@@ -110,14 +110,14 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
+      "currentTask": "Certified Build 8 (Library-first Music + 2-Stage Song Resolver + Phonetic Contacts Vedhaesh) on iPhone & peppiro-api-00034-hds",
       "tokenStats": {
-        "totalTokens": 136981784,
-        "freshPlusOutput": 6306529,
-        "totalPct": 12,
-        "freshPct": 8.2,
-        "cacheHitPct": 95.9,
-        "turns": 547
+        "totalTokens": 206749304,
+        "freshPlusOutput": 9220827,
+        "totalPct": 14.3,
+        "freshPct": 10.3,
+        "cacheHitPct": 96,
+        "turns": 804
       },
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 10/10 = 99%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional."
@@ -155,8 +155,8 @@
       "tokenStats": {
         "totalTokens": 3111424,
         "freshPlusOutput": 498150,
-        "totalPct": 0.3,
-        "freshPct": 0.7,
+        "totalPct": 0.2,
+        "freshPct": 0.6,
         "cacheHitPct": 86.4,
         "turns": 44
       },
@@ -196,14 +196,14 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "All green: Phase 1 + Calendar & Arrival Reminders (Apple Music + Local Library + Auto-Resume, On-Device Contacts, Waze/Nav Picker, Smart Parking, EventKit Calendar & Arrival Reminders) certified (62/62 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "Certified Build 8 (Library-first Music + 2-Stage Song Resolver + Phonetic Contacts Vedhaesh) on iPhone & peppiro-api-00034-hds",
       "tokenStats": {
-        "totalTokens": 128495328,
-        "freshPlusOutput": 6568671,
-        "totalPct": 11.3,
-        "freshPct": 8.6,
-        "cacheHitPct": 95.3,
-        "turns": 529
+        "totalTokens": 212594212,
+        "freshPlusOutput": 8919159,
+        "totalPct": 14.7,
+        "freshPct": 9.9,
+        "cacheHitPct": 96.2,
+        "turns": 827
       },
       "trustScore": 90,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 2/10 = 90%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: Docked -8 cleanStreak (Build 8 .categoryChange/.mixWithOthers escape) & -2 RealHW until 45-min CarPlay pilot."
@@ -243,8 +243,8 @@
       "tokenStats": {
         "totalTokens": 67716419,
         "freshPlusOutput": 3776416,
-        "totalPct": 5.9,
-        "freshPct": 4.9,
+        "totalPct": 4.7,
+        "freshPct": 4.2,
         "cacheHitPct": 95,
         "turns": 253
       },
@@ -284,14 +284,14 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
+      "currentTask": "Certified Build 8 (Library-first Music + 2-Stage Song Resolver + Phonetic Contacts Vedhaesh) on iPhone & peppiro-api-00034-hds",
       "tokenStats": {
-        "totalTokens": 25778700,
-        "freshPlusOutput": 2525555,
-        "totalPct": 2.3,
-        "freshPct": 3.3,
-        "cacheHitPct": 91,
-        "turns": 191
+        "totalTokens": 42143924,
+        "freshPlusOutput": 3443303,
+        "totalPct": 2.9,
+        "freshPct": 3.8,
+        "cacheHitPct": 92.5,
+        "turns": 302
       },
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 10/10 = 99%. Independent live Cloud Run E2E, 50/50 Genuine, 5,646 Load (0% 5xx), 16/16 user purge & GPX/store assets. Honest gap: k6 binary optional."
@@ -329,8 +329,8 @@
       "tokenStats": {
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
-        "totalPct": 6,
-        "freshPct": 9.6,
+        "totalPct": 4.7,
+        "freshPct": 8.2,
         "cacheHitPct": 89.7,
         "turns": 262
       },
@@ -366,8 +366,8 @@
       "tokenStats": {
         "totalTokens": 24817677,
         "freshPlusOutput": 2679725,
-        "totalPct": 2.2,
-        "freshPct": 3.5,
+        "totalPct": 1.7,
+        "freshPct": 3,
         "cacheHitPct": 89.8,
         "turns": 173
       },
@@ -419,14 +419,14 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "All green: Phase 1 + Calendar & Arrival Reminders (Apple Music + Local Library + Auto-Resume, On-Device Contacts, Waze/Nav Picker, Smart Parking, EventKit Calendar & Arrival Reminders) certified (62/62 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "Certified Build 8 (Library-first Music + 2-Stage Song Resolver + Phonetic Contacts Vedhaesh) on iPhone & peppiro-api-00034-hds",
       "tokenStats": {
-        "totalTokens": 88952167,
-        "freshPlusOutput": 3559800,
-        "totalPct": 7.8,
-        "freshPct": 4.7,
-        "cacheHitPct": 96.2,
-        "turns": 397
+        "totalTokens": 115364660,
+        "freshPlusOutput": 4844601,
+        "totalPct": 8,
+        "freshPct": 5.4,
+        "cacheHitPct": 96,
+        "turns": 540
       },
       "trustScore": 90,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 2/10 = 90%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: Docked -8 cleanStreak (Build 8 -UITEST_MODE/mock-only sign-off escape) & -2 RealHW until CarPlay pilot."
@@ -462,12 +462,12 @@
       "avatar": "android_qa",
       "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
-        "totalTokens": 45023379,
-        "freshPlusOutput": 2733543,
-        "totalPct": 4,
-        "freshPct": 3.6,
-        "cacheHitPct": 94.3,
-        "turns": 191
+        "totalTokens": 50825524,
+        "freshPlusOutput": 3000194,
+        "totalPct": 3.5,
+        "freshPct": 3.3,
+        "cacheHitPct": 94.4,
+        "turns": 252
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Compose QA tests, spoken-Yes Maps bug catch & 13/13 security_audit checks. Honest gap: Release Play keystore verification pending."
@@ -503,12 +503,12 @@
       "avatar": "ai_voice",
       "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
-        "totalTokens": 15210264,
-        "freshPlusOutput": 1133645,
-        "totalPct": 1.3,
-        "freshPct": 1.5,
+        "totalTokens": 16822801,
+        "freshPlusOutput": 1272841,
+        "totalPct": 1.2,
+        "freshPct": 1.4,
         "cacheHitPct": 93.4,
-        "turns": 104
+        "turns": 132
       },
       "trustScore": 91,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 20/25 + Live/HW 18/20 + Streak 8/10 = 91%. 0 JSON schema errors, 80/80 word/lang/anti-cliche/zero-hallucination & 68/80 (85%) live strict pass. Honest gap: frustrated_lost scored 3/10 (76/80 intent) on last live 80-scenario run."
@@ -595,8 +595,8 @@
       "tokenStats": {
         "totalTokens": 6968493,
         "freshPlusOutput": 521217,
-        "totalPct": 0.6,
-        "freshPct": 0.7,
+        "totalPct": 0.5,
+        "freshPct": 0.6,
         "cacheHitPct": 94.3,
         "turns": 45
       }
@@ -656,8 +656,8 @@
       "tokenStats": {
         "totalTokens": 2097906,
         "freshPlusOutput": 562404,
-        "totalPct": 0.2,
-        "freshPct": 0.7,
+        "totalPct": 0.1,
+        "freshPct": 0.6,
         "cacheHitPct": 74.5,
         "turns": 19
       },
@@ -732,8 +732,8 @@
       "tokenStats": {
         "totalTokens": 25121320,
         "freshPlusOutput": 1908598,
-        "totalPct": 2.2,
-        "freshPct": 2.5,
+        "totalPct": 1.7,
+        "freshPct": 2.1,
         "cacheHitPct": 92.8,
         "turns": 134
       },
@@ -777,12 +777,12 @@
       "trustScore": 99,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ops-intel-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 10/10 = 99%. 25-agent Principal Charters, 0-token Objective Trust Scorer CLI, global Skills & token telemetry audits.",
       "tokenStats": {
-        "totalTokens": 2681033,
-        "freshPlusOutput": 463175,
-        "totalPct": 0.2,
-        "freshPct": 0.6,
-        "cacheHitPct": 84.3,
-        "turns": 30
+        "totalTokens": 5618705,
+        "freshPlusOutput": 684645,
+        "totalPct": 0.4,
+        "freshPct": 0.8,
+        "cacheHitPct": 89.3,
+        "turns": 56
       }
     },
     {
@@ -1025,8 +1025,8 @@
       "tokenStats": {
         "totalTokens": 14517302,
         "freshPlusOutput": 2156220,
-        "totalPct": 1.3,
-        "freshPct": 2.8,
+        "totalPct": 1,
+        "freshPct": 2.4,
         "cacheHitPct": 85.9,
         "turns": 96
       },
@@ -1143,7 +1143,7 @@
         "totalTokens": 1327591,
         "freshPlusOutput": 202879,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 87,
         "turns": 19
       },
@@ -1184,7 +1184,7 @@
         "totalTokens": 2615997,
         "freshPlusOutput": 277380,
         "totalPct": 0.2,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 92,
         "turns": 44
       },
@@ -1222,8 +1222,8 @@
       "tokenStats": {
         "totalTokens": 3153049,
         "freshPlusOutput": 378893,
-        "totalPct": 0.3,
-        "freshPct": 0.5,
+        "totalPct": 0.2,
+        "freshPct": 0.4,
         "cacheHitPct": 89.7,
         "turns": 25
       },
@@ -1235,7 +1235,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:14 AM IST (Dec 18)",
+    "asOf": "08:59 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -1372,7 +1372,7 @@
         "hour": 17,
         "label": "05–06 PM",
         "status": "working",
-        "workingMin": 30,
+        "workingMin": 46,
         "holdMin": 30,
         "idleMin": 0,
         "summary": "Completed hour · Added Hourly Timeline, fixed Routes/iOS/Android QA, uploaded 20 iPhone/iPad/Duo screenshots (COMPLETE) & 5244x2950 Header/Search banner (ACTIVE)",
@@ -1391,7 +1391,7 @@
         "hour": 18,
         "label": "06–07 PM",
         "status": "working",
-        "workingMin": 28,
+        "workingMin": 30,
         "holdMin": 32,
         "idleMin": 0,
         "summary": "Completed hour · Bootstrapped peppiro-prod with ₹500 Gemini 3.5 prepay, ran 80-scenario live benchmark (71/71 zero-hallucination) & Keyar approved 100% Firebase migration",
@@ -1513,9 +1513,9 @@
         "label": "12–01 AM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 15,
+        "workingMin": 50,
         "holdMin": 0,
-        "idleMin": 45,
+        "idleMin": 10,
         "summary": "Completed hour · 0-token update-board.mjs CLI live; running OClockSwift, OClockPixel & OClockPulse",
         "activeAgents": [
           "agent-4",
@@ -1534,9 +1534,9 @@
         "label": "01–02 AM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 1,
+        "workingMin": 15,
         "holdMin": 0,
-        "idleMin": 59,
+        "idleMin": 45,
         "summary": "Completed hour · Running: OClockSwift",
         "activeAgents": [
           "agent-4",
@@ -1576,9 +1576,9 @@
         "label": "04–05 AM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 22,
+        "workingMin": 30,
         "holdMin": 0,
-        "idleMin": 38,
+        "idleMin": 30,
         "summary": "Completed hour · Running: OClockMargin",
         "activeAgents": [
           "agent-18",
@@ -1588,7 +1588,8 @@
           "agent-7",
           "agent-6",
           "agent-10",
-          "agent-9"
+          "agent-9",
+          "agent-23"
         ]
       },
       {
@@ -1757,9 +1758,9 @@
         "label": "05–06 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 16,
+        "workingMin": 46,
         "holdMin": 0,
-        "idleMin": 44,
+        "idleMin": 14,
         "summary": "Completed hour · Running: OClockMentor",
         "activeAgents": [
           "agent-24",
@@ -1768,7 +1769,8 @@
           "agent-5",
           "agent-6",
           "agent-7",
-          "agent-9"
+          "agent-9",
+          "agent-23"
         ]
       },
       {
@@ -1778,9 +1780,9 @@
         "label": "06–07 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 3,
+        "workingMin": 24,
         "holdMin": 0,
-        "idleMin": 57,
+        "idleMin": 36,
         "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockDroid, OClockNova, OClockPixel",
         "activeAgents": [
           "agent-2",
@@ -1796,65 +1798,79 @@
         "dayTag": "Dec 16",
         "hour": 19,
         "label": "07–08 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 2,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle (0 tokens)",
-        "activeAgents": []
+        "idleMin": 58,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
       },
       {
         "date": "2026-12-16",
         "dayTag": "Dec 16",
         "hour": 20,
         "label": "08–09 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 4,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle (0 tokens)",
-        "activeAgents": []
+        "idleMin": 56,
+        "summary": "Completed hour · Active: OClockNova, OClockSwift, OClockSpark",
+        "activeAgents": [
+          "agent-7",
+          "agent-4",
+          "agent-10"
+        ]
       },
       {
         "date": "2026-12-16",
         "dayTag": "Dec 16",
         "hour": 21,
         "label": "09–10 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 1,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle (0 tokens)",
-        "activeAgents": []
+        "idleMin": 59,
+        "summary": "Completed hour · Active: OClockSwift, OClockSpark",
+        "activeAgents": [
+          "agent-4",
+          "agent-10"
+        ]
       },
       {
         "date": "2026-12-16",
         "dayTag": "Dec 16",
         "hour": 22,
         "label": "10–11 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 1,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 59,
+        "summary": "Completed hour · Active: OClockPixel",
+        "activeAgents": [
+          "agent-9"
+        ]
       },
       {
         "date": "2026-12-16",
         "dayTag": "Dec 16",
         "hour": 23,
         "label": "11 PM–12 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 2,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 58,
+        "summary": "Completed hour · Active: OClockNova, OClockSwift",
+        "activeAgents": [
+          "agent-7",
+          "agent-4"
+        ]
       },
       {
         "date": "2026-12-17",
@@ -1874,52 +1890,67 @@
         "dayTag": "Dec 17",
         "hour": 1,
         "label": "01–02 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 2,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 58,
+        "summary": "Completed hour · Active: OClockPixel, OClockSpark",
+        "activeAgents": [
+          "agent-9",
+          "agent-10"
+        ]
       },
       {
         "date": "2026-12-17",
         "dayTag": "Dec 17",
         "hour": 2,
         "label": "02–03 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 7,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 53,
+        "summary": "Completed hour · Active: OClockNova, OClockPixel, OClockSwift, OClockSpark",
+        "activeAgents": [
+          "agent-7",
+          "agent-9",
+          "agent-4",
+          "agent-10"
+        ]
       },
       {
         "date": "2026-12-17",
         "dayTag": "Dec 17",
         "hour": 3,
         "label": "03–04 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 57,
+        "summary": "Completed hour · Active: OClockNova, OClockSwift",
+        "activeAgents": [
+          "agent-7",
+          "agent-4"
+        ]
       },
       {
         "date": "2026-12-17",
         "dayTag": "Dec 17",
         "hour": 4,
         "label": "04–05 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 3,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 57,
+        "summary": "Completed hour · Active: OClockNova, OClockSwift, OClockSpark",
+        "activeAgents": [
+          "agent-7",
+          "agent-4",
+          "agent-10"
+        ]
       },
       {
         "date": "2026-12-17",
@@ -1954,9 +1985,9 @@
         "label": "07–08 AM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 4,
+        "workingMin": 52,
         "holdMin": 0,
-        "idleMin": 56,
+        "idleMin": 8,
         "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockAegis, OClockPixel, OClockSpark",
         "activeAgents": [
           "agent-2",
@@ -1976,13 +2007,15 @@
         "dayTag": "Dec 17",
         "hour": 8,
         "label": "08–09 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 5,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
-        "activeAgents": []
+        "idleMin": 55,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
       },
       {
         "date": "2026-12-17",
@@ -2017,15 +2050,16 @@
         "label": "11 AM–12 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 23,
+        "workingMin": 26,
         "holdMin": 0,
-        "idleMin": 37,
+        "idleMin": 34,
         "summary": "Completed hour · Running: OClockVault, OClockAegis",
         "activeAgents": [
           "agent-3",
           "agent-8",
           "agent-2",
-          "agent-7"
+          "agent-7",
+          "agent-17"
         ]
       },
       {
@@ -2035,9 +2069,9 @@
         "label": "12–01 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 4,
+        "workingMin": 48,
         "holdMin": 0,
-        "idleMin": 56,
+        "idleMin": 12,
         "summary": "Completed hour · Running: OClockScout, OClockAegis",
         "activeAgents": [
           "agent-6",
@@ -2056,9 +2090,9 @@
         "label": "01–02 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 7,
+        "workingMin": 45,
         "holdMin": 0,
-        "idleMin": 53,
+        "idleMin": 15,
         "summary": "Completed hour · Running: OClockBolt",
         "activeAgents": [
           "agent-2",
@@ -2070,26 +2104,30 @@
         "dayTag": "Dec 17",
         "hour": 14,
         "label": "02–03 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 6,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle (0 tokens)",
-        "activeAgents": []
+        "idleMin": 54,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
       },
       {
         "date": "2026-12-17",
         "dayTag": "Dec 17",
         "hour": 15,
         "label": "03–04 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 12,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle (0 tokens)",
-        "activeAgents": []
+        "idleMin": 48,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
       },
       {
         "date": "2026-12-17",
@@ -2098,9 +2136,9 @@
         "label": "04–05 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 2,
+        "workingMin": 33,
         "holdMin": 0,
-        "idleMin": 58,
+        "idleMin": 27,
         "summary": "Completed hour · Running: OClockSwift",
         "activeAgents": [
           "agent-4",
@@ -2115,9 +2153,9 @@
         "label": "05–06 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 9,
+        "workingMin": 56,
         "holdMin": 0,
-        "idleMin": 51,
+        "idleMin": 4,
         "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockStratos",
         "activeAgents": [
           "agent-2",
@@ -2136,13 +2174,14 @@
         "label": "06–07 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 12,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
+        "idleMin": 48,
+        "summary": "Completed hour · Active: OClockBolt, OClockNova, OClockMargin",
         "activeAgents": [
           "agent-2",
-          "agent-7"
+          "agent-7",
+          "agent-18"
         ]
       },
       {
@@ -2152,9 +2191,9 @@
         "label": "07–08 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 8,
+        "workingMin": 48,
         "holdMin": 0,
-        "idleMin": 52,
+        "idleMin": 12,
         "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockEcho",
         "activeAgents": [
           "agent-2",
@@ -2171,9 +2210,9 @@
         "label": "08–09 PM",
         "status": "working",
         "isCurrent": false,
-        "workingMin": 5,
+        "workingMin": 53,
         "holdMin": 0,
-        "idleMin": 55,
+        "idleMin": 7,
         "summary": "Completed hour · Running: OClockBolt, OClockScout, OClockPixel, OClockSpark, OClockMentor",
         "activeAgents": [
           "agent-2",
@@ -2181,7 +2220,8 @@
           "agent-9",
           "agent-10",
           "agent-24",
-          "agent-11"
+          "agent-11",
+          "agent-4"
         ]
       },
       {
@@ -2189,26 +2229,33 @@
         "dayTag": "Dec 17",
         "hour": 21,
         "label": "09–10 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 24,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
-        "activeAgents": []
+        "idleMin": 36,
+        "summary": "Completed hour · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-6",
+          "agent-9"
+        ]
       },
       {
         "date": "2026-12-17",
         "dayTag": "Dec 17",
         "hour": 22,
         "label": "10–11 PM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 1,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping (0 tokens)",
-        "activeAgents": []
+        "idleMin": 59,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
       },
       {
         "date": "2026-12-17",
@@ -2306,39 +2353,54 @@
         "dayTag": "Dec 18",
         "hour": 6,
         "label": "06–07 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 25,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Sleeping · Standby (0 tokens)",
-        "activeAgents": []
+        "idleMin": 35,
+        "summary": "Completed hour · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-6",
+          "agent-9"
+        ]
       },
       {
         "date": "2026-12-18",
         "dayTag": "Dec 18",
         "hour": 7,
         "label": "07–08 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": false,
-        "workingMin": 0,
+        "workingMin": 47,
         "holdMin": 0,
-        "idleMin": 60,
-        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
-        "activeAgents": []
+        "idleMin": 13,
+        "summary": "Completed hour · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-6",
+          "agent-9"
+        ]
       },
       {
         "date": "2026-12-18",
         "dayTag": "Dec 18",
         "hour": 8,
         "label": "08–09 AM",
-        "status": "idle",
+        "status": "working",
         "isCurrent": true,
-        "workingMin": 0,
+        "workingMin": 51,
         "holdMin": 0,
-        "idleMin": 14,
-        "summary": "Current hour (live · Dec 18) · All Agents Idle · Standby (0 tokens)",
-        "activeAgents": []
+        "idleMin": 8,
+        "summary": "Current hour (live · Dec 18) · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-6",
+          "agent-9"
+        ]
       }
     ],
     "agentHours": [
@@ -2466,79 +2528,79 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "08:14 AM IST",
-    "grandTotalTokens": 1139316143,
-    "grandFreshPlusOutput": 76455524,
-    "grandInputTokens": 70382176,
-    "grandCacheReadTokens": 1062860619,
-    "grandOutputTokens": 6073348,
-    "overallCacheHitPct": 93.8,
-    "totalTurns": 4907,
-    "totalSessions": 51,
+    "asOf": "08:59 AM IST",
+    "grandTotalTokens": 1450434602,
+    "grandFreshPlusOutput": 89881448,
+    "grandInputTokens": 82387148,
+    "grandCacheReadTokens": 1360553154,
+    "grandOutputTokens": 7494300,
+    "overallCacheHitPct": 94.3,
+    "totalTurns": 6240,
+    "totalSessions": 59,
     "byAgent": [
       {
         "id": "agent-1",
         "codename": "OClockArchie",
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
-        "sessions": 1,
-        "turns": 1697,
-        "inputTokens": 29648362,
-        "cacheReadTokens": 438854644,
-        "outputTokens": 2170748,
-        "freshPlusOutput": 31819110,
-        "totalTokens": 470673754,
-        "totalPct": 41.3,
-        "freshPct": 41.7,
-        "cacheHitPct": 93.7
-      },
-      {
-        "id": "agent-2",
-        "codename": "OClockBolt",
-        "role": "Principal Backend & Distributed Systems Engineer",
-        "avatar": "backend",
         "sessions": 2,
-        "turns": 547,
-        "inputTokens": 5553828,
-        "cacheReadTokens": 130675255,
-        "outputTokens": 752701,
-        "freshPlusOutput": 6306529,
-        "totalTokens": 136981784,
-        "totalPct": 12,
-        "freshPct": 8.2,
-        "cacheHitPct": 95.9
+        "turns": 2106,
+        "inputTokens": 34507932,
+        "cacheReadTokens": 537645356,
+        "outputTokens": 2642450,
+        "freshPlusOutput": 37150382,
+        "totalTokens": 574795738,
+        "totalPct": 39.4,
+        "freshPct": 41.3,
+        "cacheHitPct": 94
       },
       {
         "id": "agent-4",
         "codename": "OClockSwift",
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
+        "sessions": 4,
+        "turns": 827,
+        "inputTokens": 7976364,
+        "cacheReadTokens": 203675053,
+        "outputTokens": 942795,
+        "freshPlusOutput": 8919159,
+        "totalTokens": 212594212,
+        "totalPct": 14.7,
+        "freshPct": 9.9,
+        "cacheHitPct": 96.2
+      },
+      {
+        "id": "agent-2",
+        "codename": "OClockBolt",
+        "role": "Principal Backend & Distributed Systems Engineer",
+        "avatar": "backend",
         "sessions": 3,
-        "turns": 529,
-        "inputTokens": 6007891,
-        "cacheReadTokens": 121926657,
-        "outputTokens": 560780,
-        "freshPlusOutput": 6568671,
-        "totalTokens": 128495328,
-        "totalPct": 11.3,
-        "freshPct": 8.6,
-        "cacheHitPct": 95.3
+        "turns": 804,
+        "inputTokens": 8156914,
+        "cacheReadTokens": 197528477,
+        "outputTokens": 1063913,
+        "freshPlusOutput": 9220827,
+        "totalTokens": 206749304,
+        "totalPct": 14.3,
+        "freshPct": 10.3,
+        "cacheHitPct": 96
       },
       {
         "id": "agent-9",
         "codename": "OClockPixel",
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
-        "sessions": 8,
-        "turns": 397,
-        "inputTokens": 3337873,
-        "cacheReadTokens": 85392367,
-        "outputTokens": 221927,
-        "freshPlusOutput": 3559800,
-        "totalTokens": 88952167,
-        "totalPct": 7.8,
-        "freshPct": 4.7,
-        "cacheHitPct": 96.2
+        "sessions": 9,
+        "turns": 540,
+        "inputTokens": 4548559,
+        "cacheReadTokens": 110520059,
+        "outputTokens": 296042,
+        "freshPlusOutput": 4844601,
+        "totalTokens": 115364660,
+        "totalPct": 8,
+        "freshPct": 5.4,
+        "cacheHitPct": 96
       },
       {
         "id": "agent-7",
@@ -2552,8 +2614,8 @@
         "outputTokens": 336288,
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
-        "totalPct": 6,
-        "freshPct": 9.6,
+        "totalPct": 4.7,
+        "freshPct": 8.2,
         "cacheHitPct": 89.7
       },
       {
@@ -2568,8 +2630,8 @@
         "outputTokens": 376583,
         "freshPlusOutput": 3776416,
         "totalTokens": 67716419,
-        "totalPct": 5.9,
-        "freshPct": 4.9,
+        "totalPct": 4.7,
+        "freshPct": 4.2,
         "cacheHitPct": 95
       },
       {
@@ -2577,32 +2639,32 @@
         "codename": "OClockSpark",
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
-        "sessions": 2,
-        "turns": 191,
-        "inputTokens": 2560215,
-        "cacheReadTokens": 42289836,
-        "outputTokens": 173328,
-        "freshPlusOutput": 2733543,
-        "totalTokens": 45023379,
-        "totalPct": 4,
-        "freshPct": 3.6,
-        "cacheHitPct": 94.3
+        "sessions": 3,
+        "turns": 252,
+        "inputTokens": 2811779,
+        "cacheReadTokens": 47825330,
+        "outputTokens": 188415,
+        "freshPlusOutput": 3000194,
+        "totalTokens": 50825524,
+        "totalPct": 3.5,
+        "freshPct": 3.3,
+        "cacheHitPct": 94.4
       },
       {
         "id": "agent-6",
         "codename": "OClockScout",
         "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
         "avatar": "qa",
-        "sessions": 3,
-        "turns": 191,
-        "inputTokens": 2302161,
-        "cacheReadTokens": 23253145,
-        "outputTokens": 223394,
-        "freshPlusOutput": 2525555,
-        "totalTokens": 25778700,
-        "totalPct": 2.3,
-        "freshPct": 3.3,
-        "cacheHitPct": 91
+        "sessions": 4,
+        "turns": 302,
+        "inputTokens": 3129190,
+        "cacheReadTokens": 38700621,
+        "outputTokens": 314113,
+        "freshPlusOutput": 3443303,
+        "totalTokens": 42143924,
+        "totalPct": 2.9,
+        "freshPct": 3.8,
+        "cacheHitPct": 92.5
       },
       {
         "id": "agent-23",
@@ -2616,8 +2678,8 @@
         "outputTokens": 121064,
         "freshPlusOutput": 1908598,
         "totalTokens": 25121320,
-        "totalPct": 2.2,
-        "freshPct": 2.5,
+        "totalPct": 1.7,
+        "freshPct": 2.1,
         "cacheHitPct": 92.8
       },
       {
@@ -2632,8 +2694,8 @@
         "outputTokens": 169095,
         "freshPlusOutput": 2679725,
         "totalTokens": 24817677,
-        "totalPct": 2.2,
-        "freshPct": 3.5,
+        "totalPct": 1.7,
+        "freshPct": 3,
         "cacheHitPct": 89.8
       },
       {
@@ -2641,15 +2703,15 @@
         "codename": "OClockEcho",
         "role": "Principal Conversational Voice AI & Prompt Engineer",
         "avatar": "ai_voice",
-        "sessions": 2,
-        "turns": 104,
-        "inputTokens": 995416,
-        "cacheReadTokens": 14076619,
-        "outputTokens": 138229,
-        "freshPlusOutput": 1133645,
-        "totalTokens": 15210264,
-        "totalPct": 1.3,
-        "freshPct": 1.5,
+        "sessions": 3,
+        "turns": 132,
+        "inputTokens": 1104084,
+        "cacheReadTokens": 15549960,
+        "outputTokens": 168757,
+        "freshPlusOutput": 1272841,
+        "totalTokens": 16822801,
+        "totalPct": 1.2,
+        "freshPct": 1.4,
         "cacheHitPct": 93.4
       },
       {
@@ -2664,8 +2726,8 @@
         "outputTokens": 127005,
         "freshPlusOutput": 2156220,
         "totalTokens": 14517302,
-        "totalPct": 1.3,
-        "freshPct": 2.8,
+        "totalPct": 1,
+        "freshPct": 2.4,
         "cacheHitPct": 85.9
       },
       {
@@ -2680,9 +2742,25 @@
         "outputTokens": 132030,
         "freshPlusOutput": 521217,
         "totalTokens": 6968493,
-        "totalPct": 0.6,
-        "freshPct": 0.7,
+        "totalPct": 0.5,
+        "freshPct": 0.6,
         "cacheHitPct": 94.3
+      },
+      {
+        "id": "agent-24",
+        "codename": "OClockMentor",
+        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
+        "avatar": "mentor",
+        "sessions": 2,
+        "turns": 56,
+        "inputTokens": 589089,
+        "cacheReadTokens": 4934060,
+        "outputTokens": 95556,
+        "freshPlusOutput": 684645,
+        "totalTokens": 5618705,
+        "totalPct": 0.4,
+        "freshPct": 0.8,
+        "cacheHitPct": 89.3
       },
       {
         "id": "agent-22",
@@ -2696,8 +2774,8 @@
         "outputTokens": 59081,
         "freshPlusOutput": 378893,
         "totalTokens": 3153049,
-        "totalPct": 0.3,
-        "freshPct": 0.5,
+        "totalPct": 0.2,
+        "freshPct": 0.4,
         "cacheHitPct": 89.7
       },
       {
@@ -2712,25 +2790,9 @@
         "outputTokens": 85203,
         "freshPlusOutput": 498150,
         "totalTokens": 3111424,
-        "totalPct": 0.3,
-        "freshPct": 0.7,
-        "cacheHitPct": 86.4
-      },
-      {
-        "id": "agent-24",
-        "codename": "OClockMentor",
-        "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
-        "avatar": "mentor",
-        "sessions": 1,
-        "turns": 30,
-        "inputTokens": 413193,
-        "cacheReadTokens": 2217858,
-        "outputTokens": 49982,
-        "freshPlusOutput": 463175,
-        "totalTokens": 2681033,
         "totalPct": 0.2,
         "freshPct": 0.6,
-        "cacheHitPct": 84.3
+        "cacheHitPct": 86.4
       },
       {
         "id": "agent-16",
@@ -2745,7 +2807,7 @@
         "freshPlusOutput": 277380,
         "totalTokens": 2615997,
         "totalPct": 0.2,
-        "freshPct": 0.4,
+        "freshPct": 0.3,
         "cacheHitPct": 92
       },
       {
@@ -2776,8 +2838,8 @@
         "outputTokens": 35785,
         "freshPlusOutput": 562404,
         "totalTokens": 2097906,
-        "totalPct": 0.2,
-        "freshPct": 0.7,
+        "totalPct": 0.1,
+        "freshPct": 0.6,
         "cacheHitPct": 74.5
       },
       {
@@ -2809,7 +2871,7 @@
         "freshPlusOutput": 202879,
         "totalTokens": 1327591,
         "totalPct": 0.1,
-        "freshPct": 0.3,
+        "freshPct": 0.2,
         "cacheHitPct": 87
       },
       {
@@ -3073,36 +3135,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T02:44:08.593Z",
+    "measuredAt": "2026-12-18T03:29:03.236Z",
     "last1h": {
-      "turns": 358,
-      "freshPlusOutput": 3105044,
-      "totalTokens": 70661889
+      "turns": 628,
+      "freshPlusOutput": 5624931,
+      "totalTokens": 139687723
     },
     "last5h": {
-      "turns": 637,
-      "freshPlusOutput": 7940678,
-      "totalTokens": 148988896
+      "turns": 1221,
+      "freshPlusOutput": 13082424,
+      "totalTokens": 278827194
     },
     "last24h": {
-      "turns": 2787,
-      "freshPlusOutput": 32416195,
-      "totalTokens": 640847432
+      "turns": 3371,
+      "freshPlusOutput": 37557941,
+      "totalTokens": 770685730
     },
-    "baselineActiveHourFreshOut": 1828898,
-    "burnMultiplier": 1.7,
+    "baselineActiveHourFreshOut": 2004501,
+    "burnMultiplier": 2.8,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 1918,
-        "freshPlusOutput": 21518113,
-        "totalTokens": 445248978
+        "turns": 2157,
+        "freshPlusOutput": 23961127,
+        "totalTokens": 520633469
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 743,
-        "freshPlusOutput": 9325870,
-        "totalTokens": 180439262
+        "turns": 1087,
+        "freshPlusOutput": 12014102,
+        "totalTokens": 234372344
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
