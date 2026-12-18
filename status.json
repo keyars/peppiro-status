@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T15:22:42+05:30",
+  "updatedAt": "2026-12-18T15:53:59+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 672717740,
-        "freshPlusOutput": 44834860,
-        "totalPct": 37.1,
-        "freshPct": 38.8,
+        "totalTokens": 680130001,
+        "freshPlusOutput": 45053895,
+        "totalPct": 36.3,
+        "freshPct": 38.3,
         "cacheHitPct": 93.8,
-        "turns": 2465
+        "turns": 2485
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -112,12 +112,12 @@
       "avatar": "backend",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 322911501,
-        "freshPlusOutput": 12855482,
-        "totalPct": 17.8,
-        "freshPct": 11.2,
+        "totalTokens": 330121448,
+        "freshPlusOutput": 13171100,
+        "totalPct": 17.6,
+        "freshPct": 11.3,
         "cacheHitPct": 96.5,
-        "turns": 1229
+        "turns": 1265
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4), ESC-2026-12-18-06(-4), ESC-2026-12-18-07(-4), ESC-2026-12-18-08(-4), ESC-2026-12-18-09(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -198,12 +198,12 @@
       "avatar": "ios",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 231435123,
-        "freshPlusOutput": 9842864,
-        "totalPct": 12.7,
-        "freshPct": 8.6,
-        "cacheHitPct": 96.2,
-        "turns": 907
+        "totalTokens": 249747234,
+        "freshPlusOutput": 10159741,
+        "totalPct": 13.3,
+        "freshPct": 8.7,
+        "cacheHitPct": 96.3,
+        "turns": 965
       },
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 0/10 = 88%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-4), ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-07(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -241,12 +241,12 @@
       "avatar": "android",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 67733037,
-        "freshPlusOutput": 3793034,
-        "totalPct": 3.7,
-        "freshPct": 3.3,
-        "cacheHitPct": 94.9,
-        "turns": 254
+        "totalTokens": 79457402,
+        "freshPlusOutput": 4194568,
+        "totalPct": 4.2,
+        "freshPct": 3.6,
+        "cacheHitPct": 95.3,
+        "turns": 309
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Kotlin/Compose hands-free drive mode, Gradle unit tests, lintDebug 0 errors & security_audit 13/13. Honest gap: Release Play keystore AAB pending."
@@ -284,14 +284,14 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "tokenStats": {
-        "totalTokens": 75018250,
-        "freshPlusOutput": 6006758,
-        "totalPct": 4.1,
+        "totalTokens": 75967752,
+        "freshPlusOutput": 6111802,
+        "totalPct": 4,
         "freshPct": 5.2,
-        "cacheHitPct": 92.5,
-        "turns": 384
+        "cacheHitPct": 92.4,
+        "turns": 398
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 0/10 = 89%. Independent live Cloud Run E2E, 50/50 Genuine, 5,646 Load (0% 5xx), 16/16 user purge & GPX/store assets. Honest gap: k6 binary optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-05(-2), ESC-2026-12-18-06(-2), ESC-2026-12-18-07(-2), ESC-2026-12-18-08(-2), ESC-2026-12-18-09(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -329,8 +329,8 @@
       "tokenStats": {
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
-        "totalPct": 3.8,
-        "freshPct": 6.4,
+        "totalPct": 3.6,
+        "freshPct": 6.3,
         "cacheHitPct": 89.7,
         "turns": 262
       },
@@ -367,7 +367,7 @@
         "totalTokens": 19088938,
         "freshPlusOutput": 2475689,
         "totalPct": 1,
-        "freshPct": 2.2,
+        "freshPct": 2.1,
         "cacheHitPct": 87.7,
         "turns": 170
       },
@@ -419,14 +419,14 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "tokenStats": {
-        "totalTokens": 138159249,
-        "freshPlusOutput": 7678950,
+        "totalTokens": 142115307,
+        "freshPlusOutput": 7780734,
         "totalPct": 7.6,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.7,
-        "turns": 593
+        "turns": 611
       },
       "trustScore": 90,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 2/10 = 90%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -8 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-2), ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-07(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -460,14 +460,14 @@
       "codename": "OClockSpark",
       "role": "Principal Android QA, Compose & Security Auditor",
       "avatar": "android_qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00029-rh2 (Gemini FinOps + Price guard) + iOS/CarPlay Option A single-screen Build 8 certified (51/51 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "tokenStats": {
-        "totalTokens": 50825524,
-        "freshPlusOutput": 3000194,
+        "totalTokens": 52827537,
+        "freshPlusOutput": 3228933,
         "totalPct": 2.8,
-        "freshPct": 2.6,
-        "cacheHitPct": 94.4,
-        "turns": 252
+        "freshPct": 2.8,
+        "cacheHitPct": 94.2,
+        "turns": 262
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Compose QA tests, spoken-Yes Maps bug catch & 13/13 security_audit checks. Honest gap: Release Play keystore verification pending."
@@ -497,18 +497,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "done",
       "codename": "OClockEcho",
       "role": "Principal Conversational Voice AI & Prompt Engineer",
       "avatar": "ai_voice",
-      "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "tokenStats": {
-        "totalTokens": 23561442,
-        "freshPlusOutput": 2166808,
-        "totalPct": 1.3,
-        "freshPct": 1.9,
-        "cacheHitPct": 91.7,
-        "turns": 180
+        "totalTokens": 26223609,
+        "freshPlusOutput": 2440577,
+        "totalPct": 1.4,
+        "freshPct": 2.1,
+        "cacheHitPct": 91.6,
+        "turns": 192
       },
       "trustScore": 87,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 20/25 + Live/HW 18/20 + Streak 4/10 = 87%. 0 JSON schema errors, 80/80 word/lang/anti-cliche/zero-hallucination & 68/80 (85%) live strict pass. Honest gap: frustrated_lost scored 3/10 (76/80 intent) on last live 80-scenario run. Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-06(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -542,18 +542,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockStratos",
       "role": "Principal GCP, Firebase & Release Infra Architect",
       "avatar": "cloud",
-      "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "tokenStats": {
-        "totalTokens": 2973681,
-        "freshPlusOutput": 504604,
+        "totalTokens": 3023660,
+        "freshPlusOutput": 507550,
         "totalPct": 0.2,
         "freshPct": 0.4,
-        "cacheHitPct": 84.8,
-        "turns": 82
+        "cacheHitPct": 84.9,
+        "turns": 83
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 23/25 + Live/HW 17/20 + Streak 10/10 = 95%. Bootstrapped peppiro-prod (INR billing, Secrets, Firestore, Identity Toolkit Auth, Cloud Run + 2 Hosting sites). Honest gap: Custom DNS peppiro.app & Sarvam API key pending."
@@ -596,7 +596,7 @@
         "totalTokens": 6968493,
         "freshPlusOutput": 521217,
         "totalPct": 0.4,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 94.3,
         "turns": 45
       }
@@ -779,7 +779,7 @@
       "tokenStats": {
         "totalTokens": 28921780,
         "freshPlusOutput": 2874346,
-        "totalPct": 1.6,
+        "totalPct": 1.5,
         "freshPct": 2.5,
         "cacheHitPct": 90.8,
         "turns": 137
@@ -835,16 +835,16 @@
         }
       ],
       "pending": [],
-      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
+      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
       "trustScore": 98,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Conversational Intelligence & Live AI Benchmark Challenger (EN/HI/TA live iPhone + Cloud Run parity).",
       "tokenStats": {
-        "totalTokens": 15392575,
-        "freshPlusOutput": 1808887,
-        "totalPct": 0.8,
+        "totalTokens": 18300920,
+        "freshPlusOutput": 1853123,
+        "totalPct": 1,
         "freshPct": 1.6,
-        "cacheHitPct": 89.1,
-        "turns": 101
+        "cacheHitPct": 90.7,
+        "turns": 110
       }
     }
   ],
@@ -1261,11 +1261,11 @@
       "percent": 100
     }
   ],
-  "leadStatus": "🟢 4 Agents Running (OClockBolt, OClockSwift, OClockDroid, OClockEcho)",
+  "leadStatus": "🟢 4 Agents Running (OClockBolt, OClockSwift, OClockDroid, OClockStratos)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "03:22 PM IST (Dec 18)",
+    "asOf": "03:53 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2557,9 +2557,9 @@
         "label": "03–04 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 17,
+        "workingMin": 43,
         "holdMin": 0,
-        "idleMin": 5,
+        "idleMin": 11,
         "summary": "Current hour (live · Dec 18) · Running: OClockSwift, OClockScout, OClockArena",
         "activeAgents": [
           "agent-4",
@@ -2569,7 +2569,8 @@
           "agent-9",
           "agent-17",
           "agent-5",
-          "agent-11"
+          "agent-11",
+          "agent-10"
         ]
       }
     ],
@@ -2698,14 +2699,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "03:22 PM IST",
-    "grandTotalTokens": 1819114069,
-    "grandFreshPlusOutput": 115048359,
-    "grandInputTokens": 105784693,
-    "grandCacheReadTokens": 1704065710,
-    "grandOutputTokens": 9263666,
+    "asOf": "03:54 PM IST",
+    "grandTotalTokens": 1876300817,
+    "grandFreshPlusOutput": 117057941,
+    "grandInputTokens": 107499274,
+    "grandCacheReadTokens": 1759242876,
+    "grandOutputTokens": 9558667,
     "overallCacheHitPct": 94.2,
-    "totalTurns": 7754,
+    "totalTurns": 7987,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2714,14 +2715,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2465,
-        "inputTokens": 41729201,
-        "cacheReadTokens": 627882880,
-        "outputTokens": 3105659,
-        "freshPlusOutput": 44834860,
-        "totalTokens": 672717740,
-        "totalPct": 37.1,
-        "freshPct": 38.8,
+        "turns": 2485,
+        "inputTokens": 41925464,
+        "cacheReadTokens": 635076106,
+        "outputTokens": 3128431,
+        "freshPlusOutput": 45053895,
+        "totalTokens": 680130001,
+        "totalPct": 36.3,
+        "freshPct": 38.3,
         "cacheHitPct": 93.8
       },
       {
@@ -2730,14 +2731,14 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 3,
-        "turns": 1229,
-        "inputTokens": 11293283,
-        "cacheReadTokens": 310056019,
-        "outputTokens": 1562199,
-        "freshPlusOutput": 12855482,
-        "totalTokens": 322911501,
-        "totalPct": 17.8,
-        "freshPct": 11.2,
+        "turns": 1265,
+        "inputTokens": 11562615,
+        "cacheReadTokens": 316950348,
+        "outputTokens": 1608485,
+        "freshPlusOutput": 13171100,
+        "totalTokens": 330121448,
+        "totalPct": 17.6,
+        "freshPct": 11.3,
         "cacheHitPct": 96.5
       },
       {
@@ -2746,15 +2747,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 4,
-        "turns": 907,
-        "inputTokens": 8829384,
-        "cacheReadTokens": 221592259,
-        "outputTokens": 1013480,
-        "freshPlusOutput": 9842864,
-        "totalTokens": 231435123,
-        "totalPct": 12.7,
-        "freshPct": 8.6,
-        "cacheHitPct": 96.2
+        "turns": 965,
+        "inputTokens": 9082041,
+        "cacheReadTokens": 239587493,
+        "outputTokens": 1077700,
+        "freshPlusOutput": 10159741,
+        "totalTokens": 249747234,
+        "totalPct": 13.3,
+        "freshPct": 8.7,
+        "cacheHitPct": 96.3
       },
       {
         "id": "agent-9",
@@ -2762,15 +2763,31 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 9,
-        "turns": 593,
-        "inputTokens": 7357348,
-        "cacheReadTokens": 130480299,
-        "outputTokens": 321602,
-        "freshPlusOutput": 7678950,
-        "totalTokens": 138159249,
+        "turns": 611,
+        "inputTokens": 7443926,
+        "cacheReadTokens": 134334573,
+        "outputTokens": 336808,
+        "freshPlusOutput": 7780734,
+        "totalTokens": 142115307,
         "totalPct": 7.6,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.7
+      },
+      {
+        "id": "agent-5",
+        "codename": "OClockDroid",
+        "role": "Principal Android & Drive-Mode Staff Engineer",
+        "avatar": "android",
+        "sessions": 3,
+        "turns": 309,
+        "inputTokens": 3735130,
+        "cacheReadTokens": 75262834,
+        "outputTokens": 459438,
+        "freshPlusOutput": 4194568,
+        "totalTokens": 79457402,
+        "totalPct": 4.2,
+        "freshPct": 3.6,
+        "cacheHitPct": 95.3
       },
       {
         "id": "agent-6",
@@ -2778,15 +2795,15 @@
         "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
         "avatar": "qa",
         "sessions": 4,
-        "turns": 384,
-        "inputTokens": 5614860,
-        "cacheReadTokens": 69011492,
-        "outputTokens": 391898,
-        "freshPlusOutput": 6006758,
-        "totalTokens": 75018250,
-        "totalPct": 4.1,
+        "turns": 398,
+        "inputTokens": 5707017,
+        "cacheReadTokens": 69855950,
+        "outputTokens": 404785,
+        "freshPlusOutput": 6111802,
+        "totalTokens": 75967752,
+        "totalPct": 4,
         "freshPct": 5.2,
-        "cacheHitPct": 92.5
+        "cacheHitPct": 92.4
       },
       {
         "id": "agent-7",
@@ -2800,25 +2817,9 @@
         "outputTokens": 336288,
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
-        "totalPct": 3.8,
-        "freshPct": 6.4,
+        "totalPct": 3.6,
+        "freshPct": 6.3,
         "cacheHitPct": 89.7
-      },
-      {
-        "id": "agent-5",
-        "codename": "OClockDroid",
-        "role": "Principal Android & Drive-Mode Staff Engineer",
-        "avatar": "android",
-        "sessions": 3,
-        "turns": 254,
-        "inputTokens": 3416074,
-        "cacheReadTokens": 63940003,
-        "outputTokens": 376960,
-        "freshPlusOutput": 3793034,
-        "totalTokens": 67733037,
-        "totalPct": 3.7,
-        "freshPct": 3.3,
-        "cacheHitPct": 94.9
       },
       {
         "id": "agent-10",
@@ -2826,15 +2827,15 @@
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
         "sessions": 3,
-        "turns": 252,
-        "inputTokens": 2811779,
-        "cacheReadTokens": 47825330,
-        "outputTokens": 188415,
-        "freshPlusOutput": 3000194,
-        "totalTokens": 50825524,
+        "turns": 262,
+        "inputTokens": 3034167,
+        "cacheReadTokens": 49598604,
+        "outputTokens": 194766,
+        "freshPlusOutput": 3228933,
+        "totalTokens": 52827537,
         "totalPct": 2.8,
-        "freshPct": 2.6,
-        "cacheHitPct": 94.4
+        "freshPct": 2.8,
+        "cacheHitPct": 94.2
       },
       {
         "id": "agent-24",
@@ -2848,7 +2849,7 @@
         "outputTokens": 228216,
         "freshPlusOutput": 2874346,
         "totalTokens": 28921780,
-        "totalPct": 1.6,
+        "totalPct": 1.5,
         "freshPct": 2.5,
         "cacheHitPct": 90.8
       },
@@ -2874,15 +2875,15 @@
         "role": "Principal Conversational Voice AI & Prompt Engineer",
         "avatar": "ai_voice",
         "sessions": 3,
-        "turns": 180,
-        "inputTokens": 1933656,
-        "cacheReadTokens": 21394634,
-        "outputTokens": 233152,
-        "freshPlusOutput": 2166808,
-        "totalTokens": 23561442,
-        "totalPct": 1.3,
-        "freshPct": 1.9,
-        "cacheHitPct": 91.7
+        "turns": 192,
+        "inputTokens": 2176394,
+        "cacheReadTokens": 23783032,
+        "outputTokens": 264183,
+        "freshPlusOutput": 2440577,
+        "totalTokens": 26223609,
+        "totalPct": 1.4,
+        "freshPct": 2.1,
+        "cacheHitPct": 91.6
       },
       {
         "id": "agent-12",
@@ -2913,8 +2914,24 @@
         "freshPlusOutput": 2475689,
         "totalTokens": 19088938,
         "totalPct": 1,
-        "freshPct": 2.2,
+        "freshPct": 2.1,
         "cacheHitPct": 87.7
+      },
+      {
+        "id": "agent-26",
+        "codename": "OClockArena",
+        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
+        "avatar": "arena",
+        "sessions": 1,
+        "turns": 110,
+        "inputTokens": 1685316,
+        "cacheReadTokens": 16447797,
+        "outputTokens": 167807,
+        "freshPlusOutput": 1853123,
+        "totalTokens": 18300920,
+        "totalPct": 1,
+        "freshPct": 1.6,
+        "cacheHitPct": 90.7
       },
       {
         "id": "agent-13",
@@ -2931,22 +2948,6 @@
         "totalPct": 0.9,
         "freshPct": 1.2,
         "cacheHitPct": 92.5
-      },
-      {
-        "id": "agent-26",
-        "codename": "OClockArena",
-        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
-        "avatar": "arena",
-        "sessions": 1,
-        "turns": 101,
-        "inputTokens": 1654560,
-        "cacheReadTokens": 13583688,
-        "outputTokens": 154327,
-        "freshPlusOutput": 1808887,
-        "totalTokens": 15392575,
-        "totalPct": 0.8,
-        "freshPct": 1.6,
-        "cacheHitPct": 89.1
       },
       {
         "id": "agent-3",
@@ -2977,7 +2978,7 @@
         "freshPlusOutput": 521217,
         "totalTokens": 6968493,
         "totalPct": 0.4,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 94.3
       },
       {
@@ -3002,15 +3003,15 @@
         "role": "Principal GCP, Firebase & Release Infra Architect",
         "avatar": "cloud",
         "sessions": 8,
-        "turns": 82,
-        "inputTokens": 443264,
-        "cacheReadTokens": 2469077,
-        "outputTokens": 61340,
-        "freshPlusOutput": 504604,
-        "totalTokens": 2973681,
+        "turns": 83,
+        "inputTokens": 445920,
+        "cacheReadTokens": 2516110,
+        "outputTokens": 61630,
+        "freshPlusOutput": 507550,
+        "totalTokens": 3023660,
         "totalPct": 0.2,
         "freshPct": 0.4,
-        "cacheHitPct": 84.8
+        "cacheHitPct": 84.9
       },
       {
         "id": "agent-16",
@@ -3321,36 +3322,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T09:52:48.114Z",
+    "measuredAt": "2026-12-18T10:24:01.792Z",
     "last1h": {
-      "turns": 269,
-      "freshPlusOutput": 7629800,
-      "totalTokens": 68035620
+      "turns": 456,
+      "freshPlusOutput": 7789334,
+      "totalTokens": 111787830
     },
     "last5h": {
-      "turns": 1034,
-      "freshPlusOutput": 18026893,
-      "totalTokens": 259058924
+      "turns": 1050,
+      "freshPlusOutput": 18776112,
+      "totalTokens": 274262180
     },
     "last24h": {
-      "turns": 4275,
-      "freshPlusOutput": 56613250,
-      "totalTokens": 1006635949
+      "turns": 4553,
+      "freshPlusOutput": 59310179,
+      "totalTokens": 1071475697
     },
     "baselineActiveHourFreshOut": 2188591,
-    "burnMultiplier": 3.5,
+    "burnMultiplier": 3.6,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3068,
-        "freshPlusOutput": 40390393,
-        "totalTokens": 740732781
+        "turns": 3324,
+        "freshPlusOutput": 42293600,
+        "totalTokens": 803010448
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1149,
-        "freshPlusOutput": 14490500,
-        "totalTokens": 255109432
+        "turns": 1169,
+        "freshPlusOutput": 15261805,
+        "totalTokens": 256628655
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
@@ -3369,7 +3370,7 @@
   "planTracker": {
     "sourceDoc": "/Users/keyar/Projects/Peppiro/docs/Peppiro-complete-implementation-plan.md",
     "planDate": "2026-12-18",
-    "updatedAt": "2026-12-18T15:22:42+05:30",
+    "updatedAt": "2026-12-18T15:53:59+05:30",
     "statuses": [
       "in_progress",
       "completed",
@@ -3453,7 +3454,7 @@
         "title": "Peppiro goes deaf while Apple Music plays & loses conversation after phone call",
         "problem": "Music app takes the iOS audio session / Android audio focus, interrupting Peppiro's mic engine without recovery; incoming phone calls break the active conversation instead of pausing and resuming cleanly.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3478,8 +3479,8 @@
           "Mic recovers within 2 s on interruption/CarPlay reconnect and <0.5 s on app foreground",
           "Phone call pauses IRO and resumes the same conversation on hang-up with 0 double-charging"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Core car-testing P0 bug; Fix 7, Fix 2, and Feature 11 depend on this audio-session foundation."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-02",
@@ -3487,7 +3488,7 @@
         "title": "Driver must touch the phone to restart Peppiro when listening stops",
         "problem": "When listening stops in the car, there is no car-screen Talk button or Siri/Google Assistant App Intent to restart hands-free listening.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3510,8 +3511,8 @@
           "Big Talk button on CarPlay / Android Auto root template restarts listening in one tap",
           "'Hey Siri, ask Peppiro' and 'Hey Google, talk to Peppiro' work with phone locked or via steering-wheel voice button"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Safety net whenever microphone session is closed or interrupted."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-02B",
@@ -3519,7 +3520,7 @@
         "title": "No End (✕) button to close IRO session and release microphone promptly",
         "problem": "No clear End button or voice close phrase releases the microphone and audio session, blocking phone calls, Siri, or other voice apps.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3542,8 +3543,8 @@
           "Tap ✕ or say 'Bye IRO' / 'Stop listening' / 'That's all' stops listening and releases audio session immediately",
           "Music returns to full volume and Siri/phone calls can use mic immediately without clearing saved memory/trips"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Closing chime sound asset gated separately on DEC-07; core End button and session release can ship immediately."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-03",
@@ -3551,7 +3552,7 @@
         "title": "Unclear offline / weak-signal state during drive",
         "problem": "When mobile internet drops or stalls, Peppiro gives no clear offline badge or spoken feedback, leaving the driver unsure why answers stopped.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3574,8 +3575,8 @@
           "Offline / Weak signal (>8s) badge shows on car & phone and speaks on-device offline TTS once",
           "Zero credits deducted for failed offline requests and no silent queueing"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Uses NWPathMonitor on iOS and ConnectivityManager.NetworkCallback (NET_CAPABILITY_VALIDATED) on Android."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-04",
@@ -3583,7 +3584,7 @@
         "title": "CarPlay / Android Auto screen has no driver-safe settings controls",
         "problem": "Drivers must open the phone app to switch IRO's voice, conversation style, theme, language, location, or recording mode.",
         "severity": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3606,7 +3607,7 @@
           "Select-only settings list (zero typing) synced live via iOS App Group UserDefaults / Android DataStore",
           "Voice commands like 'Peppiro, switch to calm mode' apply immediately with spoken confirmation"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Respects CarPlay 3-template ceiling and list item limits."
       },
       {
@@ -3615,7 +3616,7 @@
         "title": "Credits used and remaining balance hidden from car & home main screen",
         "problem": "Driver cannot see daily or monthly credits while driving without digging into phone sub-screens.",
         "severity": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3641,7 +3642,7 @@
           "Compact credit line updates after every turn on car & phone home screen with offline last-known cache",
           "Color shifts + once-per-day spoken warning below 20% and polite parked upgrade line at 0 credits"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Backed by single credits source of truth; zero in-car purchase UI."
       },
       {
@@ -3650,7 +3651,7 @@
         "title": "Silent multi-second waits and slow end-to-end answers",
         "problem": "Silence between driver speech end and IRO reply makes the driver think Peppiro froze or missed their question.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend",
           "iOS",
@@ -3677,8 +3678,8 @@
           "Spoken acknowledgement under 0.5 s for slow lookups (0 fillers on instant music/call/calendar)",
           "No silent gap >3 s; cached ~1,000-line voice bank costs 0 credits; parallel place/open/routes + streaming TTS"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Includes per-step latency timing logs across speech end, AI first word, places, and first audio."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-07",
@@ -3718,7 +3719,7 @@
         "title": "No on-screen live transcript of what driver said and what IRO replied",
         "problem": "Driver cannot tell if a wrong answer resulted from speech-recognition mishearing because neither input nor reply text is shown.",
         "severity": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3741,7 +3742,7 @@
           "Partial STT transcript streams live on phone and 1 glanceable line on car screen",
           "Voice repair ('No, I said...') or Retry tap works with zero typing; Show text On/Off synced"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Car screen hidden when Google Maps is in front (voice-only on car, full text on phone)."
       },
       {
@@ -3940,7 +3941,7 @@
         "title": "askV2 single-word 'Stop' triggers play_music ('Stop') & charges 0.1 credits",
         "problem": "v2_s5 T5 took 3,893 ms, spoke 'I've paused the music', yet emitted action: 'play_music', actionQuery: 'Stop' and charged 0.1 credits.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend",
           "Voice AI"
@@ -3960,8 +3961,8 @@
         "acceptanceChecks": [
           "Deterministic 'Stop' / 'Pause' interception returns action: null, mood: 'sleepy', 0 credits, <1s"
         ],
-        "updatedAt": "2026-12-18T15:11:34+05:30",
-        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "BUG-V2-04",
@@ -4116,7 +4117,7 @@
         "title": "Keep listening while music plays + auto-resume after phone call",
         "summary": "Unify iOS (.playAndRecord + .duckOthers/.allowBluetooth/.allowBluetoothA2DP + voice processing + CXCallObserver) & Android (AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK + VOICE_COMMUNICATION + mic foreground service + TelephonyCallback) so IRO hears over music, recovers in <=2s, and resumes same conversation after calls.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4143,8 +4144,8 @@
         "acceptanceChecks": [
           "All 11 Fix 1 acceptance checks pass (music ducks, 0 lyric transcription, CarPlay replug, call pause/resume, 0 double credit charge)"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Build Order #1 — foundational audio fix for the entire plan."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "FIX-07",
@@ -4192,7 +4193,7 @@
         "title": "Zero silent waits (<0.5s ack, ~1,000 cached filler bank) & faster streaming replies",
         "summary": "Add <0.5s contextual waiting lines + 3s/10s progress updates cached offline per chosen voice (0 fillers on music/call/calendar), stream LLM/TTS first sentence, parallelize Places/open/Routes, and log per-step timing.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "Backend",
@@ -4225,8 +4226,8 @@
         "acceptanceChecks": [
           "All 5 Fix 6 acceptance checks pass (<0.5s ack, no >3s silent gap, 0 credit cost for waiting lines, 10-sample timing log)"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Build Order #3 — never promises unverified results in filler lines."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "FIX-02",
@@ -4236,7 +4237,7 @@
         "title": "Hands-free start without touching phone (Big Talk button + Siri/Google Shortcuts)",
         "summary": "Add large CarPlay/Android Auto Talk button plus StartPeppiroConversation App Intent / Android shortcuts.xml so steering-wheel voice button & 'Hey Siri, ask Peppiro' / 'Hey Google, talk to Peppiro' start listening immediately.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4263,8 +4264,8 @@
         "acceptanceChecks": [
           "All 4 Fix 2 acceptance checks pass with phone locked in mount"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Build Order #4."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "FIX-02B",
@@ -4274,7 +4275,7 @@
         "title": "End (✕) button & voice goodbye to close session and release microphone",
         "summary": "Add End (✕) button on car & phone plus 'Bye IRO' / 'Stop listening' / 'That's all' voice close that speaks goodbye, stops mic, releases audio session immediately, and restores music without clearing memory.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4301,8 +4302,8 @@
         "acceptanceChecks": [
           "All 5 Fix 2b acceptance checks pass (End button & voice close release mic for calls/Siri immediately; Talk restarts in <=0.5s)"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Build Order #4b — paired closing chime sound gated on DEC-07 / FIX-10B."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "FIX-03",
@@ -4312,7 +4313,7 @@
         "title": "Clear Offline & Weak-Signal (>8s) badge + on-device spoken notices",
         "summary": "Wire NWPathMonitor (iOS) and ConnectivityManager.NetworkCallback (Android) + 8s timeout to show Offline/Weak-signal badges, speak on-device TTS lines once, skip credit deduction, and avoid silent queueing.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4341,8 +4342,8 @@
         "acceptanceChecks": [
           "All 3 Fix 3 acceptance checks pass in Airplane mode and recovery"
         ],
-        "updatedAt": "2026-12-18T15:22:42+05:30",
-        "notes": "Build Order #5."
+        "updatedAt": "2026-12-18T15:53:59+05:30",
+        "notes": "Wave 1 certified by OClockPixel (78/78+7/7), OClockSpark (111/111), OClockScout (183/183)"
       },
       {
         "id": "FIX-05",
@@ -4352,7 +4353,7 @@
         "title": "Compact live credits line on car & phone main screens + low-balance warning",
         "summary": "Display 'Today X / Y · Z left this month' synced from backend credits ledger with offline cache, <20% color shift + once-daily spoken warning, and voice balance query ('how many credits do I have?').",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4384,7 +4385,7 @@
         "acceptanceChecks": [
           "All 4 Fix 5 acceptance checks pass (real weights, 20% warning once/day, 0-balance guard, offline cached balance)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Build Order #6 — needed before outside testers."
       },
       {
@@ -4395,7 +4396,7 @@
         "title": "Select-only CarPlay & Android Auto settings synced via shared store",
         "summary": "Add car settings gear screen (Voice, Style, Theme, Language, Location, Recording mode) backed by App Group UserDefaults (iOS) and DataStore (Android) plus voice control, respecting template item limits.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4424,7 +4425,7 @@
         "acceptanceChecks": [
           "All 4 Fix 4 acceptance checks pass (car/phone live sync, voice change, zero keyboards)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Build Order #7 — largest car UI change."
       },
       {
@@ -4435,7 +4436,7 @@
         "title": "Live on-screen speech transcript + voice repair/Retry + Show text toggle",
         "summary": "Show partial STT words live as spoken and IRO reply text (full on phone, 1 short glanceable line on car, hidden on car while Maps is in front) with Show text On/Off toggle in shared settings.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4464,7 +4465,7 @@
         "acceptanceChecks": [
           "All 4 Fix 8 acceptance checks pass (live partial STT, voice repair/Retry with zero typing, toggle synced)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Build Order #8."
       },
       {
@@ -4513,7 +4514,7 @@
         "title": "IRO's status light (4 core + 2 supporting calm peripheral animations)",
         "summary": "Drive distinct calm color+motion states (Listening, Thinking, Searching, Not listening, Speaking, Offline) from one shared pipeline state across phone and car templates (<0.2s sync) behind Feature 10 switch.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4540,7 +4541,7 @@
         "acceptanceChecks": [
           "All 5 Feature 10 light acceptance checks pass (<0.2s state transitions, zero flashing, peripheral color+motion distinction)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
+        "updatedAt": "2026-12-18T15:53:59+05:30",
         "notes": "Build Order #10."
       },
       {
