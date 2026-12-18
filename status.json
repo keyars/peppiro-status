@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T09:36:43+05:30",
+  "updatedAt": "2026-12-18T09:39:58+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 586526730,
-        "freshPlusOutput": 38206082,
-        "totalPct": 39.4,
-        "freshPct": 41.6,
+        "totalTokens": 588858851,
+        "freshPlusOutput": 38249659,
+        "totalPct": 39.3,
+        "freshPct": 41,
         "cacheHitPct": 93.9,
-        "turns": 2152
+        "turns": 2159
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -110,14 +110,14 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend intelligence) & OClockPixel (Build 8 Stop UX iPhone QA)",
+      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend), OClockPixel (iPhone Build 8), OClockArena (Round 2 Blind Challenge harness)",
       "tokenStats": {
-        "totalTokens": 210748987,
-        "freshPlusOutput": 9280130,
-        "totalPct": 14.2,
-        "freshPct": 10.1,
-        "cacheHitPct": 96.1,
-        "turns": 813
+        "totalTokens": 218008657,
+        "freshPlusOutput": 9837660,
+        "totalPct": 14.6,
+        "freshPct": 10.6,
+        "cacheHitPct": 96,
+        "turns": 828
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -155,7 +155,7 @@
       "tokenStats": {
         "totalTokens": 11211867,
         "freshPlusOutput": 1030806,
-        "totalPct": 0.8,
+        "totalPct": 0.7,
         "freshPct": 1.1,
         "cacheHitPct": 91.8,
         "turns": 76
@@ -200,8 +200,8 @@
       "tokenStats": {
         "totalTokens": 219148949,
         "freshPlusOutput": 8972759,
-        "totalPct": 14.7,
-        "freshPct": 9.8,
+        "totalPct": 14.6,
+        "freshPct": 9.7,
         "cacheHitPct": 96.3,
         "turns": 841
       },
@@ -243,7 +243,7 @@
       "tokenStats": {
         "totalTokens": 67716419,
         "freshPlusOutput": 3776416,
-        "totalPct": 4.6,
+        "totalPct": 4.5,
         "freshPct": 4.1,
         "cacheHitPct": 95,
         "turns": 253
@@ -330,7 +330,7 @@
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
         "totalPct": 4.6,
-        "freshPct": 8,
+        "freshPct": 7.9,
         "cacheHitPct": 89.7,
         "turns": 262
       },
@@ -419,14 +419,14 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend intelligence) & OClockPixel (Build 8 Stop UX iPhone QA)",
+      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend), OClockPixel (iPhone Build 8), OClockArena (Round 2 Blind Challenge harness)",
       "tokenStats": {
-        "totalTokens": 117256305,
-        "freshPlusOutput": 4865122,
+        "totalTokens": 118018768,
+        "freshPlusOutput": 5248918,
         "totalPct": 7.9,
-        "freshPct": 5.3,
-        "cacheHitPct": 96.1,
-        "turns": 545
+        "freshPct": 5.7,
+        "cacheHitPct": 95.8,
+        "turns": 547
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 4/10 = 92%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -6 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-2), ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -465,7 +465,7 @@
         "totalTokens": 50825524,
         "freshPlusOutput": 3000194,
         "totalPct": 3.4,
-        "freshPct": 3.3,
+        "freshPct": 3.2,
         "cacheHitPct": 94.4,
         "turns": 252
       },
@@ -825,7 +825,7 @@
       "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
       "avatar": "arena",
       "folder": "docs/benchmarks/ · tests/conversation/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "Live AI Benchmark Challenger",
       "highlights": [
@@ -835,7 +835,7 @@
         }
       ],
       "pending": [],
-      "currentTask": "Round 2 Smartness Upgrade: OClockEcho (warmth/repair) & OClockPixel (Build 8 Stop UX iPhone install)",
+      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend), OClockPixel (iPhone Build 8), OClockArena (Round 2 Blind Challenge harness)",
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 18/25 + Live/HW 15/20 + Streak 10/10 = 88%. Conversational Intelligence & Live AI Benchmark Challenger (EN/HI/TA live iPhone + Cloud Run parity). Honest gap: Newly chartered; Round 1 benchmark report (docs/benchmarks/IRO_WORLD_AI_BENCHMARK_R1.md) pending.",
       "tokenStats": {
@@ -1260,11 +1260,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockPixel)",
+  "leadStatus": "🟢 3 Agents Running (OClockBolt, OClockPixel, OClockArena)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "09:36 AM IST (Dec 18)",
+    "asOf": "09:39 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2438,9 +2438,9 @@
         "label": "09–10 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 28,
+        "workingMin": 31,
         "holdMin": 0,
-        "idleMin": 8,
+        "idleMin": 9,
         "summary": "Current hour (live · Dec 18) · Active: OClockScout, OClockMentor",
         "activeAgents": [
           "agent-6",
@@ -2578,14 +2578,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "09:36 AM IST",
-    "grandTotalTokens": 1487009442,
-    "grandFreshPlusOutput": 91888030,
-    "grandInputTokens": 84179891,
-    "grandCacheReadTokens": 1395121412,
-    "grandOutputTokens": 7708139,
+    "asOf": "09:39 AM IST",
+    "grandTotalTokens": 1497363696,
+    "grandFreshPlusOutput": 92872933,
+    "grandInputTokens": 85124347,
+    "grandCacheReadTokens": 1404490763,
+    "grandOutputTokens": 7748586,
     "overallCacheHitPct": 94.3,
-    "totalTurns": 6400,
+    "totalTurns": 6424,
     "totalSessions": 60,
     "byAgent": [
       {
@@ -2594,14 +2594,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2152,
-        "inputTokens": 35495688,
-        "cacheReadTokens": 548320648,
-        "outputTokens": 2710394,
-        "freshPlusOutput": 38206082,
-        "totalTokens": 586526730,
-        "totalPct": 39.4,
-        "freshPct": 41.6,
+        "turns": 2159,
+        "inputTokens": 35534444,
+        "cacheReadTokens": 550609192,
+        "outputTokens": 2715215,
+        "freshPlusOutput": 38249659,
+        "totalTokens": 588858851,
+        "totalPct": 39.3,
+        "freshPct": 41,
         "cacheHitPct": 93.9
       },
       {
@@ -2616,8 +2616,8 @@
         "outputTokens": 953182,
         "freshPlusOutput": 8972759,
         "totalTokens": 219148949,
-        "totalPct": 14.7,
-        "freshPct": 9.8,
+        "totalPct": 14.6,
+        "freshPct": 9.7,
         "cacheHitPct": 96.3
       },
       {
@@ -2626,15 +2626,15 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 3,
-        "turns": 813,
-        "inputTokens": 8203671,
-        "cacheReadTokens": 201468857,
-        "outputTokens": 1076459,
-        "freshPlusOutput": 9280130,
-        "totalTokens": 210748987,
-        "totalPct": 14.2,
-        "freshPct": 10.1,
-        "cacheHitPct": 96.1
+        "turns": 828,
+        "inputTokens": 8725976,
+        "cacheReadTokens": 208170997,
+        "outputTokens": 1111684,
+        "freshPlusOutput": 9837660,
+        "totalTokens": 218008657,
+        "totalPct": 14.6,
+        "freshPct": 10.6,
+        "cacheHitPct": 96
       },
       {
         "id": "agent-9",
@@ -2642,15 +2642,15 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 9,
-        "turns": 545,
-        "inputTokens": 4567488,
-        "cacheReadTokens": 112391183,
-        "outputTokens": 297634,
-        "freshPlusOutput": 4865122,
-        "totalTokens": 117256305,
+        "turns": 547,
+        "inputTokens": 4950883,
+        "cacheReadTokens": 112769850,
+        "outputTokens": 298035,
+        "freshPlusOutput": 5248918,
+        "totalTokens": 118018768,
         "totalPct": 7.9,
-        "freshPct": 5.3,
-        "cacheHitPct": 96.1
+        "freshPct": 5.7,
+        "cacheHitPct": 95.8
       },
       {
         "id": "agent-7",
@@ -2665,7 +2665,7 @@
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
         "totalPct": 4.6,
-        "freshPct": 8,
+        "freshPct": 7.9,
         "cacheHitPct": 89.7
       },
       {
@@ -2680,7 +2680,7 @@
         "outputTokens": 376583,
         "freshPlusOutput": 3776416,
         "totalTokens": 67716419,
-        "totalPct": 4.6,
+        "totalPct": 4.5,
         "freshPct": 4.1,
         "cacheHitPct": 95
       },
@@ -2697,7 +2697,7 @@
         "freshPlusOutput": 3000194,
         "totalTokens": 50825524,
         "totalPct": 3.4,
-        "freshPct": 3.3,
+        "freshPct": 3.2,
         "cacheHitPct": 94.4
       },
       {
@@ -2808,7 +2808,7 @@
         "outputTokens": 120853,
         "freshPlusOutput": 1030806,
         "totalTokens": 11211867,
-        "totalPct": 0.8,
+        "totalPct": 0.7,
         "freshPct": 1.1,
         "cacheHitPct": 91.8
       },
@@ -3185,36 +3185,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T04:06:44.743Z",
+    "measuredAt": "2026-12-18T04:09:59.829Z",
     "last1h": {
-      "turns": 401,
-      "freshPlusOutput": 3724453,
-      "totalTokens": 92533250
+      "turns": 390,
+      "freshPlusOutput": 4417609,
+      "totalTokens": 96996780
     },
     "last5h": {
-      "turns": 1398,
-      "freshPlusOutput": 15144295,
-      "totalTokens": 318405627
+      "turns": 1422,
+      "freshPlusOutput": 16129198,
+      "totalTokens": 328759881
     },
     "last24h": {
-      "turns": 3548,
-      "freshPlusOutput": 39619812,
-      "totalTokens": 810264163
+      "turns": 3572,
+      "freshPlusOutput": 40604715,
+      "totalTokens": 820618417
     },
     "baselineActiveHourFreshOut": 1881169,
-    "burnMultiplier": 2,
+    "burnMultiplier": 2.3,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2297,
-        "freshPlusOutput": 25455585,
-        "totalTokens": 551781409
+        "turns": 2317,
+        "freshPlusOutput": 26418137,
+        "totalTokens": 560716683
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1124,
-        "freshPlusOutput": 12581515,
-        "totalTokens": 242802837
+        "turns": 1128,
+        "freshPlusOutput": 12603866,
+        "totalTokens": 244221817
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
