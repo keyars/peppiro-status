@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T10:44:29+05:30",
+  "updatedAt": "2026-12-18T10:49:21+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 622667865,
-        "freshPlusOutput": 40298211,
-        "totalPct": 38.4,
-        "freshPct": 40.1,
+        "totalTokens": 623853532,
+        "freshPlusOutput": 40349487,
+        "totalPct": 38.5,
+        "freshPct": 40.2,
         "cacheHitPct": 94,
-        "turns": 2285
+        "turns": 2290
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -81,7 +81,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -110,11 +110,11 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Stage 3: Independent AppSec Exploit QA & Live Office/Nav + FinOps QA (peppiro-api-00037-rp4)",
+      "currentTask": "Solving 6.5/10 Gaps: Structured Gemini Actions, State Machine, Personal-Place Fix & Live Store/Web Copy Parity",
       "tokenStats": {
         "totalTokens": 264057680,
         "freshPlusOutput": 10981890,
-        "totalPct": 16.3,
+        "totalPct": 16.2,
         "freshPct": 10.9,
         "cacheHitPct": 96.3,
         "turns": 993
@@ -201,7 +201,7 @@
         "totalTokens": 225810559,
         "freshPlusOutput": 9588171,
         "totalPct": 13.9,
-        "freshPct": 9.6,
+        "freshPct": 9.5,
         "cacheHitPct": 96.2,
         "turns": 866
       },
@@ -497,11 +497,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockEcho",
       "role": "Principal Conversational Voice AI & Prompt Engineer",
       "avatar": "ai_voice",
-      "currentTask": "Stage 3: Independent AppSec Exploit QA & Live Office/Nav + FinOps QA (peppiro-api-00037-rp4)",
+      "currentTask": "Solving 6.5/10 Gaps: Structured Gemini Actions, State Machine, Personal-Place Fix & Live Store/Web Copy Parity",
       "tokenStats": {
         "totalTokens": 20113706,
         "freshPlusOutput": 1728918,
@@ -1046,11 +1046,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "idle",
+      "status": "in_progress",
       "codename": "OClockAura",
       "role": "Principal Growth Web & Technical SEO Engineer",
       "avatar": "website",
-      "currentTask": "Store SEO LIVE (156/156 checks PASS), Cloud Run BigQuery Invoice API LIVE, Admin UI LIVE (20/20); OClockAegis running final 1-page Chromium check",
+      "currentTask": "Solving 6.5/10 Gaps: Structured Gemini Actions, State Machine, Personal-Place Fix & Live Store/Web Copy Parity",
       "tokenStats": {
         "totalTokens": 14517302,
         "freshPlusOutput": 2156220,
@@ -1087,11 +1087,11 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockQuill",
       "role": "Principal Product Marketing & Content Strategist",
       "avatar": "content",
-      "currentTask": "iOS Launch Marketing Plan Ready (marketing/IOS_LAUNCH_MARKETING_PLAN.md) + Round 4 Synced",
+      "currentTask": "Solving 6.5/10 Gaps: Structured Gemini Actions, State Machine, Personal-Place Fix & Live Store/Web Copy Parity",
       "tokenStats": {
         "totalTokens": 3574606,
         "freshPlusOutput": 392883,
@@ -1227,7 +1227,7 @@
       "role": "Principal ASO, SEO, AEO, GEO & AI-Search Discovery Architect",
       "avatar": "rank",
       "folder": "docs/seo-aeo-geo-plan.md · docs/store-aso-seo-aeo-geo-masterplan.md · marketing/website/",
-      "status": "done",
+      "status": "in_progress",
       "highlights": [
         {
           "text": "Completed full SEO, AEO, GEO & AI-searchability audit & implementation blueprint (docs/seo-aeo-geo-plan.md)",
@@ -1247,7 +1247,7 @@
         }
       ],
       "pending": [],
-      "currentTask": "Store ASO/SEO/AEO/GEO Masterplan + live Store-Link parity PASS (156/156 checks)",
+      "currentTask": "Solving 6.5/10 Gaps: Structured Gemini Actions, State Machine, Personal-Place Fix & Live Store/Web Copy Parity",
       "tokenStats": {
         "totalTokens": 3153049,
         "freshPlusOutput": 378893,
@@ -1260,11 +1260,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🟢 5 Agents Running (OClockBolt, OClockEcho, OClockAura, OClockQuill, OClockRank)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "10:44 AM IST (Dec 18)",
+    "asOf": "10:49 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2459,9 +2459,9 @@
         "label": "10–11 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 44,
+        "workingMin": 48,
         "holdMin": 0,
-        "idleMin": 0,
+        "idleMin": 1,
         "summary": "Current hour (live · Dec 18) · Running: OClockBolt, OClockMentor",
         "activeAgents": [
           "agent-2",
@@ -2472,7 +2472,9 @@
           "agent-3",
           "agent-11",
           "agent-8",
-          "agent-13"
+          "agent-13",
+          "agent-12",
+          "agent-22"
         ]
       }
     ],
@@ -2601,14 +2603,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "10:44 AM IST",
-    "grandTotalTokens": 1624946464,
-    "grandFreshPlusOutput": 100394499,
-    "grandInputTokens": 92058887,
-    "grandCacheReadTokens": 1524551965,
-    "grandOutputTokens": 8335612,
+    "asOf": "10:49 AM IST",
+    "grandTotalTokens": 1626132131,
+    "grandFreshPlusOutput": 100445775,
+    "grandInputTokens": 92094595,
+    "grandCacheReadTokens": 1525686356,
+    "grandOutputTokens": 8351180,
     "overallCacheHitPct": 94.3,
-    "totalTurns": 6946,
+    "totalTurns": 6951,
     "totalSessions": 63,
     "byAgent": [
       {
@@ -2617,14 +2619,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2285,
-        "inputTokens": 37438493,
-        "cacheReadTokens": 582369654,
-        "outputTokens": 2859718,
-        "freshPlusOutput": 40298211,
-        "totalTokens": 622667865,
-        "totalPct": 38.4,
-        "freshPct": 40.1,
+        "turns": 2290,
+        "inputTokens": 37474201,
+        "cacheReadTokens": 583504045,
+        "outputTokens": 2875286,
+        "freshPlusOutput": 40349487,
+        "totalTokens": 623853532,
+        "totalPct": 38.5,
+        "freshPct": 40.2,
         "cacheHitPct": 94
       },
       {
@@ -2639,7 +2641,7 @@
         "outputTokens": 1316513,
         "freshPlusOutput": 10981890,
         "totalTokens": 264057680,
-        "totalPct": 16.3,
+        "totalPct": 16.2,
         "freshPct": 10.9,
         "cacheHitPct": 96.3
       },
@@ -2656,7 +2658,7 @@
         "freshPlusOutput": 9588171,
         "totalTokens": 225810559,
         "totalPct": 13.9,
-        "freshPct": 9.6,
+        "freshPct": 9.5,
         "cacheHitPct": 96.2
       },
       {
@@ -3208,36 +3210,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T05:14:30.491Z",
+    "measuredAt": "2026-12-18T05:19:22.622Z",
     "last1h": {
-      "turns": 474,
-      "freshPlusOutput": 7259638,
-      "totalTokens": 119467495
+      "turns": 441,
+      "freshPlusOutput": 6397449,
+      "totalTokens": 112761527
     },
     "last5h": {
-      "turns": 1944,
-      "freshPlusOutput": 23650764,
-      "totalTokens": 456342649
+      "turns": 1949,
+      "freshPlusOutput": 23702040,
+      "totalTokens": 457528316
     },
     "last24h": {
-      "turns": 4094,
-      "freshPlusOutput": 48126281,
-      "totalTokens": 948201185
+      "turns": 4099,
+      "freshPlusOutput": 48177557,
+      "totalTokens": 949386852
     },
     "baselineActiveHourFreshOut": 1881169,
-    "burnMultiplier": 3.9,
+    "burnMultiplier": 3.4,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2783,
-        "freshPlusOutput": 32954323,
-        "totalTokens": 672957726
+        "turns": 2785,
+        "freshPlusOutput": 32981875,
+        "totalTokens": 673405050
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1181,
-        "freshPlusOutput": 13554696,
-        "totalTokens": 257997909
+        "turns": 1184,
+        "freshPlusOutput": 13578420,
+        "totalTokens": 258736252
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
