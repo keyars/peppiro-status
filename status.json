@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T16:49:09+05:30",
+  "updatedAt": "2026-12-18T19:18:18+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 697376686,
-        "freshPlusOutput": 45453235,
+        "totalTokens": 702628223,
+        "freshPlusOutput": 45866033,
         "totalPct": 34.9,
-        "freshPct": 37.8,
+        "freshPct": 37.6,
         "cacheHitPct": 93.9,
-        "turns": 2525
+        "turns": 2563
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -81,7 +81,7 @@
       "id": "agent-2",
       "name": "Agent 2 · Backend",
       "folder": "backend/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
       "highlights": [
@@ -112,12 +112,12 @@
       "avatar": "backend",
       "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
       "tokenStats": {
-        "totalTokens": 350946381,
-        "freshPlusOutput": 13680289,
+        "totalTokens": 351347217,
+        "freshPlusOutput": 14081125,
         "totalPct": 17.5,
-        "freshPct": 11.4,
-        "cacheHitPct": 96.6,
-        "turns": 1327
+        "freshPct": 11.6,
+        "cacheHitPct": 96.5,
+        "turns": 1328
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4), ESC-2026-12-18-06(-4), ESC-2026-12-18-07(-4), ESC-2026-12-18-08(-4), ESC-2026-12-18-09(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -167,7 +167,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "v1.0.0 (4) + CarPlay Live",
       "highlights": [
@@ -198,12 +198,12 @@
       "avatar": "ios",
       "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
       "tokenStats": {
-        "totalTokens": 285991195,
-        "freshPlusOutput": 10948134,
+        "totalTokens": 286513753,
+        "freshPlusOutput": 11212413,
         "totalPct": 14.3,
-        "freshPct": 9.1,
-        "cacheHitPct": 96.6,
-        "turns": 1101
+        "freshPct": 9.2,
+        "cacheHitPct": 96.5,
+        "turns": 1103
       },
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 0/10 = 88%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-4), ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-07(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -212,7 +212,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "47/47 Gradle Tests · Hands-Free Voice Ready",
       "highlights": [
@@ -239,12 +239,12 @@
       "avatar": "android",
       "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
       "tokenStats": {
-        "totalTokens": 117897977,
-        "freshPlusOutput": 4875662,
+        "totalTokens": 118212846,
+        "freshPlusOutput": 5037096,
         "totalPct": 5.9,
-        "freshPct": 4.1,
-        "cacheHitPct": 96.4,
-        "turns": 443
+        "freshPct": 4.2,
+        "cacheHitPct": 96.3,
+        "turns": 445
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Kotlin/Compose hands-free drive mode, Gradle unit tests, lintDebug 0 errors & security_audit 13/13. Honest gap: Release Play keystore AAB pending."
@@ -422,7 +422,7 @@
         "totalTokens": 145825610,
         "freshPlusOutput": 8011749,
         "totalPct": 7.3,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.7,
         "turns": 646
       },
@@ -731,7 +731,7 @@
         "totalTokens": 27234186,
         "freshPlusOutput": 2109721,
         "totalPct": 1.4,
-        "freshPct": 1.8,
+        "freshPct": 1.7,
         "cacheHitPct": 92.8,
         "turns": 151
       },
@@ -1259,11 +1259,11 @@
       "percent": 100
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🟢 3 Agents Running (OClockBolt, OClockSwift, OClockDroid)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "04:49 PM IST (Dec 18)",
+    "asOf": "07:18 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2577,11 +2577,11 @@
         "hour": 16,
         "label": "04–05 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 40,
+        "isCurrent": false,
+        "workingMin": 42,
         "holdMin": 0,
-        "idleMin": 9,
-        "summary": "Current hour (live · Dec 18) · Running: OClockBolt, OClockSwift, OClockDroid, OClockStratos",
+        "idleMin": 18,
+        "summary": "Completed hour · Running: OClockBolt, OClockSwift, OClockDroid, OClockStratos",
         "activeAgents": [
           "agent-2",
           "agent-4",
@@ -2591,6 +2591,53 @@
           "agent-10",
           "agent-9",
           "agent-8"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 17,
+        "label": "05–06 PM",
+        "status": "working",
+        "isCurrent": false,
+        "workingMin": 4,
+        "holdMin": 0,
+        "idleMin": 56,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 18,
+        "label": "06–07 PM",
+        "status": "working",
+        "isCurrent": false,
+        "workingMin": 3,
+        "holdMin": 0,
+        "idleMin": 57,
+        "summary": "Completed hour · Active: OClockArchie",
+        "activeAgents": [
+          "agent-1"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 19,
+        "label": "07–08 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 18,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live · Dec 18) · Running: OClockBolt, OClockSwift, OClockDroid",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-5"
         ]
       }
     ],
@@ -2719,14 +2766,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "04:49 PM IST",
-    "grandTotalTokens": 2002562099,
-    "grandFreshPlusOutput": 120103334,
-    "grandInputTokens": 110054821,
-    "grandCacheReadTokens": 1882458765,
-    "grandOutputTokens": 10048513,
-    "overallCacheHitPct": 94.5,
-    "totalTurns": 8454,
+    "asOf": "07:18 PM IST",
+    "grandTotalTokens": 2009051899,
+    "grandFreshPlusOutput": 121342681,
+    "grandInputTokens": 111238068,
+    "grandCacheReadTokens": 1887709218,
+    "grandOutputTokens": 10104613,
+    "overallCacheHitPct": 94.4,
+    "totalTurns": 8497,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2735,14 +2782,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2525,
-        "inputTokens": 42279637,
-        "cacheReadTokens": 651923451,
-        "outputTokens": 3173598,
-        "freshPlusOutput": 45453235,
-        "totalTokens": 697376686,
+        "turns": 2563,
+        "inputTokens": 42639830,
+        "cacheReadTokens": 656762190,
+        "outputTokens": 3226203,
+        "freshPlusOutput": 45866033,
+        "totalTokens": 702628223,
         "totalPct": 34.9,
-        "freshPct": 37.8,
+        "freshPct": 37.6,
         "cacheHitPct": 93.9
       },
       {
@@ -2751,15 +2798,15 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 3,
-        "turns": 1327,
-        "inputTokens": 12012057,
+        "turns": 1328,
+        "inputTokens": 12412115,
         "cacheReadTokens": 337266092,
-        "outputTokens": 1668232,
-        "freshPlusOutput": 13680289,
-        "totalTokens": 350946381,
+        "outputTokens": 1669010,
+        "freshPlusOutput": 14081125,
+        "totalTokens": 351347217,
         "totalPct": 17.5,
-        "freshPct": 11.4,
-        "cacheHitPct": 96.6
+        "freshPct": 11.6,
+        "cacheHitPct": 96.5
       },
       {
         "id": "agent-4",
@@ -2767,15 +2814,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 4,
-        "turns": 1101,
-        "inputTokens": 9711851,
-        "cacheReadTokens": 275043061,
-        "outputTokens": 1236283,
-        "freshPlusOutput": 10948134,
-        "totalTokens": 285991195,
+        "turns": 1103,
+        "inputTokens": 9974734,
+        "cacheReadTokens": 275301340,
+        "outputTokens": 1237679,
+        "freshPlusOutput": 11212413,
+        "totalTokens": 286513753,
         "totalPct": 14.3,
-        "freshPct": 9.1,
-        "cacheHitPct": 96.6
+        "freshPct": 9.2,
+        "cacheHitPct": 96.5
       },
       {
         "id": "agent-9",
@@ -2790,7 +2837,7 @@
         "freshPlusOutput": 8011749,
         "totalTokens": 145825610,
         "totalPct": 7.3,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.7
       },
       {
@@ -2799,15 +2846,15 @@
         "role": "Principal Android & Drive-Mode Staff Engineer",
         "avatar": "android",
         "sessions": 3,
-        "turns": 443,
-        "inputTokens": 4248169,
-        "cacheReadTokens": 113022315,
-        "outputTokens": 627493,
-        "freshPlusOutput": 4875662,
-        "totalTokens": 117897977,
+        "turns": 445,
+        "inputTokens": 4408282,
+        "cacheReadTokens": 113175750,
+        "outputTokens": 628814,
+        "freshPlusOutput": 5037096,
+        "totalTokens": 118212846,
         "totalPct": 5.9,
-        "freshPct": 4.1,
-        "cacheHitPct": 96.4
+        "freshPct": 4.2,
+        "cacheHitPct": 96.3
       },
       {
         "id": "agent-6",
@@ -2886,7 +2933,7 @@
         "freshPlusOutput": 2109721,
         "totalTokens": 27234186,
         "totalPct": 1.4,
-        "freshPct": 1.8,
+        "freshPct": 1.7,
         "cacheHitPct": 92.8
       },
       {
@@ -3342,36 +3389,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T11:19:12.914Z",
+    "measuredAt": "2026-12-18T13:48:20.097Z",
     "last1h": {
-      "turns": 581,
-      "freshPlusOutput": 4134842,
-      "totalTokens": 157943276
+      "turns": 182,
+      "freshPlusOutput": 3565731,
+      "totalTokens": 47674023
     },
     "last5h": {
-      "turns": 1234,
-      "freshPlusOutput": 16596183,
-      "totalTokens": 319090510
+      "turns": 1421,
+      "freshPlusOutput": 19530953,
+      "totalTokens": 372748602
     },
     "last24h": {
-      "turns": 4924,
-      "freshPlusOutput": 61443787,
-      "totalTokens": 1174363655
+      "turns": 4748,
+      "freshPlusOutput": 61513173,
+      "totalTokens": 1134610825
     },
-    "baselineActiveHourFreshOut": 2188459,
-    "burnMultiplier": 1.9,
+    "baselineActiveHourFreshOut": 2188723,
+    "burnMultiplier": 1.6,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3697,
-        "freshPlusOutput": 44301029,
-        "totalTokens": 907119484
+        "turns": 3518,
+        "freshPlusOutput": 44025934,
+        "totalTokens": 869548220
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1166,
-        "freshPlusOutput": 15378267,
-        "totalTokens": 254889858
+        "turns": 1175,
+        "freshPlusOutput": 16240510,
+        "totalTokens": 253512404
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
@@ -3381,16 +3428,16 @@
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
-        "turns": 27,
-        "freshPlusOutput": 228316,
-        "totalTokens": 984969
+        "turns": 21,
+        "freshPlusOutput": 71219,
+        "totalTokens": 131206
       }
     ]
   },
   "planTracker": {
     "sourceDoc": "/Users/keyar/Projects/Peppiro/docs/Peppiro-complete-implementation-plan.md",
     "planDate": "2026-12-18",
-    "updatedAt": "2026-12-18T16:49:09+05:30",
+    "updatedAt": "2026-12-18T19:18:18+05:30",
     "statuses": [
       "in_progress",
       "completed",
@@ -3925,8 +3972,8 @@
         "acceptanceChecks": [
           "100% of askV2 spoken place names and distances match response.place.name/distanceM/durationSec"
         ],
-        "updatedAt": "2026-12-18T15:11:34+05:30",
-        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
+        "updatedAt": "2026-12-18T19:18:18+05:30",
+        "notes": "v1.0.0 Build 11 pack: FIX-21 (Trial + ₹99/.99 Basic IAP), PrivacyInfo.xcprivacy, and BUG-V2-01"
       },
       {
         "id": "BUG-V2-02",
@@ -5017,7 +5064,7 @@
         "title": "One-week free trial (50 credits, DeviceCheck/Play Integrity) + ₹99 Basic plan",
         "summary": "Replace ongoing free monthly credits for new users with 50 one-time 7-day trial credits (device-bound against reinstall abuse; nothing free after trial) plus ₹99/mo Basic plan (voice phone actions only, 0 Google Maps APIs).",
         "priority": "P1",
-        "status": "on_hold",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "Backend",
@@ -5049,8 +5096,8 @@
         "acceptanceChecks": [
           "All 9 Feature 21 acceptance checks pass (50 trial credits, 10-credit/day-6 reminders, 7-day expiry, reinstall abuse block, Basic tier gating, Lite upgrade)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #21 — done last so credit/subscription changes do not block fixes 1-20; zero impact on existing subscribers."
+        "updatedAt": "2026-12-18T19:18:18+05:30",
+        "notes": "v1.0.0 Build 11 pack: FIX-21 (Trial + ₹99/.99 Basic IAP), PrivacyInfo.xcprivacy, and BUG-V2-01"
       },
       {
         "id": "FIX-PLAN2",
@@ -5290,8 +5337,8 @@
         "acceptanceChecks": [
           "Re-run 30-turn unseen stress test with >=93% strict pass, 0 stale actions, 0 place-vs-speech desyncs, p50 <1,300 ms, and >=80% margin"
         ],
-        "updatedAt": "2026-12-18T15:11:34+05:30",
-        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
+        "updatedAt": "2026-12-18T19:18:18+05:30",
+        "notes": "v1.0.0 Build 11 pack: FIX-21 (Trial + ₹99/.99 Basic IAP), PrivacyInfo.xcprivacy, and BUG-V2-01"
       },
       {
         "id": "FIX-DONE-01",
