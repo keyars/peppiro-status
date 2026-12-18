@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T15:53:59+05:30",
+  "updatedAt": "2026-12-18T16:21:37+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 680130001,
-        "freshPlusOutput": 45053895,
-        "totalPct": 36.3,
-        "freshPct": 38.3,
+        "totalTokens": 685718809,
+        "freshPlusOutput": 45283874,
+        "totalPct": 35.2,
+        "freshPct": 37.8,
         "cacheHitPct": 93.8,
-        "turns": 2485
+        "turns": 2499
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -112,12 +112,12 @@
       "avatar": "backend",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 330121448,
-        "freshPlusOutput": 13171100,
-        "totalPct": 17.6,
-        "freshPct": 11.3,
+        "totalTokens": 348971412,
+        "freshPlusOutput": 13661844,
+        "totalPct": 17.9,
+        "freshPct": 11.5,
         "cacheHitPct": 96.5,
-        "turns": 1265
+        "turns": 1322
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4), ESC-2026-12-18-06(-4), ESC-2026-12-18-07(-4), ESC-2026-12-18-08(-4), ESC-2026-12-18-09(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -198,12 +198,12 @@
       "avatar": "ios",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 249747234,
-        "freshPlusOutput": 10159741,
-        "totalPct": 13.3,
-        "freshPct": 8.7,
-        "cacheHitPct": 96.3,
-        "turns": 965
+        "totalTokens": 268657880,
+        "freshPlusOutput": 10472752,
+        "totalPct": 13.8,
+        "freshPct": 8.8,
+        "cacheHitPct": 96.5,
+        "turns": 1007
       },
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 0/10 = 88%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-4), ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-07(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -241,12 +241,12 @@
       "avatar": "android",
       "currentTask": "FIX-00 Tagged v-before-plan; Running askV2 R3 + Wave 1 Core Voice Across 4 Parallel Agents",
       "tokenStats": {
-        "totalTokens": 79457402,
-        "freshPlusOutput": 4194568,
-        "totalPct": 4.2,
-        "freshPct": 3.6,
-        "cacheHitPct": 95.3,
-        "turns": 309
+        "totalTokens": 104343495,
+        "freshPlusOutput": 4509891,
+        "totalPct": 5.4,
+        "freshPct": 3.8,
+        "cacheHitPct": 96.2,
+        "turns": 374
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Kotlin/Compose hands-free drive mode, Gradle unit tests, lintDebug 0 errors & security_audit 13/13. Honest gap: Release Play keystore AAB pending."
@@ -288,7 +288,7 @@
       "tokenStats": {
         "totalTokens": 75967752,
         "freshPlusOutput": 6111802,
-        "totalPct": 4,
+        "totalPct": 3.9,
         "freshPct": 5.2,
         "cacheHitPct": 92.4,
         "turns": 398
@@ -329,8 +329,8 @@
       "tokenStats": {
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
-        "totalPct": 3.6,
-        "freshPct": 6.3,
+        "totalPct": 3.5,
+        "freshPct": 6.2,
         "cacheHitPct": 89.7,
         "turns": 262
       },
@@ -419,14 +419,14 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
+      "currentTask": "Wave 2 Certified Complete (v-wave2-car-ux); Launching Wave 3 Add-On Features",
       "tokenStats": {
-        "totalTokens": 142115307,
-        "freshPlusOutput": 7780734,
-        "totalPct": 7.6,
-        "freshPct": 6.6,
+        "totalTokens": 143084329,
+        "freshPlusOutput": 7920700,
+        "totalPct": 7.3,
+        "freshPct": 6.7,
         "cacheHitPct": 94.7,
-        "turns": 611
+        "turns": 624
       },
       "trustScore": 90,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 2/10 = 90%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -8 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-2), ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-07(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -460,14 +460,14 @@
       "codename": "OClockSpark",
       "role": "Principal Android QA, Compose & Security Auditor",
       "avatar": "android_qa",
-      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
+      "currentTask": "Wave 2 Certified Complete (v-wave2-car-ux); Launching Wave 3 Add-On Features",
       "tokenStats": {
-        "totalTokens": 52827537,
-        "freshPlusOutput": 3228933,
+        "totalTokens": 54501385,
+        "freshPlusOutput": 3273045,
         "totalPct": 2.8,
         "freshPct": 2.8,
-        "cacheHitPct": 94.2,
-        "turns": 262
+        "cacheHitPct": 94.3,
+        "turns": 269
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (android-qa-gate:pass) + IndQA 22/25 + Live/HW 15/20 + Streak 10/10 = 92%. Compose QA tests, spoken-Yes Maps bug catch & 13/13 security_audit checks. Honest gap: Release Play keystore verification pending."
@@ -505,7 +505,7 @@
       "tokenStats": {
         "totalTokens": 26223609,
         "freshPlusOutput": 2440577,
-        "totalPct": 1.4,
+        "totalPct": 1.3,
         "freshPct": 2.1,
         "cacheHitPct": 91.6,
         "turns": 192
@@ -546,14 +546,14 @@
       "codename": "OClockStratos",
       "role": "Principal GCP, Firebase & Release Infra Architect",
       "avatar": "cloud",
-      "currentTask": "Wave 1 Certified (iOS 78+7/7, Android 111/111, Backend 183/183); Tagging v-wave1-voice & Launching Wave 2",
+      "currentTask": "Wave 2 Certified Complete (v-wave2-car-ux); Launching Wave 3 Add-On Features",
       "tokenStats": {
-        "totalTokens": 3023660,
-        "freshPlusOutput": 507550,
+        "totalTokens": 3504612,
+        "freshPlusOutput": 534646,
         "totalPct": 0.2,
-        "freshPct": 0.4,
-        "cacheHitPct": 84.9,
-        "turns": 83
+        "freshPct": 0.5,
+        "cacheHitPct": 86.4,
+        "turns": 92
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 23/25 + Live/HW 17/20 + Streak 10/10 = 95%. Bootstrapped peppiro-prod (INR billing, Secrets, Firestore, Identity Toolkit Auth, Cloud Run + 2 Hosting sites). Honest gap: Custom DNS peppiro.app & Sarvam API key pending."
@@ -732,7 +732,7 @@
       "tokenStats": {
         "totalTokens": 27234186,
         "freshPlusOutput": 2109721,
-        "totalPct": 1.5,
+        "totalPct": 1.4,
         "freshPct": 1.8,
         "cacheHitPct": 92.8,
         "turns": 151
@@ -780,7 +780,7 @@
         "totalTokens": 28921780,
         "freshPlusOutput": 2874346,
         "totalPct": 1.5,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 90.8,
         "turns": 137
       }
@@ -841,7 +841,7 @@
       "tokenStats": {
         "totalTokens": 18300920,
         "freshPlusOutput": 1853123,
-        "totalPct": 1,
+        "totalPct": 0.9,
         "freshPct": 1.6,
         "cacheHitPct": 90.7,
         "turns": 110
@@ -1054,7 +1054,7 @@
       "tokenStats": {
         "totalTokens": 21702201,
         "freshPlusOutput": 2433053,
-        "totalPct": 1.2,
+        "totalPct": 1.1,
         "freshPct": 2.1,
         "cacheHitPct": 89.5,
         "turns": 154
@@ -1265,7 +1265,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "03:53 PM IST (Dec 18)",
+    "asOf": "04:21 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2556,11 +2556,11 @@
         "hour": 15,
         "label": "03–04 PM",
         "status": "working",
-        "isCurrent": true,
-        "workingMin": 43,
+        "isCurrent": false,
+        "workingMin": 48,
         "holdMin": 0,
-        "idleMin": 11,
-        "summary": "Current hour (live · Dec 18) · Running: OClockSwift, OClockScout, OClockArena",
+        "idleMin": 12,
+        "summary": "Completed hour · Running: OClockSwift, OClockScout, OClockArena",
         "activeAgents": [
           "agent-4",
           "agent-6",
@@ -2571,6 +2571,24 @@
           "agent-5",
           "agent-11",
           "agent-10"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 16,
+        "label": "04–05 PM",
+        "status": "working",
+        "isCurrent": true,
+        "workingMin": 21,
+        "holdMin": 0,
+        "idleMin": 0,
+        "summary": "Current hour (live · Dec 18) · Running: OClockBolt, OClockSwift, OClockDroid, OClockStratos",
+        "activeAgents": [
+          "agent-2",
+          "agent-4",
+          "agent-5",
+          "agent-17"
         ]
       }
     ],
@@ -2699,14 +2717,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "03:54 PM IST",
-    "grandTotalTokens": 1876300817,
-    "grandFreshPlusOutput": 117057941,
-    "grandInputTokens": 107499274,
-    "grandCacheReadTokens": 1759242876,
-    "grandOutputTokens": 9558667,
-    "overallCacheHitPct": 94.2,
-    "totalTurns": 7987,
+    "asOf": "04:21 PM IST",
+    "grandTotalTokens": 1947660150,
+    "grandFreshPlusOutput": 118618172,
+    "grandInputTokens": 108835833,
+    "grandCacheReadTokens": 1829041978,
+    "grandOutputTokens": 9782339,
+    "overallCacheHitPct": 94.4,
+    "totalTurns": 8194,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2715,14 +2733,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2485,
-        "inputTokens": 41925464,
-        "cacheReadTokens": 635076106,
-        "outputTokens": 3128431,
-        "freshPlusOutput": 45053895,
-        "totalTokens": 680130001,
-        "totalPct": 36.3,
-        "freshPct": 38.3,
+        "turns": 2499,
+        "inputTokens": 42139399,
+        "cacheReadTokens": 640434935,
+        "outputTokens": 3144475,
+        "freshPlusOutput": 45283874,
+        "totalTokens": 685718809,
+        "totalPct": 35.2,
+        "freshPct": 37.8,
         "cacheHitPct": 93.8
       },
       {
@@ -2731,14 +2749,14 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 3,
-        "turns": 1265,
-        "inputTokens": 11562615,
-        "cacheReadTokens": 316950348,
-        "outputTokens": 1608485,
-        "freshPlusOutput": 13171100,
-        "totalTokens": 330121448,
-        "totalPct": 17.6,
-        "freshPct": 11.3,
+        "turns": 1322,
+        "inputTokens": 11996893,
+        "cacheReadTokens": 335309568,
+        "outputTokens": 1664951,
+        "freshPlusOutput": 13661844,
+        "totalTokens": 348971412,
+        "totalPct": 17.9,
+        "freshPct": 11.5,
         "cacheHitPct": 96.5
       },
       {
@@ -2747,15 +2765,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 4,
-        "turns": 965,
-        "inputTokens": 9082041,
-        "cacheReadTokens": 239587493,
-        "outputTokens": 1077700,
-        "freshPlusOutput": 10159741,
-        "totalTokens": 249747234,
-        "totalPct": 13.3,
-        "freshPct": 8.7,
-        "cacheHitPct": 96.3
+        "turns": 1007,
+        "inputTokens": 9337965,
+        "cacheReadTokens": 258185128,
+        "outputTokens": 1134787,
+        "freshPlusOutput": 10472752,
+        "totalTokens": 268657880,
+        "totalPct": 13.8,
+        "freshPct": 8.8,
+        "cacheHitPct": 96.5
       },
       {
         "id": "agent-9",
@@ -2763,14 +2781,14 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 9,
-        "turns": 611,
-        "inputTokens": 7443926,
-        "cacheReadTokens": 134334573,
-        "outputTokens": 336808,
-        "freshPlusOutput": 7780734,
-        "totalTokens": 142115307,
-        "totalPct": 7.6,
-        "freshPct": 6.6,
+        "turns": 624,
+        "inputTokens": 7577775,
+        "cacheReadTokens": 135163629,
+        "outputTokens": 342925,
+        "freshPlusOutput": 7920700,
+        "totalTokens": 143084329,
+        "totalPct": 7.3,
+        "freshPct": 6.7,
         "cacheHitPct": 94.7
       },
       {
@@ -2779,15 +2797,15 @@
         "role": "Principal Android & Drive-Mode Staff Engineer",
         "avatar": "android",
         "sessions": 3,
-        "turns": 309,
-        "inputTokens": 3735130,
-        "cacheReadTokens": 75262834,
-        "outputTokens": 459438,
-        "freshPlusOutput": 4194568,
-        "totalTokens": 79457402,
-        "totalPct": 4.2,
-        "freshPct": 3.6,
-        "cacheHitPct": 95.3
+        "turns": 374,
+        "inputTokens": 3970894,
+        "cacheReadTokens": 99833604,
+        "outputTokens": 538997,
+        "freshPlusOutput": 4509891,
+        "totalTokens": 104343495,
+        "totalPct": 5.4,
+        "freshPct": 3.8,
+        "cacheHitPct": 96.2
       },
       {
         "id": "agent-6",
@@ -2801,7 +2819,7 @@
         "outputTokens": 404785,
         "freshPlusOutput": 6111802,
         "totalTokens": 75967752,
-        "totalPct": 4,
+        "totalPct": 3.9,
         "freshPct": 5.2,
         "cacheHitPct": 92.4
       },
@@ -2817,8 +2835,8 @@
         "outputTokens": 336288,
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
-        "totalPct": 3.6,
-        "freshPct": 6.3,
+        "totalPct": 3.5,
+        "freshPct": 6.2,
         "cacheHitPct": 89.7
       },
       {
@@ -2827,15 +2845,15 @@
         "role": "Principal Android QA, Compose & Security Auditor",
         "avatar": "android_qa",
         "sessions": 3,
-        "turns": 262,
-        "inputTokens": 3034167,
-        "cacheReadTokens": 49598604,
-        "outputTokens": 194766,
-        "freshPlusOutput": 3228933,
-        "totalTokens": 52827537,
+        "turns": 269,
+        "inputTokens": 3073669,
+        "cacheReadTokens": 51228340,
+        "outputTokens": 199376,
+        "freshPlusOutput": 3273045,
+        "totalTokens": 54501385,
         "totalPct": 2.8,
         "freshPct": 2.8,
-        "cacheHitPct": 94.2
+        "cacheHitPct": 94.3
       },
       {
         "id": "agent-24",
@@ -2850,7 +2868,7 @@
         "freshPlusOutput": 2874346,
         "totalTokens": 28921780,
         "totalPct": 1.5,
-        "freshPct": 2.5,
+        "freshPct": 2.4,
         "cacheHitPct": 90.8
       },
       {
@@ -2865,7 +2883,7 @@
         "outputTokens": 146654,
         "freshPlusOutput": 2109721,
         "totalTokens": 27234186,
-        "totalPct": 1.5,
+        "totalPct": 1.4,
         "freshPct": 1.8,
         "cacheHitPct": 92.8
       },
@@ -2881,7 +2899,7 @@
         "outputTokens": 264183,
         "freshPlusOutput": 2440577,
         "totalTokens": 26223609,
-        "totalPct": 1.4,
+        "totalPct": 1.3,
         "freshPct": 2.1,
         "cacheHitPct": 91.6
       },
@@ -2897,7 +2915,7 @@
         "outputTokens": 163543,
         "freshPlusOutput": 2433053,
         "totalTokens": 21702201,
-        "totalPct": 1.2,
+        "totalPct": 1.1,
         "freshPct": 2.1,
         "cacheHitPct": 89.5
       },
@@ -2929,7 +2947,7 @@
         "outputTokens": 167807,
         "freshPlusOutput": 1853123,
         "totalTokens": 18300920,
-        "totalPct": 1,
+        "totalPct": 0.9,
         "freshPct": 1.6,
         "cacheHitPct": 90.7
       },
@@ -3003,15 +3021,15 @@
         "role": "Principal GCP, Firebase & Release Infra Architect",
         "avatar": "cloud",
         "sessions": 8,
-        "turns": 83,
-        "inputTokens": 445920,
-        "cacheReadTokens": 2516110,
-        "outputTokens": 61630,
-        "freshPlusOutput": 507550,
-        "totalTokens": 3023660,
+        "turns": 92,
+        "inputTokens": 469227,
+        "cacheReadTokens": 2969966,
+        "outputTokens": 65419,
+        "freshPlusOutput": 534646,
+        "totalTokens": 3504612,
         "totalPct": 0.2,
-        "freshPct": 0.4,
-        "cacheHitPct": 84.9
+        "freshPct": 0.5,
+        "cacheHitPct": 86.4
       },
       {
         "id": "agent-16",
@@ -3322,36 +3340,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T10:24:01.792Z",
+    "measuredAt": "2026-12-18T10:51:39.084Z",
     "last1h": {
-      "turns": 456,
-      "freshPlusOutput": 7789334,
-      "totalTokens": 111787830
+      "turns": 551,
+      "freshPlusOutput": 5082177,
+      "totalTokens": 154504164
     },
     "last5h": {
-      "turns": 1050,
-      "freshPlusOutput": 18776112,
-      "totalTokens": 274262180
+      "turns": 1084,
+      "freshPlusOutput": 18236390,
+      "totalTokens": 304072521
     },
     "last24h": {
-      "turns": 4553,
-      "freshPlusOutput": 59310179,
-      "totalTokens": 1071475697
+      "turns": 4733,
+      "freshPlusOutput": 60564066,
+      "totalTokens": 1132995518
     },
-    "baselineActiveHourFreshOut": 2188591,
-    "burnMultiplier": 3.6,
+    "baselineActiveHourFreshOut": 2306832,
+    "burnMultiplier": 2.2,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3324,
-        "freshPlusOutput": 42293600,
-        "totalTokens": 803010448
+        "turns": 3512,
+        "freshPlusOutput": 43516149,
+        "totalTokens": 869177782
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1169,
-        "freshPlusOutput": 15261805,
-        "totalTokens": 256628655
+        "turns": 1161,
+        "freshPlusOutput": 15293143,
+        "totalTokens": 251981142
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
@@ -3370,7 +3388,7 @@
   "planTracker": {
     "sourceDoc": "/Users/keyar/Projects/Peppiro/docs/Peppiro-complete-implementation-plan.md",
     "planDate": "2026-12-18",
-    "updatedAt": "2026-12-18T15:53:59+05:30",
+    "updatedAt": "2026-12-18T16:21:37+05:30",
     "statuses": [
       "in_progress",
       "completed",
@@ -3584,7 +3602,7 @@
         "title": "CarPlay / Android Auto screen has no driver-safe settings controls",
         "problem": "Drivers must open the phone app to switch IRO's voice, conversation style, theme, language, location, or recording mode.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3607,8 +3625,8 @@
           "Select-only settings list (zero typing) synced live via iOS App Group UserDefaults / Android DataStore",
           "Voice commands like 'Peppiro, switch to calm mode' apply immediately with spoken confirmation"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Respects CarPlay 3-template ceiling and list item limits."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "BUG-05",
@@ -3616,7 +3634,7 @@
         "title": "Credits used and remaining balance hidden from car & home main screen",
         "problem": "Driver cannot see daily or monthly credits while driving without digging into phone sub-screens.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3642,8 +3660,8 @@
           "Compact credit line updates after every turn on car & phone home screen with offline last-known cache",
           "Color shifts + once-per-day spoken warning below 20% and polite parked upgrade line at 0 credits"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Backed by single credits source of truth; zero in-car purchase UI."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "BUG-06",
@@ -3719,7 +3737,7 @@
         "title": "No on-screen live transcript of what driver said and what IRO replied",
         "problem": "Driver cannot tell if a wrong answer resulted from speech-recognition mishearing because neither input nor reply text is shown.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS",
           "CarPlay",
@@ -3742,8 +3760,8 @@
           "Partial STT transcript streams live on phone and 1 glanceable line on car screen",
           "Voice repair ('No, I said...') or Retry tap works with zero typing; Show text On/Off synced"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Car screen hidden when Google Maps is in front (voice-only on car, full text on phone)."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "BUG-REL-01",
@@ -4353,7 +4371,7 @@
         "title": "Compact live credits line on car & phone main screens + low-balance warning",
         "summary": "Display 'Today X / Y · Z left this month' synced from backend credits ledger with offline cache, <20% color shift + once-daily spoken warning, and voice balance query ('how many credits do I have?').",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4385,8 +4403,8 @@
         "acceptanceChecks": [
           "All 4 Fix 5 acceptance checks pass (real weights, 20% warning once/day, 0-balance guard, offline cached balance)"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Build Order #6 — needed before outside testers."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-04",
@@ -4396,7 +4414,7 @@
         "title": "Select-only CarPlay & Android Auto settings synced via shared store",
         "summary": "Add car settings gear screen (Voice, Style, Theme, Language, Location, Recording mode) backed by App Group UserDefaults (iOS) and DataStore (Android) plus voice control, respecting template item limits.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4425,8 +4443,8 @@
         "acceptanceChecks": [
           "All 4 Fix 4 acceptance checks pass (car/phone live sync, voice change, zero keyboards)"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Build Order #7 — largest car UI change."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-08",
@@ -4436,7 +4454,7 @@
         "title": "Live on-screen speech transcript + voice repair/Retry + Show text toggle",
         "summary": "Show partial STT words live as spoken and IRO reply text (full on phone, 1 short glanceable line on car, hidden on car while Maps is in front) with Show text On/Off toggle in shared settings.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS",
@@ -4465,8 +4483,8 @@
         "acceptanceChecks": [
           "All 4 Fix 8 acceptance checks pass (live partial STT, voice repair/Retry with zero typing, toggle synced)"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Build Order #8."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-09",
@@ -4476,7 +4494,7 @@
         "title": "Customisable quick tiles on car screen (4 defaults + phone customiser)",
         "summary": "Add up to 4 select-only quick tiles on car main screen (Nearby fuel, Coffee, Next meeting, Call home defaults) customisable in phone 'Car tiles' screen behind its own On/Off switch.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4503,8 +4521,8 @@
         "acceptanceChecks": [
           "All 5 Feature 9 acceptance checks pass (4 defaults, Favourites list, Work calendar scoping, Reset to defaults, 0 keyboards)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #9 — Call/Music/Navigate tiles charge 0 AI credits."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-10",
@@ -4514,7 +4532,7 @@
         "title": "IRO's status light (4 core + 2 supporting calm peripheral animations)",
         "summary": "Drive distinct calm color+motion states (Listening, Thinking, Searching, Not listening, Speaking, Offline) from one shared pipeline state across phone and car templates (<0.2s sync) behind Feature 10 switch.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4541,8 +4559,8 @@
         "acceptanceChecks": [
           "All 5 Feature 10 light acceptance checks pass (<0.2s state transitions, zero flashing, peripheral color+motion distinction)"
         ],
-        "updatedAt": "2026-12-18T15:53:59+05:30",
-        "notes": "Build Order #10."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-10B",
@@ -4713,7 +4731,7 @@
         "title": "Search along the route ranked by smallest detour with Add stop waypoint",
         "summary": "Use Google Places Text Search along active route polyline, prefer same side of divided road (no U-turn), speak detour time, and open Google Maps with stop + original destination.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "Backend",
@@ -4743,8 +4761,8 @@
         "acceptanceChecks": [
           "All 4 Feature 14 acceptance checks pass (stations ahead only, Add stop keeps destination, non-nav fallback, free Next option)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #14 — verify Google Places search-along-route field names & credit weight before coding."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-15",
@@ -4754,7 +4772,7 @@
         "title": "On-device geofenced location reminders (Home, Office, named places)",
         "summary": "Create voice location reminders backed by Core Location region monitoring (iOS, top 20 nearest rotated) and Android Geofencing API (100 limit), firing offline at ~500 m with 0 trigger credits.",
         "priority": "P1",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4783,8 +4801,8 @@
         "acceptanceChecks": [
           "All 5 Feature 15 acceptance checks pass (voice create, 500m background trigger, Airplane mode fire, voice cancel, 0 trigger credits)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #15 — requires optional Always location permission explanation."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-16",
@@ -4836,7 +4854,7 @@
         "title": "'Where did I park?' on-device disconnect GPS + spoken floor/pillar note",
         "summary": "On CarPlay/Android Auto disconnect, save best recent GPS fix locally on phone (never uploaded) with optional voice parking note, My car card, and free Google Maps walking link.",
         "priority": "P2",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4861,8 +4879,8 @@
         "acceptanceChecks": [
           "All 5 Feature 17 acceptance checks pass (<=20m outdoor fix, parking note, phone recall + walking Maps, basement fallback, Off switch)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #17 — strictly on-phone storage."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-18",
@@ -4872,7 +4890,7 @@
         "title": "Bookmark a place by voice (last-found, directional passing-by, or GPS spot)",
         "summary": "Save last-found place free, or run 50-100m directional Nearby lookup when passing a business (Yes/Next one), or save GPS spot; add phone Bookmarks list and voice recall for Navigate/Call.",
         "priority": "P2",
-        "status": "pending",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4902,8 +4920,8 @@
         "acceptanceChecks": [
           "All 5 Feature 18 acceptance checks pass (last-found 0 cost, passing hotel side-of-road, GPS fallback, later voice nav, phone list)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Build Order #18 — feeds Feature 9 tiles & Feature 15 reminders."
+        "updatedAt": "2026-12-18T16:21:37+05:30",
+        "notes": "Wave 2 certified by OClockPixel (81/81+7/7) and OClockSpark (117/117)"
       },
       {
         "id": "FIX-19",
