@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T20:38:41+05:30",
+  "updatedAt": "2026-12-18T20:50:19+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 718190231,
-        "freshPlusOutput": 46782476,
-        "totalPct": 33.7,
-        "freshPct": 37,
-        "cacheHitPct": 93.9,
-        "turns": 2634
+        "totalTokens": 724800304,
+        "freshPlusOutput": 46903261,
+        "totalPct": 33.9,
+        "freshPct": 36.9,
+        "cacheHitPct": 94,
+        "turns": 2655
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -114,7 +114,7 @@
       "tokenStats": {
         "totalTokens": 381441863,
         "freshPlusOutput": 14979044,
-        "totalPct": 18,
+        "totalPct": 17.8,
         "freshPct": 11.8,
         "cacheHitPct": 96.5,
         "turns": 1452
@@ -190,20 +190,24 @@
         {
           "text": "Enabled approved Apple CarPlay Voice-Based Conversation entitlement, regenerated provisioning profiles, installed v1.0.0 (Build 4) on Keyar's iPhone & uploaded to TestFlight",
           "completedAt": "2026-12-17T16:12:00+05:30"
+        },
+        {
+          "text": "Installed v1.0.0 Build 12 onto Keyar's iPhone & uploaded cleanly to TestFlight (App Store Connect EXPORT SUCCEEDED / Upload succeeded.)",
+          "completedAt": "2026-12-18T20:50:19+05:30"
         }
       ],
       "pending": [],
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
+      "currentTask": "v1.0.0 Build 12 installed on Keyar's iPhone & uploaded to TestFlight (App Store Connect) — ready for CarPlay drive test",
       "tokenStats": {
-        "totalTokens": 315028913,
-        "freshPlusOutput": 11904912,
-        "totalPct": 14.9,
+        "totalTokens": 323568768,
+        "freshPlusOutput": 11964566,
+        "totalPct": 15.1,
         "freshPct": 9.4,
-        "cacheHitPct": 96.6,
-        "turns": 1182
+        "cacheHitPct": 96.7,
+        "turns": 1201
       },
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 0/10 = 88%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-4), ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-07(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -241,7 +245,7 @@
       "tokenStats": {
         "totalTokens": 131073848,
         "freshPlusOutput": 5535145,
-        "totalPct": 6.2,
+        "totalPct": 6.1,
         "freshPct": 4.4,
         "cacheHitPct": 96.3,
         "turns": 495
@@ -286,7 +290,7 @@
       "tokenStats": {
         "totalTokens": 79549281,
         "freshPlusOutput": 6483649,
-        "totalPct": 3.8,
+        "totalPct": 3.7,
         "freshPct": 5.1,
         "cacheHitPct": 92.4,
         "turns": 428
@@ -546,12 +550,12 @@
       "avatar": "cloud",
       "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
       "tokenStats": {
-        "totalTokens": 4335522,
-        "freshPlusOutput": 638252,
+        "totalTokens": 4700902,
+        "freshPlusOutput": 652131,
         "totalPct": 0.2,
         "freshPct": 0.5,
-        "cacheHitPct": 86.7,
-        "turns": 105
+        "cacheHitPct": 87.5,
+        "turns": 110
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 23/25 + Live/HW 17/20 + Streak 10/10 = 95%. Bootstrapped peppiro-prod (INR billing, Secrets, Firestore, Identity Toolkit Auth, Cloud Run + 2 Hosting sites). Honest gap: Custom DNS peppiro.app & Sarvam API key pending."
@@ -728,12 +732,12 @@
       "pending": [],
       "currentTask": "Published Bugs & Fixes Tabs from Peppiro Complete Implementation Plan",
       "tokenStats": {
-        "totalTokens": 31235898,
-        "freshPlusOutput": 2342782,
+        "totalTokens": 32601126,
+        "freshPlusOutput": 2364507,
         "totalPct": 1.5,
-        "freshPct": 1.8,
-        "cacheHitPct": 93,
-        "turns": 173
+        "freshPct": 1.9,
+        "cacheHitPct": 93.2,
+        "turns": 180
       },
       "trustScore": 96,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ops-intel-gate:pass) + IndQA 25/25 + Live/HW 20/20 + Streak 6/10 = 96%. 0-token update-board.mjs + sync-agent-tokens.mjs (0% Unknown Agent) & live GitHub Pages zero-PII board. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -915,13 +919,17 @@
         {
           "text": "Installed Phase 2 Release v1.0.0 (Build 2) onto Keyar's iPhone (33/33 PeppiroTests pass)",
           "completedAt": "2026-12-17T07:48:00+05:30"
+        },
+        {
+          "text": "Installed v1.0.0 Build 12 onto Keyar's iPhone & uploaded cleanly to TestFlight (App Store Connect EXPORT SUCCEEDED / Upload succeeded.)",
+          "completedAt": "2026-12-18T20:50:19+05:30"
         }
       ],
       "pending": [],
       "codename": "iPhone Pilot Device",
       "role": "Physical Hardware Install",
       "avatar": "iphone",
-      "currentTask": "v1.0.0 (Build 2) installed on iPhone (conversation history, stay-awake, post-lock audio)"
+      "currentTask": "v1.0.0 Build 12 installed on Keyar's iPhone & uploaded to TestFlight (App Store Connect) — ready for CarPlay drive test"
     },
     {
       "id": "ms-cloud",
@@ -1263,7 +1271,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:38 PM IST (Dec 18)",
+    "asOf": "08:50 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2649,9 +2657,9 @@
         "label": "08–09 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 30,
+        "workingMin": 40,
         "holdMin": 0,
-        "idleMin": 8,
+        "idleMin": 10,
         "summary": "Current hour (live · Dec 18) · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel, OClockAegis, OClockBoard",
         "activeAgents": [
           "agent-2",
@@ -2792,14 +2800,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "08:38 PM IST",
-    "grandTotalTokens": 2120607575,
-    "grandFreshPlusOutput": 126638911,
-    "grandInputTokens": 116075398,
-    "grandCacheReadTokens": 1993968664,
-    "grandOutputTokens": 10563513,
+    "asOf": "08:50 PM IST",
+    "grandTotalTokens": 2137488111,
+    "grandFreshPlusOutput": 126854954,
+    "grandInputTokens": 116266956,
+    "grandCacheReadTokens": 2010633157,
+    "grandOutputTokens": 10587998,
     "overallCacheHitPct": 94.5,
-    "totalTurns": 8936,
+    "totalTurns": 8988,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2808,15 +2816,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2634,
-        "inputTokens": 43478452,
-        "cacheReadTokens": 671407755,
-        "outputTokens": 3304024,
-        "freshPlusOutput": 46782476,
-        "totalTokens": 718190231,
-        "totalPct": 33.7,
-        "freshPct": 37,
-        "cacheHitPct": 93.9
+        "turns": 2655,
+        "inputTokens": 43586338,
+        "cacheReadTokens": 677897043,
+        "outputTokens": 3316923,
+        "freshPlusOutput": 46903261,
+        "totalTokens": 724800304,
+        "totalPct": 33.9,
+        "freshPct": 36.9,
+        "cacheHitPct": 94
       },
       {
         "id": "agent-2",
@@ -2830,7 +2838,7 @@
         "outputTokens": 1809000,
         "freshPlusOutput": 14979044,
         "totalTokens": 381441863,
-        "totalPct": 18,
+        "totalPct": 17.8,
         "freshPct": 11.8,
         "cacheHitPct": 96.5
       },
@@ -2840,15 +2848,15 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 4,
-        "turns": 1182,
-        "inputTokens": 10589895,
-        "cacheReadTokens": 303124001,
-        "outputTokens": 1315017,
-        "freshPlusOutput": 11904912,
-        "totalTokens": 315028913,
-        "totalPct": 14.9,
+        "turns": 1201,
+        "inputTokens": 10642607,
+        "cacheReadTokens": 311604202,
+        "outputTokens": 1321959,
+        "freshPlusOutput": 11964566,
+        "totalTokens": 323568768,
+        "totalPct": 15.1,
         "freshPct": 9.4,
-        "cacheHitPct": 96.6
+        "cacheHitPct": 96.7
       },
       {
         "id": "agent-9",
@@ -2878,7 +2886,7 @@
         "outputTokens": 701002,
         "freshPlusOutput": 5535145,
         "totalTokens": 131073848,
-        "totalPct": 6.2,
+        "totalPct": 6.1,
         "freshPct": 4.4,
         "cacheHitPct": 96.3
       },
@@ -2894,7 +2902,7 @@
         "outputTokens": 432052,
         "freshPlusOutput": 6483649,
         "totalTokens": 79549281,
-        "totalPct": 3.8,
+        "totalPct": 3.7,
         "freshPct": 5.1,
         "cacheHitPct": 92.4
       },
@@ -2936,15 +2944,15 @@
         "role": "Principal Telemetry & Status Engineering Lead",
         "avatar": "board",
         "sessions": 2,
-        "turns": 173,
-        "inputTokens": 2186466,
-        "cacheReadTokens": 28893116,
-        "outputTokens": 156316,
-        "freshPlusOutput": 2342782,
-        "totalTokens": 31235898,
+        "turns": 180,
+        "inputTokens": 2205149,
+        "cacheReadTokens": 30236619,
+        "outputTokens": 159358,
+        "freshPlusOutput": 2364507,
+        "totalTokens": 32601126,
         "totalPct": 1.5,
-        "freshPct": 1.8,
-        "cacheHitPct": 93
+        "freshPct": 1.9,
+        "cacheHitPct": 93.2
       },
       {
         "id": "agent-11",
@@ -3096,15 +3104,15 @@
         "role": "Principal GCP, Firebase & Release Infra Architect",
         "avatar": "cloud",
         "sessions": 8,
-        "turns": 105,
-        "inputTokens": 567229,
-        "cacheReadTokens": 3697270,
-        "outputTokens": 71023,
-        "freshPlusOutput": 638252,
-        "totalTokens": 4335522,
+        "turns": 110,
+        "inputTokens": 579506,
+        "cacheReadTokens": 4048771,
+        "outputTokens": 72625,
+        "freshPlusOutput": 652131,
+        "totalTokens": 4700902,
         "totalPct": 0.2,
         "freshPct": 0.5,
-        "cacheHitPct": 86.7
+        "cacheHitPct": 87.5
       },
       {
         "id": "agent-16",
@@ -3415,36 +3423,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T15:08:42.219Z",
+    "measuredAt": "2026-12-18T15:20:20.482Z",
     "last1h": {
-      "turns": 341,
-      "freshPlusOutput": 4544576,
-      "totalTokens": 87565059
+      "turns": 347,
+      "freshPlusOutput": 4476822,
+      "totalTokens": 93462078
     },
     "last5h": {
-      "turns": 1461,
-      "freshPlusOutput": 15723546,
-      "totalTokens": 389950486
+      "turns": 1420,
+      "freshPlusOutput": 15020091,
+      "totalTokens": 386324431
     },
     "last24h": {
-      "turns": 4779,
-      "freshPlusOutput": 61915823,
-      "totalTokens": 1179005884
+      "turns": 4773,
+      "freshPlusOutput": 61233561,
+      "totalTokens": 1183750026
     },
     "baselineActiveHourFreshOut": 2424940,
-    "burnMultiplier": 1.9,
+    "burnMultiplier": 1.8,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3620,
-        "freshPlusOutput": 45879384,
-        "totalTokens": 934378331
+        "turns": 3629,
+        "freshPlusOutput": 45405644,
+        "totalTokens": 939637940
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1103,
-        "freshPlusOutput": 14780299,
-        "totalTokens": 232556740
+        "turns": 1090,
+        "freshPlusOutput": 14592505,
+        "totalTokens": 233089098
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
