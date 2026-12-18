@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T20:19:20+05:30",
+  "updatedAt": "2026-12-18T20:25:09+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 709258401,
-        "freshPlusOutput": 46501128,
-        "totalPct": 34.1,
+        "totalTokens": 712406503,
+        "freshPlusOutput": 46643790,
+        "totalPct": 34.2,
         "freshPct": 37.2,
         "cacheHitPct": 93.9,
-        "turns": 2600
+        "turns": 2613
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -114,8 +114,8 @@
       "tokenStats": {
         "totalTokens": 381441863,
         "freshPlusOutput": 14979044,
-        "totalPct": 18.4,
-        "freshPct": 12,
+        "totalPct": 18.3,
+        "freshPct": 11.9,
         "cacheHitPct": 96.5,
         "turns": 1452
       },
@@ -167,7 +167,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "v1.0.0 (4) + CarPlay Live",
       "highlights": [
@@ -212,7 +212,7 @@
       "id": "agent-5",
       "name": "Agent 5 · Android App",
       "folder": "android/",
-      "status": "done",
+      "status": "in_progress",
       "percent": 100,
       "badge": "47/47 Gradle Tests · Hands-Free Voice Ready",
       "highlights": [
@@ -422,7 +422,7 @@
         "totalTokens": 147453844,
         "freshPlusOutput": 8343050,
         "totalPct": 7.1,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.6,
         "turns": 656
       },
@@ -495,7 +495,7 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "done",
+      "status": "in_progress",
       "codename": "OClockEcho",
       "role": "Principal Conversational Voice AI & Prompt Engineer",
       "avatar": "ai_voice",
@@ -546,12 +546,12 @@
       "avatar": "cloud",
       "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
       "tokenStats": {
-        "totalTokens": 3993178,
-        "freshPlusOutput": 559069,
+        "totalTokens": 4335522,
+        "freshPlusOutput": 638252,
         "totalPct": 0.2,
-        "freshPct": 0.4,
-        "cacheHitPct": 87.5,
-        "turns": 100
+        "freshPct": 0.5,
+        "cacheHitPct": 86.7,
+        "turns": 105
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 23/25 + Live/HW 17/20 + Streak 10/10 = 95%. Bootstrapped peppiro-prod (INR billing, Secrets, Firestore, Identity Toolkit Auth, Cloud Run + 2 Hosting sites). Honest gap: Custom DNS peppiro.app & Sarvam API key pending."
@@ -728,12 +728,12 @@
       "pending": [],
       "currentTask": "Published Bugs & Fixes Tabs from Peppiro Complete Implementation Plan",
       "tokenStats": {
-        "totalTokens": 28272157,
-        "freshPlusOutput": 2294606,
+        "totalTokens": 30101604,
+        "freshPlusOutput": 2325730,
         "totalPct": 1.4,
-        "freshPct": 1.8,
-        "cacheHitPct": 92.4,
-        "turns": 157
+        "freshPct": 1.9,
+        "cacheHitPct": 92.8,
+        "turns": 167
       },
       "trustScore": 96,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ops-intel-gate:pass) + IndQA 25/25 + Live/HW 20/20 + Streak 6/10 = 96%. 0-token update-board.mjs + sync-agent-tokens.mjs (0% Unknown Agent) & live GitHub Pages zero-PII board. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -1259,11 +1259,11 @@
       "percent": 100
     }
   ],
-  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
+  "leadStatus": "🟢 3 Agents Running (OClockSwift, OClockDroid, OClockEcho)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "08:19 PM IST (Dec 18)",
+    "asOf": "08:25 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2649,7 +2649,7 @@
         "label": "08–09 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 12,
+        "workingMin": 18,
         "holdMin": 0,
         "idleMin": 7,
         "summary": "Current hour (live · Dec 18) · Active: OClockBolt, OClockSwift, OClockScout, OClockPixel, OClockAegis, OClockBoard",
@@ -2659,7 +2659,10 @@
           "agent-6",
           "agent-9",
           "agent-8",
-          "agent-23"
+          "agent-23",
+          "agent-5",
+          "agent-11",
+          "agent-17"
         ]
       }
     ],
@@ -2788,14 +2791,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "08:19 PM IST",
-    "grandTotalTokens": 2078268588,
-    "grandFreshPlusOutput": 125305816,
-    "grandInputTokens": 114898514,
-    "grandCacheReadTokens": 1952962772,
-    "grandOutputTokens": 10407302,
+    "asOf": "08:25 PM IST",
+    "grandTotalTokens": 2083588481,
+    "grandFreshPlusOutput": 125558785,
+    "grandInputTokens": 115119787,
+    "grandCacheReadTokens": 1958029696,
+    "grandOutputTokens": 10438998,
     "overallCacheHitPct": 94.4,
-    "totalTurns": 8787,
+    "totalTurns": 8815,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2804,13 +2807,13 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2600,
-        "inputTokens": 43238627,
-        "cacheReadTokens": 662757273,
-        "outputTokens": 3262501,
-        "freshPlusOutput": 46501128,
-        "totalTokens": 709258401,
-        "totalPct": 34.1,
+        "turns": 2613,
+        "inputTokens": 43355183,
+        "cacheReadTokens": 665762713,
+        "outputTokens": 3288607,
+        "freshPlusOutput": 46643790,
+        "totalTokens": 712406503,
+        "totalPct": 34.2,
         "freshPct": 37.2,
         "cacheHitPct": 93.9
       },
@@ -2826,8 +2829,8 @@
         "outputTokens": 1809000,
         "freshPlusOutput": 14979044,
         "totalTokens": 381441863,
-        "totalPct": 18.4,
-        "freshPct": 12,
+        "totalPct": 18.3,
+        "freshPct": 11.9,
         "cacheHitPct": 96.5
       },
       {
@@ -2859,7 +2862,7 @@
         "freshPlusOutput": 8343050,
         "totalTokens": 147453844,
         "totalPct": 7.1,
-        "freshPct": 6.7,
+        "freshPct": 6.6,
         "cacheHitPct": 94.6
       },
       {
@@ -2927,6 +2930,22 @@
         "cacheHitPct": 94.3
       },
       {
+        "id": "agent-23",
+        "codename": "OClockBoard",
+        "role": "Principal Telemetry & Status Engineering Lead",
+        "avatar": "board",
+        "sessions": 2,
+        "turns": 167,
+        "inputTokens": 2171138,
+        "cacheReadTokens": 27775874,
+        "outputTokens": 154592,
+        "freshPlusOutput": 2325730,
+        "totalTokens": 30101604,
+        "totalPct": 1.4,
+        "freshPct": 1.9,
+        "cacheHitPct": 92.8
+      },
+      {
         "id": "agent-24",
         "codename": "OClockMentor",
         "role": "Principal Multi-Agent Efficiency, Skills & Trust Auditor",
@@ -2941,22 +2960,6 @@
         "totalPct": 1.4,
         "freshPct": 2.3,
         "cacheHitPct": 90.8
-      },
-      {
-        "id": "agent-23",
-        "codename": "OClockBoard",
-        "role": "Principal Telemetry & Status Engineering Lead",
-        "avatar": "board",
-        "sessions": 2,
-        "turns": 157,
-        "inputTokens": 2144018,
-        "cacheReadTokens": 25977551,
-        "outputTokens": 150588,
-        "freshPlusOutput": 2294606,
-        "totalTokens": 28272157,
-        "totalPct": 1.4,
-        "freshPct": 1.8,
-        "cacheHitPct": 92.4
       },
       {
         "id": "agent-11",
@@ -3092,15 +3095,15 @@
         "role": "Principal GCP, Firebase & Release Infra Architect",
         "avatar": "cloud",
         "sessions": 8,
-        "turns": 100,
-        "inputTokens": 489632,
-        "cacheReadTokens": 3434109,
-        "outputTokens": 69437,
-        "freshPlusOutput": 559069,
-        "totalTokens": 3993178,
+        "turns": 105,
+        "inputTokens": 567229,
+        "cacheReadTokens": 3697270,
+        "outputTokens": 71023,
+        "freshPlusOutput": 638252,
+        "totalTokens": 4335522,
         "totalPct": 0.2,
-        "freshPct": 0.4,
-        "cacheHitPct": 87.5
+        "freshPct": 0.5,
+        "cacheHitPct": 86.7
       },
       {
         "id": "agent-16",
@@ -3411,36 +3414,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T14:49:21.254Z",
+    "measuredAt": "2026-12-18T14:55:10.551Z",
     "last1h": {
-      "turns": 302,
-      "freshPlusOutput": 4114740,
-      "totalTokens": 76726914
+      "turns": 286,
+      "freshPlusOutput": 4119724,
+      "totalTokens": 66092289
     },
     "last5h": {
-      "turns": 1519,
-      "freshPlusOutput": 16502375,
-      "totalTokens": 395527187
+      "turns": 1463,
+      "freshPlusOutput": 15656248,
+      "totalTokens": 386134759
     },
     "last24h": {
       "turns": 4719,
-      "freshPlusOutput": 61825718,
-      "totalTokens": 1160821957
+      "freshPlusOutput": 61528043,
+      "totalTokens": 1156805597
     },
     "baselineActiveHourFreshOut": 2424940,
     "burnMultiplier": 1.7,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3557,
-        "freshPlusOutput": 45489189,
-        "totalTokens": 912223805
+        "turns": 3562,
+        "freshPlusOutput": 45601418,
+        "totalTokens": 912005795
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1106,
-        "freshPlusOutput": 15080389,
-        "totalTokens": 236527339
+        "turns": 1101,
+        "freshPlusOutput": 14670485,
+        "totalTokens": 232728989
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
@@ -3459,7 +3462,7 @@
   "planTracker": {
     "sourceDoc": "/Users/keyar/Projects/Peppiro/docs/Peppiro-complete-implementation-plan.md",
     "planDate": "2026-12-18",
-    "updatedAt": "2026-12-18T20:19:20+05:30",
+    "updatedAt": "2026-12-18T20:25:09+05:30",
     "statuses": [
       "in_progress",
       "completed",
@@ -4643,7 +4646,7 @@
         "title": "Peppiro 9-cue custom soft sound set paired with IRO's status light",
         "summary": "Design and bundle 9 distinct <1s non-looping Peppiro audio cues (opening, listening, thinking, searching, found, speaking lead-in, not-listening, closing, offline) with All/Start+End/Off setting.",
         "priority": "P2",
-        "status": "on_hold",
+        "status": "in_progress",
         "featureSwitch": true,
         "platforms": [
           "iOS",
@@ -4670,8 +4673,8 @@
         "acceptanceChecks": [
           "All 5 sound-set acceptance checks pass (sequential no-overlap order, Sounds Off disables cues, mixed below music)"
         ],
-        "updatedAt": "2026-12-18T14:15:00+05:30",
-        "notes": "Part of Peppiro brand identity; awaiting DEC-07 Founder approval."
+        "updatedAt": "2026-12-18T20:25:09+05:30",
+        "notes": "Building Build 12 FIX-10B: 9-cue Warm Welcome/Goodbye Peppiro sound set + theme-harmonized fluid IRO aura"
       },
       {
         "id": "FIX-11",
