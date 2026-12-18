@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T21:23:46+05:30",
+  "updatedAt": "2026-12-18T21:50:48+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 746761082,
-        "freshPlusOutput": 47302588,
-        "totalPct": 34.4,
-        "freshPct": 37.1,
-        "cacheHitPct": 94.1,
-        "turns": 2710
+        "totalTokens": 756215314,
+        "freshPlusOutput": 47412247,
+        "totalPct": 34.3,
+        "freshPct": 36.9,
+        "cacheHitPct": 94.2,
+        "turns": 2730
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -83,7 +83,7 @@
       "folder": "backend/",
       "status": "done",
       "percent": 100,
-      "badge": "LIVE peppiro-api-00006-8pg · 52/52 Tests · 7/7 Prompt Fix PASS",
+      "badge": "LIVE peppiro-api-00048-428 · 200/200 Tests · Bill-Shield Active",
       "highlights": [
         {
           "text": "Built Node 20 + TypeScript + Fastify API implementing all 11 OpenAPI operations on Cloud Run (asia-south1)",
@@ -110,14 +110,14 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
+      "currentTask": "Bill-Shield live on peppiro-api-00048-428 (maxScale=5, ₹150/hr & ₹500/day circuit breaker, 200/200 Vitest PASS)",
       "tokenStats": {
-        "totalTokens": 381441863,
-        "freshPlusOutput": 14979044,
-        "totalPct": 17.5,
-        "freshPct": 11.7,
+        "totalTokens": 388574478,
+        "freshPlusOutput": 15378037,
+        "totalPct": 17.6,
+        "freshPct": 11.9,
         "cacheHitPct": 96.5,
-        "turns": 1452
+        "turns": 1474
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4), ESC-2026-12-18-06(-4), ESC-2026-12-18-07(-4), ESC-2026-12-18-08(-4), ESC-2026-12-18-09(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -204,7 +204,7 @@
       "tokenStats": {
         "totalTokens": 323568768,
         "freshPlusOutput": 11964566,
-        "totalPct": 14.8,
+        "totalPct": 14.7,
         "freshPct": 9.3,
         "cacheHitPct": 96.7,
         "turns": 1201
@@ -245,7 +245,7 @@
       "tokenStats": {
         "totalTokens": 131073848,
         "freshPlusOutput": 5535145,
-        "totalPct": 6,
+        "totalPct": 5.9,
         "freshPct": 4.3,
         "cacheHitPct": 96.3,
         "turns": 495
@@ -286,14 +286,14 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
+      "currentTask": "Bill-Shield certified on peppiro-api-00048-428 (200/200 Vitest, live /v1/tts & /v1/ask 402 TRIAL_ENDED, maxScale=5, 0 5xx)",
       "tokenStats": {
-        "totalTokens": 79549281,
-        "freshPlusOutput": 6483649,
-        "totalPct": 3.6,
+        "totalTokens": 80490603,
+        "freshPlusOutput": 6511552,
+        "totalPct": 3.7,
         "freshPct": 5.1,
         "cacheHitPct": 92.4,
-        "turns": 428
+        "turns": 434
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 0/10 = 89%. Independent live Cloud Run E2E, 50/50 Genuine, 5,646 Load (0% 5xx), 16/16 user purge & GPX/store assets. Honest gap: k6 binary optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-05(-2), ESC-2026-12-18-06(-2), ESC-2026-12-18-07(-2), ESC-2026-12-18-08(-2), ESC-2026-12-18-09(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -364,14 +364,14 @@
       "codename": "OClockAegis",
       "role": "Principal AppSec & Live Browser QA Engineer",
       "avatar": "security",
-      "currentTask": "Waves 0-3 Certified Complete (v-wave3-features)",
+      "currentTask": "Bill-Shield security certified on peppiro-api-00048-428 (13/13 security tests, 0 leaks)",
       "tokenStats": {
-        "totalTokens": 28209528,
-        "freshPlusOutput": 3260812,
-        "totalPct": 1.3,
-        "freshPct": 2.5,
-        "cacheHitPct": 89,
-        "turns": 209
+        "totalTokens": 29833586,
+        "freshPlusOutput": 3295828,
+        "totalPct": 1.4,
+        "freshPct": 2.6,
+        "cacheHitPct": 89.5,
+        "turns": 214
       },
       "trustScore": 99.5,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 25/25 + Live/HW 19.5/20 + Streak 10/10 = 99.5%. AppSec & live Chromium QA: 6 CSP/HSTS/DENY headers, 5/5 401 gates, 403 auto-signout, 12/12 live 200s, 0 leaks."
@@ -467,7 +467,7 @@
         "totalTokens": 63930888,
         "freshPlusOutput": 3785296,
         "totalPct": 2.9,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 94.4,
         "turns": 297
       },
@@ -507,7 +507,7 @@
       "tokenStats": {
         "totalTokens": 29473776,
         "freshPlusOutput": 2739920,
-        "totalPct": 1.4,
+        "totalPct": 1.3,
         "freshPct": 2.1,
         "cacheHitPct": 91.6,
         "turns": 205
@@ -732,12 +732,12 @@
       "pending": [],
       "currentTask": "Published Bugs & Fixes Tabs from Peppiro Complete Implementation Plan",
       "tokenStats": {
-        "totalTokens": 34839190,
-        "freshPlusOutput": 2397608,
-        "totalPct": 1.6,
+        "totalTokens": 37669232,
+        "freshPlusOutput": 2446659,
+        "totalPct": 1.7,
         "freshPct": 1.9,
-        "cacheHitPct": 93.6,
-        "turns": 191
+        "cacheHitPct": 93.9,
+        "turns": 204
       },
       "trustScore": 96,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ops-intel-gate:pass) + IndQA 25/25 + Live/HW 20/20 + Streak 6/10 = 96%. 0-token update-board.mjs + sync-agent-tokens.mjs (0% Unknown Agent) & live GitHub Pages zero-PII board. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -888,21 +888,21 @@
         }
       ],
       "pending": [
-        "Hold until App Store approval/deploy, then connect live RevenueCat App Store key/webhook"
+        "Attach 10 READY_TO_SUBMIT SKUs + App Privacy Nutrition Label & wait for Apple v1.0.0 Build 12 review approval"
       ],
       "codename": "App Store Connect",
       "role": "Apple Store & TestFlight",
       "avatar": "store_apple",
       "currentTask": "v1.0.0 Build 12 SUBMITTED (WAITING_FOR_REVIEW, AFTER_APPROVAL); 10/10 SKUs READY_TO_SUBMIT (need 1 web UI attach to v1.0.0)",
-      "waitingForUser": "On hold until after App Store deploy/approval — then open app.revenuecat.com to attach Apple .p8 IAP key, copy appl_... SDK key & set webhook URL.",
-      "waitingAgent": "OClockSwift (Agent 4) & OClockPixel (Agent 9)"
+      "waitingForUser": "Version 1.0.0 (Build 12) is WAITING_FOR_REVIEW (AFTER_APPROVAL). Optional 60s portal action: Remove from Review -> attach all 10 SKUs & check App Privacy Nutrition Label -> re-submit.",
+      "waitingAgent": "OClockStratos & Keyar (Founder)"
     },
     {
       "id": "ms-iphone",
       "name": "iPhone Physical Device Install",
       "status": "done",
       "percent": 100,
-      "badge": "v1.0.0 (Build 2) Installed on Test iPhone",
+      "badge": "v1.0.0 (Build 12) Installed on Keyar's iPhone",
       "highlights": [
         {
           "text": "Created & imported Apple Development certificate + test iPhone provisioning profile",
@@ -1271,7 +1271,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "09:23 PM IST (Dec 18)",
+    "asOf": "09:50 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2681,9 +2681,9 @@
         "label": "09–10 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 24,
+        "workingMin": 37,
         "holdMin": 0,
-        "idleMin": 0,
+        "idleMin": 13,
         "summary": "Current hour (live · Dec 18) · Active: OClockAegis, OClockRank, OClockAura, OClockBoard, OClockStratos",
         "activeAgents": [
           "agent-8",
@@ -2691,7 +2691,9 @@
           "agent-12",
           "agent-23",
           "agent-17",
-          "ms-asc"
+          "ms-asc",
+          "agent-2",
+          "agent-6"
         ]
       }
     ],
@@ -2820,14 +2822,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "09:23 PM IST",
-    "grandTotalTokens": 2181799433,
-    "grandFreshPlusOutput": 128185122,
-    "grandInputTokens": 117373138,
-    "grandCacheReadTokens": 2053614311,
-    "grandOutputTokens": 10811984,
+    "asOf": "09:50 PM IST",
+    "grandTotalTokens": 2203781702,
+    "grandFreshPlusOutput": 128805744,
+    "grandInputTokens": 117923384,
+    "grandCacheReadTokens": 2074975958,
+    "grandOutputTokens": 10882360,
     "overallCacheHitPct": 94.6,
-    "totalTurns": 9161,
+    "totalTurns": 9227,
     "totalSessions": 73,
     "byAgent": [
       {
@@ -2836,15 +2838,15 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2710,
-        "inputTokens": 43924024,
-        "cacheReadTokens": 699458494,
-        "outputTokens": 3378564,
-        "freshPlusOutput": 47302588,
-        "totalTokens": 746761082,
-        "totalPct": 34.4,
-        "freshPct": 37.1,
-        "cacheHitPct": 94.1
+        "turns": 2730,
+        "inputTokens": 44015982,
+        "cacheReadTokens": 708803067,
+        "outputTokens": 3396265,
+        "freshPlusOutput": 47412247,
+        "totalTokens": 756215314,
+        "totalPct": 34.3,
+        "freshPct": 36.9,
+        "cacheHitPct": 94.2
       },
       {
         "id": "agent-2",
@@ -2852,14 +2854,14 @@
         "role": "Principal Backend & Distributed Systems Engineer",
         "avatar": "backend",
         "sessions": 3,
-        "turns": 1452,
-        "inputTokens": 13170044,
-        "cacheReadTokens": 366462819,
-        "outputTokens": 1809000,
-        "freshPlusOutput": 14979044,
-        "totalTokens": 381441863,
-        "totalPct": 17.5,
-        "freshPct": 11.7,
+        "turns": 1474,
+        "inputTokens": 13532403,
+        "cacheReadTokens": 373196441,
+        "outputTokens": 1845634,
+        "freshPlusOutput": 15378037,
+        "totalTokens": 388574478,
+        "totalPct": 17.6,
+        "freshPct": 11.9,
         "cacheHitPct": 96.5
       },
       {
@@ -2874,7 +2876,7 @@
         "outputTokens": 1321959,
         "freshPlusOutput": 11964566,
         "totalTokens": 323568768,
-        "totalPct": 14.8,
+        "totalPct": 14.7,
         "freshPct": 9.3,
         "cacheHitPct": 96.7
       },
@@ -2906,7 +2908,7 @@
         "outputTokens": 701002,
         "freshPlusOutput": 5535145,
         "totalTokens": 131073848,
-        "totalPct": 6,
+        "totalPct": 5.9,
         "freshPct": 4.3,
         "cacheHitPct": 96.3
       },
@@ -2916,13 +2918,13 @@
         "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
         "avatar": "qa",
         "sessions": 4,
-        "turns": 428,
-        "inputTokens": 6051597,
-        "cacheReadTokens": 73065632,
-        "outputTokens": 432052,
-        "freshPlusOutput": 6483649,
-        "totalTokens": 79549281,
-        "totalPct": 3.6,
+        "turns": 434,
+        "inputTokens": 6075388,
+        "cacheReadTokens": 73979051,
+        "outputTokens": 436164,
+        "freshPlusOutput": 6511552,
+        "totalTokens": 80490603,
+        "totalPct": 3.7,
         "freshPct": 5.1,
         "cacheHitPct": 92.4
       },
@@ -2955,7 +2957,7 @@
         "freshPlusOutput": 3785296,
         "totalTokens": 63930888,
         "totalPct": 2.9,
-        "freshPct": 3,
+        "freshPct": 2.9,
         "cacheHitPct": 94.4
       },
       {
@@ -2964,15 +2966,31 @@
         "role": "Principal Telemetry & Status Engineering Lead",
         "avatar": "board",
         "sessions": 2,
-        "turns": 191,
-        "inputTokens": 2234189,
-        "cacheReadTokens": 32441582,
-        "outputTokens": 163419,
-        "freshPlusOutput": 2397608,
-        "totalTokens": 34839190,
-        "totalPct": 1.6,
+        "turns": 204,
+        "inputTokens": 2277343,
+        "cacheReadTokens": 35222573,
+        "outputTokens": 169316,
+        "freshPlusOutput": 2446659,
+        "totalTokens": 37669232,
+        "totalPct": 1.7,
         "freshPct": 1.9,
-        "cacheHitPct": 93.6
+        "cacheHitPct": 93.9
+      },
+      {
+        "id": "agent-8",
+        "codename": "OClockAegis",
+        "role": "Principal AppSec & Live Browser QA Engineer",
+        "avatar": "security",
+        "sessions": 3,
+        "turns": 214,
+        "inputTokens": 3105838,
+        "cacheReadTokens": 26537758,
+        "outputTokens": 189990,
+        "freshPlusOutput": 3295828,
+        "totalTokens": 29833586,
+        "totalPct": 1.4,
+        "freshPct": 2.6,
+        "cacheHitPct": 89.5
       },
       {
         "id": "agent-11",
@@ -2986,7 +3004,7 @@
         "outputTokens": 285803,
         "freshPlusOutput": 2739920,
         "totalTokens": 29473776,
-        "totalPct": 1.4,
+        "totalPct": 1.3,
         "freshPct": 2.1,
         "cacheHitPct": 91.6
       },
@@ -3021,22 +3039,6 @@
         "totalPct": 1.3,
         "freshPct": 2.1,
         "cacheHitPct": 90.9
-      },
-      {
-        "id": "agent-8",
-        "codename": "OClockAegis",
-        "role": "Principal AppSec & Live Browser QA Engineer",
-        "avatar": "security",
-        "sessions": 3,
-        "turns": 209,
-        "inputTokens": 3076854,
-        "cacheReadTokens": 24948716,
-        "outputTokens": 183958,
-        "freshPlusOutput": 3260812,
-        "totalTokens": 28209528,
-        "totalPct": 1.3,
-        "freshPct": 2.5,
-        "cacheHitPct": 89
       },
       {
         "id": "agent-26",
@@ -3443,36 +3445,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T15:53:47.909Z",
+    "measuredAt": "2026-12-18T16:20:49.711Z",
     "last1h": {
-      "turns": 361,
-      "freshPlusOutput": 2794796,
-      "totalTokens": 104115120
+      "turns": 233,
+      "freshPlusOutput": 1933348,
+      "totalTokens": 64855502
     },
     "last5h": {
-      "turns": 1292,
-      "freshPlusOutput": 13999287,
-      "totalTokens": 335678987
+      "turns": 1079,
+      "freshPlusOutput": 12874462,
+      "totalTokens": 293718982
     },
     "last24h": {
-      "turns": 4824,
-      "freshPlusOutput": 61507360,
-      "totalTokens": 1204411721
+      "turns": 4769,
+      "freshPlusOutput": 60303172,
+      "totalTokens": 1200473883
     },
     "baselineActiveHourFreshOut": 2424940,
-    "burnMultiplier": 1.2,
+    "burnMultiplier": 0.8,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 3684,
-        "freshPlusOutput": 45752308,
-        "totalTokens": 952979893
+        "turns": 3647,
+        "freshPlusOutput": 44863422,
+        "totalTokens": 950412047
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1087,
-        "freshPlusOutput": 14529403,
-        "totalTokens": 240488130
+        "turns": 1069,
+        "freshPlusOutput": 14214101,
+        "totalTokens": 239118138
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
