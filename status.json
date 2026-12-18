@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T15:02:35+05:30",
+  "updatedAt": "2026-12-18T15:11:34+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 664850818,
-        "freshPlusOutput": 44414603,
-        "totalPct": 37.2,
-        "freshPct": 39.5,
+        "totalTokens": 668321720,
+        "freshPlusOutput": 44584137,
+        "totalPct": 37,
+        "freshPct": 38.8,
         "cacheHitPct": 93.8,
-        "turns": 2440
+        "turns": 2452
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -110,12 +110,12 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "peppiro-api-00042-qph Deployed; Running Backend Credits Analytics & askV2 R2 QA",
+      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
       "tokenStats": {
         "totalTokens": 322911501,
         "freshPlusOutput": 12855482,
-        "totalPct": 17.9,
-        "freshPct": 11.5,
+        "totalPct": 17.8,
+        "freshPct": 11.2,
         "cacheHitPct": 96.5,
         "turns": 1229
       },
@@ -167,7 +167,7 @@
       "id": "agent-4",
       "name": "Agent 4 · iOS App & CarPlay",
       "folder": "ios/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
       "badge": "v1.0.0 (4) + CarPlay Live",
       "highlights": [
@@ -196,14 +196,14 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "Option A: Shipping iOS Build 9 Release Fixes + Backend Credits Analytics & askV2 R2",
+      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
       "tokenStats": {
-        "totalTokens": 230566620,
-        "freshPlusOutput": 9825724,
+        "totalTokens": 231435123,
+        "freshPlusOutput": 9842864,
         "totalPct": 12.8,
-        "freshPct": 8.8,
+        "freshPct": 8.6,
         "cacheHitPct": 96.2,
-        "turns": 902
+        "turns": 907
       },
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 0/10 = 88%. 33/33 PeppiroTests (CARPLAY_ENABLED), codesign entitlement, physical iPhone install & TestFlight upload. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-4), ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-07(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -243,8 +243,8 @@
       "tokenStats": {
         "totalTokens": 67716419,
         "freshPlusOutput": 3776416,
-        "totalPct": 3.8,
-        "freshPct": 3.4,
+        "totalPct": 3.7,
+        "freshPct": 3.3,
         "cacheHitPct": 95,
         "turns": 253
       },
@@ -255,7 +255,7 @@
       "id": "agent-6",
       "name": "Agent 6 · QA, Simulation & Store",
       "folder": "tests/ · simulation/ · store/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
       "badge": "50/50 Genuine · 5,646 Load · 32/40 Prompts",
       "highlights": [
@@ -284,14 +284,14 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "peppiro-api-00042-qph Deployed; Running Backend Credits Analytics & askV2 R2 QA",
+      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
       "tokenStats": {
-        "totalTokens": 70797720,
-        "freshPlusOutput": 4917308,
-        "totalPct": 3.9,
-        "freshPct": 4.4,
-        "cacheHitPct": 93.5,
-        "turns": 372
+        "totalTokens": 75018250,
+        "freshPlusOutput": 6006758,
+        "totalPct": 4.1,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.5,
+        "turns": 384
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 0/10 = 89%. Independent live Cloud Run E2E, 50/50 Genuine, 5,646 Load (0% 5xx), 16/16 user purge & GPX/store assets. Honest gap: k6 binary optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-05(-2), ESC-2026-12-18-06(-2), ESC-2026-12-18-07(-2), ESC-2026-12-18-08(-2), ESC-2026-12-18-09(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -330,7 +330,7 @@
         "totalTokens": 68452395,
         "freshPlusOutput": 7363999,
         "totalPct": 3.8,
-        "freshPct": 6.6,
+        "freshPct": 6.4,
         "cacheHitPct": 89.7,
         "turns": 262
       },
@@ -419,14 +419,14 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Zero-Face Real-UI Scripts Rewritten & Real Build 8 App Assets Ready (₹0 Cost)",
+      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
       "tokenStats": {
-        "totalTokens": 135719019,
-        "freshPlusOutput": 6695510,
-        "totalPct": 7.5,
-        "freshPct": 6,
-        "cacheHitPct": 95.3,
-        "turns": 588
+        "totalTokens": 138159249,
+        "freshPlusOutput": 7678950,
+        "totalPct": 7.6,
+        "freshPct": 6.7,
+        "cacheHitPct": 94.7,
+        "turns": 593
       },
       "trustScore": 90,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 2/10 = 90%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -8 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-2), ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2), ESC-2026-12-18-07(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -465,7 +465,7 @@
         "totalTokens": 50825524,
         "freshPlusOutput": 3000194,
         "totalPct": 2.8,
-        "freshPct": 2.7,
+        "freshPct": 2.6,
         "cacheHitPct": 94.4,
         "turns": 252
       },
@@ -733,7 +733,7 @@
         "totalTokens": 27234186,
         "freshPlusOutput": 2109721,
         "totalPct": 1.5,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 92.8,
         "turns": 151
       },
@@ -780,7 +780,7 @@
         "totalTokens": 28921780,
         "freshPlusOutput": 2874346,
         "totalPct": 1.6,
-        "freshPct": 2.6,
+        "freshPct": 2.5,
         "cacheHitPct": 90.8,
         "turns": 137
       }
@@ -825,7 +825,7 @@
       "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
       "avatar": "arena",
       "folder": "docs/benchmarks/ · tests/conversation/",
-      "status": "in_progress",
+      "status": "done",
       "percent": 100,
       "badge": "Live AI Benchmark Challenger",
       "highlights": [
@@ -835,16 +835,16 @@
         }
       ],
       "pending": [],
-      "currentTask": "peppiro-api-00042-qph Deployed; Running Backend Credits Analytics & askV2 R2 QA",
+      "currentTask": "Option A Complete: iOS Build 9 & Credits API Certified; askV2 R2 96.7% Functional (v1 Default Safe)",
       "trustScore": 98,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Conversational Intelligence & Live AI Benchmark Challenger (EN/HI/TA live iPhone + Cloud Run parity).",
       "tokenStats": {
-        "totalTokens": 12123706,
-        "freshPlusOutput": 1179181,
-        "totalPct": 0.7,
-        "freshPct": 1.1,
-        "cacheHitPct": 91.3,
-        "turns": 90
+        "totalTokens": 15392575,
+        "freshPlusOutput": 1808887,
+        "totalPct": 0.8,
+        "freshPct": 1.6,
+        "cacheHitPct": 89.1,
+        "turns": 101
       }
     }
   ],
@@ -1055,7 +1055,7 @@
         "totalTokens": 21702201,
         "freshPlusOutput": 2433053,
         "totalPct": 1.2,
-        "freshPct": 2.2,
+        "freshPct": 2.1,
         "cacheHitPct": 89.5,
         "turns": 154
       },
@@ -1096,7 +1096,7 @@
         "totalTokens": 16877904,
         "freshPlusOutput": 1403301,
         "totalPct": 0.9,
-        "freshPct": 1.3,
+        "freshPct": 1.2,
         "cacheHitPct": 92.5,
         "turns": 79
       },
@@ -1261,11 +1261,11 @@
       "percent": 100
     }
   ],
-  "leadStatus": "🟢 3 Agents Running (OClockSwift, OClockScout, OClockArena)",
+  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "03:02 PM IST (Dec 18)",
+    "asOf": "03:11 PM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2557,14 +2557,16 @@
         "label": "03–04 PM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 2,
+        "workingMin": 9,
         "holdMin": 0,
-        "idleMin": 0,
+        "idleMin": 2,
         "summary": "Current hour (live · Dec 18) · Running: OClockSwift, OClockScout, OClockArena",
         "activeAgents": [
           "agent-4",
           "agent-6",
-          "agent-26"
+          "agent-26",
+          "agent-2",
+          "agent-9"
         ]
       }
     ],
@@ -2693,14 +2695,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "03:02 PM IST",
-    "grandTotalTokens": 1799665321,
-    "grandFreshPlusOutput": 111805753,
-    "grandInputTokens": 102632992,
-    "grandCacheReadTokens": 1687859568,
-    "grandOutputTokens": 9172761,
-    "overallCacheHitPct": 94.3,
-    "totalTurns": 7672,
+    "asOf": "03:11 PM IST",
+    "grandTotalTokens": 1813934355,
+    "grandFreshPlusOutput": 114695023,
+    "grandInputTokens": 105466914,
+    "grandCacheReadTokens": 1699239332,
+    "grandOutputTokens": 9228109,
+    "overallCacheHitPct": 94.2,
+    "totalTurns": 7717,
     "totalSessions": 71,
     "byAgent": [
       {
@@ -2709,14 +2711,14 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2440,
-        "inputTokens": 41350607,
-        "cacheReadTokens": 620436215,
-        "outputTokens": 3063996,
-        "freshPlusOutput": 44414603,
-        "totalTokens": 664850818,
-        "totalPct": 37.2,
-        "freshPct": 39.5,
+        "turns": 2452,
+        "inputTokens": 41504644,
+        "cacheReadTokens": 623737583,
+        "outputTokens": 3079493,
+        "freshPlusOutput": 44584137,
+        "totalTokens": 668321720,
+        "totalPct": 37,
+        "freshPct": 38.8,
         "cacheHitPct": 93.8
       },
       {
@@ -2731,8 +2733,8 @@
         "outputTokens": 1562199,
         "freshPlusOutput": 12855482,
         "totalTokens": 322911501,
-        "totalPct": 17.9,
-        "freshPct": 11.5,
+        "totalPct": 17.8,
+        "freshPct": 11.2,
         "cacheHitPct": 96.5
       },
       {
@@ -2741,14 +2743,14 @@
         "role": "Principal iOS & CarPlay Staff Engineer",
         "avatar": "ios",
         "sessions": 4,
-        "turns": 902,
-        "inputTokens": 8813778,
-        "cacheReadTokens": 220740896,
-        "outputTokens": 1011946,
-        "freshPlusOutput": 9825724,
-        "totalTokens": 230566620,
+        "turns": 907,
+        "inputTokens": 8829384,
+        "cacheReadTokens": 221592259,
+        "outputTokens": 1013480,
+        "freshPlusOutput": 9842864,
+        "totalTokens": 231435123,
         "totalPct": 12.8,
-        "freshPct": 8.8,
+        "freshPct": 8.6,
         "cacheHitPct": 96.2
       },
       {
@@ -2757,15 +2759,15 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 9,
-        "turns": 588,
-        "inputTokens": 6375102,
-        "cacheReadTokens": 129023509,
-        "outputTokens": 320408,
-        "freshPlusOutput": 6695510,
-        "totalTokens": 135719019,
-        "totalPct": 7.5,
-        "freshPct": 6,
-        "cacheHitPct": 95.3
+        "turns": 593,
+        "inputTokens": 7357348,
+        "cacheReadTokens": 130480299,
+        "outputTokens": 321602,
+        "freshPlusOutput": 7678950,
+        "totalTokens": 138159249,
+        "totalPct": 7.6,
+        "freshPct": 6.7,
+        "cacheHitPct": 94.7
       },
       {
         "id": "agent-6",
@@ -2773,15 +2775,15 @@
         "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
         "avatar": "qa",
         "sessions": 4,
-        "turns": 372,
-        "inputTokens": 4547310,
-        "cacheReadTokens": 65880412,
-        "outputTokens": 369998,
-        "freshPlusOutput": 4917308,
-        "totalTokens": 70797720,
-        "totalPct": 3.9,
-        "freshPct": 4.4,
-        "cacheHitPct": 93.5
+        "turns": 384,
+        "inputTokens": 5614860,
+        "cacheReadTokens": 69011492,
+        "outputTokens": 391898,
+        "freshPlusOutput": 6006758,
+        "totalTokens": 75018250,
+        "totalPct": 4.1,
+        "freshPct": 5.2,
+        "cacheHitPct": 92.5
       },
       {
         "id": "agent-7",
@@ -2796,7 +2798,7 @@
         "freshPlusOutput": 7363999,
         "totalTokens": 68452395,
         "totalPct": 3.8,
-        "freshPct": 6.6,
+        "freshPct": 6.4,
         "cacheHitPct": 89.7
       },
       {
@@ -2811,8 +2813,8 @@
         "outputTokens": 376583,
         "freshPlusOutput": 3776416,
         "totalTokens": 67716419,
-        "totalPct": 3.8,
-        "freshPct": 3.4,
+        "totalPct": 3.7,
+        "freshPct": 3.3,
         "cacheHitPct": 95
       },
       {
@@ -2828,7 +2830,7 @@
         "freshPlusOutput": 3000194,
         "totalTokens": 50825524,
         "totalPct": 2.8,
-        "freshPct": 2.7,
+        "freshPct": 2.6,
         "cacheHitPct": 94.4
       },
       {
@@ -2844,7 +2846,7 @@
         "freshPlusOutput": 2874346,
         "totalTokens": 28921780,
         "totalPct": 1.6,
-        "freshPct": 2.6,
+        "freshPct": 2.5,
         "cacheHitPct": 90.8
       },
       {
@@ -2860,7 +2862,7 @@
         "freshPlusOutput": 2109721,
         "totalTokens": 27234186,
         "totalPct": 1.5,
-        "freshPct": 1.9,
+        "freshPct": 1.8,
         "cacheHitPct": 92.8
       },
       {
@@ -2892,7 +2894,7 @@
         "freshPlusOutput": 2433053,
         "totalTokens": 21702201,
         "totalPct": 1.2,
-        "freshPct": 2.2,
+        "freshPct": 2.1,
         "cacheHitPct": 89.5
       },
       {
@@ -2924,8 +2926,24 @@
         "freshPlusOutput": 1403301,
         "totalTokens": 16877904,
         "totalPct": 0.9,
-        "freshPct": 1.3,
+        "freshPct": 1.2,
         "cacheHitPct": 92.5
+      },
+      {
+        "id": "agent-26",
+        "codename": "OClockArena",
+        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
+        "avatar": "arena",
+        "sessions": 1,
+        "turns": 101,
+        "inputTokens": 1654560,
+        "cacheReadTokens": 13583688,
+        "outputTokens": 154327,
+        "freshPlusOutput": 1808887,
+        "totalTokens": 15392575,
+        "totalPct": 0.8,
+        "freshPct": 1.6,
+        "cacheHitPct": 89.1
       },
       {
         "id": "agent-3",
@@ -2942,22 +2960,6 @@
         "totalPct": 0.8,
         "freshPct": 1.1,
         "cacheHitPct": 92.6
-      },
-      {
-        "id": "agent-26",
-        "codename": "OClockArena",
-        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
-        "avatar": "arena",
-        "sessions": 1,
-        "turns": 90,
-        "inputTokens": 1040077,
-        "cacheReadTokens": 10944525,
-        "outputTokens": 139104,
-        "freshPlusOutput": 1179181,
-        "totalTokens": 12123706,
-        "totalPct": 0.7,
-        "freshPct": 1.1,
-        "cacheHitPct": 91.3
       },
       {
         "id": "agent-18",
@@ -3316,36 +3318,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T09:32:37.461Z",
+    "measuredAt": "2026-12-18T09:41:36.009Z",
     "last1h": {
-      "turns": 230,
-      "freshPlusOutput": 5469130,
-      "totalTokens": 53162877
+      "turns": 248,
+      "freshPlusOutput": 7525747,
+      "totalTokens": 61823953
     },
     "last5h": {
-      "turns": 1089,
-      "freshPlusOutput": 16541500,
-      "totalTokens": 268947791
+      "turns": 1066,
+      "freshPlusOutput": 18222910,
+      "totalTokens": 263309595
     },
     "last24h": {
-      "turns": 4189,
-      "freshPlusOutput": 52918562,
-      "totalTokens": 984906908
+      "turns": 4233,
+      "freshPlusOutput": 56231913,
+      "totalTokens": 998964098
     },
     "baselineActiveHourFreshOut": 2188591,
-    "burnMultiplier": 2.5,
+    "burnMultiplier": 3.4,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2988,
-        "freshPlusOutput": 37243215,
-        "totalTokens": 721438693
+        "turns": 3028,
+        "freshPlusOutput": 40055889,
+        "totalTokens": 733975651
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 1144,
-        "freshPlusOutput": 13956591,
-        "totalTokens": 253199140
+        "turns": 1147,
+        "freshPlusOutput": 14443667,
+        "totalTokens": 254194711
       },
       {
         "model": "gemini-4-hydrogen-tiered-xhigh",
@@ -3364,7 +3366,7 @@
   "planTracker": {
     "sourceDoc": "/Users/keyar/Projects/Peppiro/docs/Peppiro-complete-implementation-plan.md",
     "planDate": "2026-12-18",
-    "updatedAt": "2026-12-18T14:49:19+05:30",
+    "updatedAt": "2026-12-18T15:11:34+05:30",
     "statuses": [
       "in_progress",
       "completed",
@@ -3745,7 +3747,7 @@
         "title": "'What I remember (10)' renders blank list due to 3-vs-7 MemoryCategory decoder mismatch",
         "problem": "iOS APIModels.swift MemoryCategory enum only decodes 3 cases instead of the backend's 7 categories, causing decoding failure and a blank memory list despite count=10.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS"
         ],
@@ -3763,8 +3765,8 @@
           "All 7 backend MemoryCategory values plus unknown fallback decode without dropping memories",
           "What I remember displays all 10 stored items on physical iPhone & XCTest"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Release blocker caught during iOS QA."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-REL-02",
@@ -3772,7 +3774,7 @@
         "title": "'About this AI' alert leaks stale 'Gemini 2.5 Flash-Lite' model string",
         "problem": "Settings alert displays outdated model copy ('Gemini 2.5 Flash-Lite') instead of a clean user-facing About AI view matching production.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS"
         ],
@@ -3790,8 +3792,8 @@
         "acceptanceChecks": [
           "Dedicated AboutAIView replaces alert with accurate privacy/grounding info and zero stale model version leaks"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "App Store polish and accuracy bug."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-REL-03",
@@ -3799,7 +3801,7 @@
         "title": "'Credits & Usage' flat 7-day list doesn't scale for months/years & omits purchase history",
         "problem": "Current Credits & Usage view renders a flat 7-day array that breaks down over multi-month retention and omits IAP/top-up purchase receipts.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend",
           "iOS"
@@ -3819,8 +3821,8 @@
         "acceptanceChecks": [
           "Multi-period usage summary (Today/Week/Month/All-Time) plus full credit & purchase history endpoint + UI"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Required for transparent billing UX."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-REL-04",
@@ -3828,7 +3830,7 @@
         "title": "PlansView missing Apple Guideline 3.1.2 auto-renewal disclosures & Terms/Privacy links",
         "problem": "Subscription screen lacks Apple's mandatory Guideline 3.1.2 subscription length/price/auto-renewal terms and functional Terms of Use & Privacy Policy links.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS"
         ],
@@ -3845,8 +3847,8 @@
         "acceptanceChecks": [
           "PlansView shows auto-renewal legal disclosure, subscription period/price, and working Terms & Privacy links"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Direct App Store Review rejection risk under Guideline 3.1.2."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-REL-05",
@@ -3854,7 +3856,7 @@
         "title": "MeetIroView 'Coming soon' placeholder risks Apple Guideline 2.1 rejection",
         "problem": "MeetIroView contains 'Coming soon' placeholder copy, which violates Apple Guideline 2.1 (App Completeness).",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "iOS"
         ],
@@ -3871,8 +3873,8 @@
         "acceptanceChecks": [
           "Zero 'Coming soon' / placeholder strings anywhere in MeetIroView or Settings"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Combined with BUG-REL-04 in FIX-REL-04."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-V2-01",
@@ -3899,8 +3901,8 @@
         "acceptanceChecks": [
           "100% of askV2 spoken place names and distances match response.place.name/distanceM/durationSec"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Blocks askV2 default-on rollout."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-V2-02",
@@ -3908,7 +3910,7 @@
         "title": "askV2 402 DAILY_CAP_REACHED blocks 0-credit actions (call_place, open_maps)",
         "problem": "v2_s1 T4 ('Ring them up') and T5 ('Take me there') failed with HTTP 402 when creditsLeftToday == 0 instead of executing free like v1.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend"
         ],
@@ -3926,8 +3928,8 @@
         "acceptanceChecks": [
           "0-credit actions (call_place, open_maps, play_music, call_contact, check_calendar) bypass assertPreFlightCanSpend when creditsLeftToday == 0"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Parity blocker with v1."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-V2-03",
@@ -3955,8 +3957,8 @@
         "acceptanceChecks": [
           "Deterministic 'Stop' / 'Pause' interception returns action: null, mood: 'sleepy', 0 credits, <1s"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Observed in ASK_V2_UNSEEN_30_REPORT.md v2_s5 T5."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-V2-04",
@@ -3964,7 +3966,7 @@
         "title": "askV2 stale call_contact action carry-over on mute/dismiss turn",
         "problem": "v2_s6 T5 ('Thanks, mute yourself now') acknowledged muting (mood: 'sleepy') yet re-emitted action: 'call_contact' ('Vikram Nair') from Turn 4.",
         "severity": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend"
         ],
@@ -3982,8 +3984,8 @@
         "acceptanceChecks": [
           "Turn-scoped action, actionQuery, and actionCandidates reset per turn and never inherit prior-turn actions on chat/dismiss"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Critical safety bug: muting would place an unintended phone call."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-V2-05",
@@ -3991,7 +3993,7 @@
         "title": "askV2 503 GEMINI_TIMEOUT, 2.1s p50 latency (+993 ms vs v1), and 3.3x input tokens",
         "problem": "askV2 p50 latency hit 2,104 ms (vs 1,111 ms v1), max hit 3,893 ms with 3 turns >3,000 ms, occasional 503 GEMINI_TIMEOUT, and ~3.3x input token overhead.",
         "severity": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "platforms": [
           "Backend",
           "FinOps"
@@ -4011,8 +4013,8 @@
         "acceptanceChecks": [
           "askV2 p50 latency <1,300 ms, 0 timeouts on 30-turn unseen suite, and FinOps net profit >=80%"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "FinOps & latency optimization paired with R2 bug fixes."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "BUG-DONE-01",
@@ -5103,7 +5105,7 @@
         "title": "Fix MemoryCategory 7-category decoder in iOS APIModels.swift",
         "summary": "Support all 7 backend MemoryCategory values plus resilient unknown-case fallback so 'What I remember (10)' renders all stored memories.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS"
@@ -5123,8 +5125,8 @@
         "acceptanceChecks": [
           "Unit test decodes all 7 categories + unknown case; What I remember renders 10/10 items"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "App Store release fix."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "FIX-REL-02",
@@ -5134,7 +5136,7 @@
         "title": "Dedicated clean AboutAIView replacing stale Gemini 2.5 Flash-Lite alert",
         "summary": "Build a dedicated Playful Pastel AboutAIView explaining IRO grounding/privacy cleanly without hardcoding stale Gemini 2.5 Flash-Lite copy.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS"
@@ -5155,8 +5157,8 @@
         "acceptanceChecks": [
           "Zero stale model strings in iOS app; AboutAIView verified in UI tests"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "App Store release polish."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "FIX-REL-03",
@@ -5166,7 +5168,7 @@
         "title": "Multi-period Credits & Usage dashboard + IAP purchase history",
         "summary": "Upgrade backend usage summary and iOS Credits & Usage view from flat 7-day list to scalable Today/Week/Month/All-Time view with IAP/top-up purchase history.",
         "priority": "P1",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "Backend",
@@ -5191,8 +5193,8 @@
         "acceptanceChecks": [
           "Multi-month usage totals and purchase receipts verified in backend tests and iOS UI"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Additive API extension; preserves existing fields."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "FIX-REL-04",
@@ -5202,7 +5204,7 @@
         "title": "PlansView Guideline 3.1.2 auto-renewal disclosures + MeetIroView Coming Soon removal + Settings links",
         "summary": "Add Apple Guideline 3.1.2 auto-renewal terms and Terms/Privacy links on PlansView & Settings, and remove 'Coming soon' placeholder from MeetIroView.",
         "priority": "P0",
-        "status": "in_progress",
+        "status": "completed",
         "featureSwitch": false,
         "platforms": [
           "iOS"
@@ -5223,8 +5225,8 @@
         "acceptanceChecks": [
           "Zero 'Coming soon' strings in MeetIroView; PlansView passes Apple Guideline 3.1.2 & 2.1 pre-submission check"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Critical App Store submission blocker fix."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "FIX-V2-01",
@@ -5264,8 +5266,8 @@
         "acceptanceChecks": [
           "Re-run 30-turn unseen stress test with >=93% strict pass, 0 stale actions, 0 place-vs-speech desyncs, p50 <1,300 ms, and >=80% margin"
         ],
-        "updatedAt": "2026-12-18T14:49:19+05:30",
-        "notes": "Currently active on canary revision before any default-on flip."
+        "updatedAt": "2026-12-18T15:11:34+05:30",
+        "notes": "Option A: iOS Build 9 & Credits Analytics CERTIFIED; askV2 R2 29/30 functional (96.7%) & 27/30 strict (90.0%) on 00042-qph — holding v1 default until DineshPics filter + bare Stop calendar replay edge fixed."
       },
       {
         "id": "FIX-DONE-01",
