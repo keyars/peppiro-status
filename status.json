@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T06:45:37+05:30",
+  "updatedAt": "2026-12-18T07:08:43+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -110,7 +110,7 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
       "tokenStats": {
         "totalTokens": 136981784,
         "freshPlusOutput": 6306529,
@@ -196,7 +196,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
       "tokenStats": {
         "totalTokens": 128495328,
         "freshPlusOutput": 6568671,
@@ -284,7 +284,7 @@
       "codename": "OClockScout",
       "role": "Principal Live E2E QA, Load & Store-Ops Engineer",
       "avatar": "qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
       "tokenStats": {
         "totalTokens": 25778700,
         "freshPlusOutput": 2525555,
@@ -419,7 +419,7 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00030-prc (3-Tier Nearby->Wider->Global, Zero-Lie Traffic, 400/hr burst) + iOS Build 8 (Dark Launch, 1.15s/1.8s mic cutoff fix, CarPlay Option A, cold-start GPS) certified (53/53 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "Live Verified (peppiro-api-00031-bf9 + iOS Build 8): Super-Smart Driver Search (Google Search->Maps Resolver + Pupil School fixed) + Natural Hands-Free Calling (action=call_place) + 7/7 QA gates PASS",
       "tokenStats": {
         "totalTokens": 88952167,
         "freshPlusOutput": 3559800,
@@ -1231,11 +1231,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "🌙 All Agents Sleeping · Resting until your next command",
+  "leadStatus": "⏸ All Agents Idle · Ready for your next command",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "06:45 AM IST (Dec 18)",
+    "asOf": "07:08 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2307,11 +2307,24 @@
         "hour": 6,
         "label": "06–07 AM",
         "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Sleeping · Standby (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 7,
+        "label": "07–08 AM",
+        "status": "idle",
         "isCurrent": true,
         "workingMin": 0,
         "holdMin": 0,
-        "idleMin": 45,
-        "summary": "Current hour (live · Dec 18) · All Agents Sleeping · Standby (0 tokens)",
+        "idleMin": 8,
+        "summary": "Current hour (live · Dec 18) · All Agents Idle · Standby (0 tokens)",
         "activeAgents": []
       }
     ],
@@ -2440,7 +2453,7 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "06:45 AM IST",
+    "asOf": "07:08 AM IST",
     "grandTotalTokens": 1139316143,
     "grandFreshPlusOutput": 76455524,
     "grandInputTokens": 70382176,
@@ -3047,36 +3060,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T01:15:38.031Z",
+    "measuredAt": "2026-12-18T01:38:44.296Z",
     "last1h": {
-      "turns": 124,
-      "freshPlusOutput": 2882763,
-      "totalTokens": 33147463
+      "turns": 242,
+      "freshPlusOutput": 3978318,
+      "totalTokens": 64109850
     },
     "last5h": {
-      "turns": 124,
-      "freshPlusOutput": 2882763,
-      "totalTokens": 33147463
+      "turns": 242,
+      "freshPlusOutput": 3978318,
+      "totalTokens": 64109850
     },
     "last24h": {
-      "turns": 2920,
-      "freshPlusOutput": 43856846,
-      "totalTokens": 690545422
+      "turns": 2927,
+      "freshPlusOutput": 36982575,
+      "totalTokens": 691087436
     },
-    "baselineActiveHourFreshOut": 1733218,
-    "burnMultiplier": 1.7,
+    "baselineActiveHourFreshOut": 1757836,
+    "burnMultiplier": 2.3,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2265,
-        "freshPlusOutput": 34308518,
-        "totalTokens": 536785097
+        "turns": 2248,
+        "freshPlusOutput": 27442561,
+        "totalTokens": 528370233
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 540,
-        "freshPlusOutput": 7804323,
-        "totalTokens": 138453453
+        "turns": 566,
+        "freshPlusOutput": 7892521,
+        "totalTokens": 148524987
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
