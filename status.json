@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T09:39:58+05:30",
+  "updatedAt": "2026-12-18T09:42:40+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -67,12 +67,12 @@
       "avatar": "architect",
       "currentTask": "API contract & schema locked",
       "tokenStats": {
-        "totalTokens": 588858851,
-        "freshPlusOutput": 38249659,
-        "totalPct": 39.3,
-        "freshPct": 41,
-        "cacheHitPct": 93.9,
-        "turns": 2159
+        "totalTokens": 590426879,
+        "freshPlusOutput": 38270915,
+        "totalPct": 39.2,
+        "freshPct": 41.1,
+        "cacheHitPct": 94,
+        "turns": 2164
       },
       "trustScore": 95,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend+web+ops:pass) + IndQA 25/25 + Live/HW 19/20 + Streak 6/10 = 95%. OpenAPI 3.1 + Firestore/Admin contracts locked across backend, web & ops gates; 0 drift. Honest gap: Docked -4 cleanStreak for active Founder escapes [ESC-2026-12-18-01(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -110,14 +110,14 @@
       "codename": "OClockBolt",
       "role": "Principal Backend & Distributed Systems Engineer",
       "avatar": "backend",
-      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend), OClockPixel (iPhone Build 8), OClockArena (Round 2 Blind Challenge harness)",
+      "currentTask": "OClockPixel Certified Build 8 Stop UX on iPhone (70/70+7/7); OClockBolt finalizing Round 2 backend deploy",
       "tokenStats": {
-        "totalTokens": 218008657,
-        "freshPlusOutput": 9837660,
+        "totalTokens": 219749812,
+        "freshPlusOutput": 9982027,
         "totalPct": 14.6,
-        "freshPct": 10.6,
+        "freshPct": 10.7,
         "cacheHitPct": 96,
-        "turns": 828
+        "turns": 847
       },
       "trustScore": 89,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (backend-qa-gate:pass) + IndQA 24/25 + Live/HW 20/20 + Streak 0/10 = 89%. Live Cloud Run asia-south1 (50/50 Genuine, 5,646 Load, 7/7 live fix, 52+ Vitest, 0 5xx). Honest gap: Full 40-prompt rerun optional. Docked -10 cleanStreak for active Founder escapes [ESC-2026-12-18-03(-4), ESC-2026-12-18-04(-4), ESC-2026-12-18-05(-4)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -201,7 +201,7 @@
         "totalTokens": 219148949,
         "freshPlusOutput": 8972759,
         "totalPct": 14.6,
-        "freshPct": 9.7,
+        "freshPct": 9.6,
         "cacheHitPct": 96.3,
         "turns": 841
       },
@@ -415,18 +415,18 @@
       ],
       "pending": [],
       "percent": 100,
-      "status": "in_progress",
+      "status": "done",
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "Round 2 90%+ Climb: OClockBolt (backend), OClockPixel (iPhone Build 8), OClockArena (Round 2 Blind Challenge harness)",
+      "currentTask": "OClockPixel Certified Build 8 Stop UX on iPhone (70/70+7/7); OClockBolt finalizing Round 2 backend deploy",
       "tokenStats": {
-        "totalTokens": 118018768,
-        "freshPlusOutput": 5248918,
-        "totalPct": 7.9,
+        "totalTokens": 120351787,
+        "freshPlusOutput": 5268953,
+        "totalPct": 8,
         "freshPct": 5.7,
-        "cacheHitPct": 95.8,
-        "turns": 547
+        "cacheHitPct": 95.9,
+        "turns": 553
       },
       "trustScore": 92,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (ios-qa-gate:pass) + IndQA 25/25 + Live/HW 18/20 + Streak 4/10 = 92%. VoiceHardwarePipelineQATests + XCUITests + 21 App Store assets + 8/8 ASC products READY_TO_SUBMIT. Honest gap: 45-min CarPlay pilot pending (-2 RealHW). Docked -6 cleanStreak for active Founder escapes [ESC-2026-12-18-02(-2), ESC-2026-12-18-03(-2), ESC-2026-12-18-04(-2)]. Earn back via permanent regression tests + clean Founder release with 0 escapes."
@@ -551,7 +551,7 @@
         "totalTokens": 2206605,
         "freshPlusOutput": 418609,
         "totalPct": 0.1,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 83,
         "turns": 59
       },
@@ -839,12 +839,12 @@
       "trustScore": 88,
       "trustEvidence": "Skill 20/20 + Gate 25/25 (voice-ai-gate:pass) + IndQA 18/25 + Live/HW 15/20 + Streak 10/10 = 88%. Conversational Intelligence & Live AI Benchmark Challenger (EN/HI/TA live iPhone + Cloud Run parity). Honest gap: Newly chartered; Round 1 benchmark report (docs/benchmarks/IRO_WORLD_AI_BENCHMARK_R1.md) pending.",
       "tokenStats": {
-        "totalTokens": 1637412,
-        "freshPlusOutput": 257193,
+        "totalTokens": 2180327,
+        "freshPlusOutput": 281666,
         "totalPct": 0.1,
         "freshPct": 0.3,
-        "cacheHitPct": 86.4,
-        "turns": 34
+        "cacheHitPct": 89.1,
+        "turns": 39
       }
     }
   ],
@@ -1260,11 +1260,11 @@
       "trustEvidence": "Skill 20/20 + Gate 25/25 (web-qa-gate:pass) + IndQA 24/25 + Live/HW 19/20 + Streak 10/10 = 98%. Store ASO/SEO/AEO/GEO masterplan, asc-v1-metadata.json & audit-store-seo.mjs (156/156 checks PASS)."
     }
   ],
-  "leadStatus": "🟢 3 Agents Running (OClockBolt, OClockPixel, OClockArena)",
+  "leadStatus": "🟢 2 Agents Running (OClockBolt, OClockArena)",
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "09:39 AM IST (Dec 18)",
+    "asOf": "09:42 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2438,9 +2438,9 @@
         "label": "09–10 AM",
         "status": "working",
         "isCurrent": true,
-        "workingMin": 31,
+        "workingMin": 34,
         "holdMin": 0,
-        "idleMin": 9,
+        "idleMin": 8,
         "summary": "Current hour (live · Dec 18) · Active: OClockScout, OClockMentor",
         "activeAgents": [
           "agent-6",
@@ -2578,14 +2578,14 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "09:39 AM IST",
-    "grandTotalTokens": 1497363696,
-    "grandFreshPlusOutput": 92872933,
-    "grandInputTokens": 85124347,
-    "grandCacheReadTokens": 1404490763,
-    "grandOutputTokens": 7748586,
+    "asOf": "09:42 AM IST",
+    "grandTotalTokens": 1503548813,
+    "grandFreshPlusOutput": 93083064,
+    "grandInputTokens": 85297148,
+    "grandCacheReadTokens": 1410465749,
+    "grandOutputTokens": 7785916,
     "overallCacheHitPct": 94.3,
-    "totalTurns": 6424,
+    "totalTurns": 6459,
     "totalSessions": 60,
     "byAgent": [
       {
@@ -2594,15 +2594,31 @@
         "role": "Principal Systems Architect & Multi-Agent Coordinator",
         "avatar": "architect",
         "sessions": 2,
-        "turns": 2159,
-        "inputTokens": 35534444,
-        "cacheReadTokens": 550609192,
-        "outputTokens": 2715215,
-        "freshPlusOutput": 38249659,
-        "totalTokens": 588858851,
-        "totalPct": 39.3,
-        "freshPct": 41,
-        "cacheHitPct": 93.9
+        "turns": 2164,
+        "inputTokens": 35554436,
+        "cacheReadTokens": 552155964,
+        "outputTokens": 2716479,
+        "freshPlusOutput": 38270915,
+        "totalTokens": 590426879,
+        "totalPct": 39.2,
+        "freshPct": 41.1,
+        "cacheHitPct": 94
+      },
+      {
+        "id": "agent-2",
+        "codename": "OClockBolt",
+        "role": "Principal Backend & Distributed Systems Engineer",
+        "avatar": "backend",
+        "sessions": 3,
+        "turns": 847,
+        "inputTokens": 8845943,
+        "cacheReadTokens": 209767785,
+        "outputTokens": 1136084,
+        "freshPlusOutput": 9982027,
+        "totalTokens": 219749812,
+        "totalPct": 14.6,
+        "freshPct": 10.7,
+        "cacheHitPct": 96
       },
       {
         "id": "agent-4",
@@ -2617,24 +2633,8 @@
         "freshPlusOutput": 8972759,
         "totalTokens": 219148949,
         "totalPct": 14.6,
-        "freshPct": 9.7,
+        "freshPct": 9.6,
         "cacheHitPct": 96.3
-      },
-      {
-        "id": "agent-2",
-        "codename": "OClockBolt",
-        "role": "Principal Backend & Distributed Systems Engineer",
-        "avatar": "backend",
-        "sessions": 3,
-        "turns": 828,
-        "inputTokens": 8725976,
-        "cacheReadTokens": 208170997,
-        "outputTokens": 1111684,
-        "freshPlusOutput": 9837660,
-        "totalTokens": 218008657,
-        "totalPct": 14.6,
-        "freshPct": 10.6,
-        "cacheHitPct": 96
       },
       {
         "id": "agent-9",
@@ -2642,15 +2642,15 @@
         "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
         "avatar": "ios_qa",
         "sessions": 9,
-        "turns": 547,
-        "inputTokens": 4950883,
-        "cacheReadTokens": 112769850,
-        "outputTokens": 298035,
-        "freshPlusOutput": 5248918,
-        "totalTokens": 118018768,
-        "totalPct": 7.9,
+        "turns": 553,
+        "inputTokens": 4967864,
+        "cacheReadTokens": 115082834,
+        "outputTokens": 301089,
+        "freshPlusOutput": 5268953,
+        "totalTokens": 120351787,
+        "totalPct": 8,
         "freshPct": 5.7,
-        "cacheHitPct": 95.8
+        "cacheHitPct": 95.9
       },
       {
         "id": "agent-7",
@@ -2873,8 +2873,24 @@
         "freshPlusOutput": 418609,
         "totalTokens": 2206605,
         "totalPct": 0.1,
-        "freshPct": 0.5,
+        "freshPct": 0.4,
         "cacheHitPct": 83
+      },
+      {
+        "id": "agent-26",
+        "codename": "OClockArena",
+        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
+        "avatar": "arena",
+        "sessions": 1,
+        "turns": 39,
+        "inputTokens": 232873,
+        "cacheReadTokens": 1898661,
+        "outputTokens": 48793,
+        "freshPlusOutput": 281666,
+        "totalTokens": 2180327,
+        "totalPct": 0.1,
+        "freshPct": 0.3,
+        "cacheHitPct": 89.1
       },
       {
         "id": "agent-20",
@@ -2907,22 +2923,6 @@
         "totalPct": 0.1,
         "freshPct": 0.3,
         "cacheHitPct": 89.6
-      },
-      {
-        "id": "agent-26",
-        "codename": "OClockArena",
-        "role": "Principal Conversational Intelligence & Live AI Benchmark Challenger",
-        "avatar": "arena",
-        "sessions": 1,
-        "turns": 34,
-        "inputTokens": 217012,
-        "cacheReadTokens": 1380219,
-        "outputTokens": 40181,
-        "freshPlusOutput": 257193,
-        "totalTokens": 1637412,
-        "totalPct": 0.1,
-        "freshPct": 0.3,
-        "cacheHitPct": 86.4
       },
       {
         "id": "agent-15",
@@ -3185,30 +3185,30 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T04:09:59.829Z",
+    "measuredAt": "2026-12-18T04:12:41.741Z",
     "last1h": {
-      "turns": 390,
-      "freshPlusOutput": 4417609,
-      "totalTokens": 96996780
+      "turns": 398,
+      "freshPlusOutput": 4456580,
+      "totalTokens": 97912575
     },
     "last5h": {
-      "turns": 1422,
-      "freshPlusOutput": 16129198,
-      "totalTokens": 328759881
+      "turns": 1457,
+      "freshPlusOutput": 16339329,
+      "totalTokens": 334944998
     },
     "last24h": {
-      "turns": 3572,
-      "freshPlusOutput": 40604715,
-      "totalTokens": 820618417
+      "turns": 3607,
+      "freshPlusOutput": 40814846,
+      "totalTokens": 826803534
     },
-    "baselineActiveHourFreshOut": 1881169,
+    "baselineActiveHourFreshOut": 1922323,
     "burnMultiplier": 2.3,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2317,
-        "freshPlusOutput": 26418137,
-        "totalTokens": 560716683
+        "turns": 2351,
+        "freshPlusOutput": 26612293,
+        "totalTokens": 566379926
       },
       {
         "model": "gemini-4-neon-high",
