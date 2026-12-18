@@ -1,7 +1,7 @@
 {
   "project": "Peppiro v0.1",
   "tagline": "Voice-first driving buddy · One-day multi-agent build tracker",
-  "updatedAt": "2026-12-18T07:30:46+05:30",
+  "updatedAt": "2026-12-18T08:14:08+05:30",
   "agents": [
     {
       "id": "agent-0",
@@ -196,7 +196,7 @@
       "codename": "OClockSwift",
       "role": "Principal iOS & CarPlay Staff Engineer",
       "avatar": "ios",
-      "currentTask": "All green: Cloud Run peppiro-api-00031-bf9 + iOS Build 8 (Driver-Priority Barge-In, Warm Hold->Listen, 0-Token Noise/Echo Shield, Themed CarPlay + Searching + Sleep + Prev/Next) certified (56/56 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "All green: Phase 1 + Calendar & Arrival Reminders (Apple Music + Local Library + Auto-Resume, On-Device Contacts, Waze/Nav Picker, Smart Parking, EventKit Calendar & Arrival Reminders) certified (62/62 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 128495328,
         "freshPlusOutput": 6568671,
@@ -419,7 +419,7 @@
       "codename": "OClockPixel",
       "role": "Principal iOS XCUITest & App Store Visual QA Engineer",
       "avatar": "ios_qa",
-      "currentTask": "All green: Cloud Run peppiro-api-00031-bf9 + iOS Build 8 (Driver-Priority Barge-In, Warm Hold->Listen, 0-Token Noise/Echo Shield, Themed CarPlay + Searching + Sleep + Prev/Next) certified (56/56 unit, 7/7 UI, 0 leaks) & installed on iPhone",
+      "currentTask": "All green: Phase 1 + Calendar & Arrival Reminders (Apple Music + Local Library + Auto-Resume, On-Device Contacts, Waze/Nav Picker, Smart Parking, EventKit Calendar & Arrival Reminders) certified (62/62 unit, 7/7 UI, 0 leaks) & installed on iPhone + Simulators",
       "tokenStats": {
         "totalTokens": 88952167,
         "freshPlusOutput": 3559800,
@@ -1235,7 +1235,7 @@
   "workTimeline": {
     "dateLabel": "Tue, 15 Dec 2026 (IST)",
     "workStart": "09:39 AM IST",
-    "asOf": "07:30 AM IST (Dec 18)",
+    "asOf": "08:14 AM IST (Dec 18)",
     "elapsedMinutes": 692,
     "actualWorkingMinutes": 310,
     "combinedAgentMinutes": 550,
@@ -2320,10 +2320,23 @@
         "hour": 7,
         "label": "07–08 AM",
         "status": "idle",
+        "isCurrent": false,
+        "workingMin": 0,
+        "holdMin": 0,
+        "idleMin": 60,
+        "summary": "Completed hour · All Agents Idle · Standby (0 tokens)",
+        "activeAgents": []
+      },
+      {
+        "date": "2026-12-18",
+        "dayTag": "Dec 18",
+        "hour": 8,
+        "label": "08–09 AM",
+        "status": "idle",
         "isCurrent": true,
         "workingMin": 0,
         "holdMin": 0,
-        "idleMin": 8,
+        "idleMin": 14,
         "summary": "Current hour (live · Dec 18) · All Agents Idle · Standby (0 tokens)",
         "activeAgents": []
       }
@@ -2453,7 +2466,7 @@
   },
   "tokenAnalytics": {
     "windowStart": "09:39 AM IST",
-    "asOf": "07:30 AM IST",
+    "asOf": "08:14 AM IST",
     "grandTotalTokens": 1139316143,
     "grandFreshPlusOutput": 76455524,
     "grandInputTokens": 70382176,
@@ -3060,36 +3073,36 @@
     ]
   },
   "quotaTelemetry": {
-    "measuredAt": "2026-12-18T02:00:47.471Z",
+    "measuredAt": "2026-12-18T02:44:08.593Z",
     "last1h": {
-      "turns": 415,
-      "freshPlusOutput": 4653200,
-      "totalTokens": 104459714
+      "turns": 358,
+      "freshPlusOutput": 3105044,
+      "totalTokens": 70661889
     },
     "last5h": {
-      "turns": 440,
-      "freshPlusOutput": 6073630,
-      "totalTokens": 110537756
+      "turns": 637,
+      "freshPlusOutput": 7940678,
+      "totalTokens": 148988896
     },
     "last24h": {
-      "turns": 2913,
-      "freshPlusOutput": 36194662,
-      "totalTokens": 672744195
+      "turns": 2787,
+      "freshPlusOutput": 32416195,
+      "totalTokens": 640847432
     },
-    "baselineActiveHourFreshOut": 1745527,
-    "burnMultiplier": 2.7,
+    "baselineActiveHourFreshOut": 1828898,
+    "burnMultiplier": 1.7,
     "recentModels": [
       {
         "model": "gemini-4-hydrogen-high",
-        "turns": 2112,
-        "freshPlusOutput": 25278712,
-        "totalTokens": 488318675
+        "turns": 1918,
+        "freshPlusOutput": 21518113,
+        "totalTokens": 445248978
       },
       {
         "model": "gemini-4-neon-high",
-        "turns": 675,
-        "freshPlusOutput": 8880796,
-        "totalTokens": 169313710
+        "turns": 743,
+        "freshPlusOutput": 9325870,
+        "totalTokens": 180439262
       },
       {
         "model": "gemini-4-hydrogen-tiered-high",
